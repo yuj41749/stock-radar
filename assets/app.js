@@ -545,6 +545,137 @@
     table.append(thead, tbody);
   }
 
+  /* ---------------- 렌더: 오늘의 주도테마 · 주도주 ---------------- */
+  function leadingData() {
+    const L = state.data.leaders || {};
+    return {
+      themes: L.themes || [],
+      stocks: L.stocks || [],
+      filter: L.filter || {},
+      reviewed: L.reviewed || 0,
+      asOf: L.as_of || null,
+    };
+  }
+
+  /** 대장주/2등주/3위 이하 공통 칩 (누르면 상세 드로어) */
+  function pickChip(stock, role, rankLabel) {
+    if (!stock) return null;
+    const label = role === 'leader' ? '대장주' : role === 'second' ? '2등주' : rankLabel || '종목';
+    return el('button', {
+      class: `lt-pick is-${role || 'other'}`, type: 'button',
+      title: `${stock.name} · 현재가 ${fmtPrice(stock.price)} · 거래대금 ${fmtMoney(stock.value)} · 시총 ${fmtMoney(stock.market_cap)}`,
+      onclick: () => openDrawer(stock.code),
+    },
+      el('span', { class: 'tag', text: label }),
+      el('span', { class: 'pk-name', text: stock.name || '—' }),
+      el('span', { class: `pk-rate ${cls(stock.change_rate)}`, text: fmtPct(stock.change_rate) }),
+      el('span', { class: 'pk-val', text: fmtMoney(stock.value) })
+    );
+  }
+
+  function themeLeadCard(t, i) {
+    const c = cls(t.change_rate);
+    return el('div', { class: `lt-card ${i === 0 ? 'is-top' : ''}` },
+      el('div', { class: 'lt-top' },
+        el('span', { class: 'lt-rank', text: String(i + 1) }),
+        el('span', { class: 'lt-name', title: t.name || '', text: t.name || '—' }),
+        el('span', { class: `lt-rate ${c}`, text: fmtPct(t.change_rate) })
+      ),
+      el('div', { class: 'lt-meta' },
+        el('span', { text: `상승 ${nf(t.rising || 0)} · 하락 ${nf(t.falling || 0)}` }),
+        el('span', { text: `거래대금 ${fmtMoney(t.value)}` }),
+        isNum(t.valid) ? el('span', { text: `유효 ${nf(t.valid)}종목` }) : null,
+        isNum(t.score) ? el('span', { class: 'lt-score', text: `점수 ${nf(t.score, 1)}` }) : null
+      ),
+      el('div', { class: 'lt-picks' },
+        pickChip(t.leader, 'leader') || el('span', { class: 'lt-empty', text: '유효 종목 없음' }),
+        pickChip(t.second, 'second')
+      )
+    );
+  }
+
+  function renderLeaderTable(table, stocks)  {
+    table.classList.add('dense');
+    table.innerHTML = '';
+    const cols = ['현재가', '등락률', '거래대금', '소속 테마', '상한가 · 20시'];
+    table.append(el('thead', {}, el('tr', {},
+      el('th', { text: '#' }),
+      el('th', { text: '종목명' }),
+      cols.map((name) => el('th', { class: 'num', text: name }))
+    )));
+    const tbody = el('tbody');
+    if (!stocks.length) {
+      tbody.append(el('tr', { class: 'empty-row' },
+        el('td', { colspan: cols.length + 2, text: '오늘은 조건(상승률·거래대금)을 모두 넘긴 주도주가 없습니다.' })));
+    }
+    stocks.forEach((s, i) => {
+      const themes = s.themes || [];
+      const themeName = themes[0] || s.industry || '—';
+      const extra = themes.length > 1 ? ` +${themes.length - 1}` : '';
+      const tail = s.upper_at
+        ? el('span', { class: 'badge gold', text: `상한 ${s.upper_at}` })
+        : (isNum(s.since_20h_pct)
+            ? el('span', { class: cls(s.since_20h_pct), text: `20시 ${fmtPct(s.since_20h_pct)}` })
+            : span('', '—'));
+      tbody.append(el('tr', { onclick: () => openDrawer(s.code) },
+        el('td', { class: 'rank', text: String(i + 1) }),
+        el('td', {},
+          el('span', { class: 'name-cell' },
+            el('span', { text: s.name || '—' }),
+            s.market ? el('span', { class: 'mkt-tag', text: s.market === 'KOSPI' ? 'KP' : 'KD' }) : null
+          )
+        ),
+        el('td', { class: 'num mono', text: fmtPrice(s.price) }),
+        el('td', { class: `num mono ${cls(s.change_rate)}`, text: fmtPct(s.change_rate) }),
+        el('td', { class: 'num', text: fmtMoney(s.value) }),
+        el('td', { class: 'theme-cell', title: themes.join(' · ') || s.industry || '', text: `${themeName}${extra}` }),
+        el('td', { class: 'num' }, tail)
+      ));
+    });
+    table.append(tbody);
+  }
+
+  function renderTodayBlock(hostId) {
+    const host = $('#' + hostId);
+    if (!host) return;
+    host.innerHTML = '';
+    const { themes, stocks, filter, reviewed, asOf } = leadingData();
+    if (!themes.length && !stocks.length) {
+      host.append(el('div', { class: 'data-error', text: '주도테마·주도주 데이터를 불러오지 못했어요.' }));
+      return;
+    }
+
+    host.append(el('div', { class: 'today-sub-head' },
+      el('h4', {}, `오늘의 주도테마 `, el('span', { class: 'badge live', text: `TOP ${themes.length}` })),
+      el('span', { class: 'card-sub', text: [asOf ? `${kstTime(asOf)} 기준` : '', filter.theme_score || ''].filter(Boolean).join(' · ') })
+    ));
+    const grid = el('div', { class: 'today-themes' });
+    themes.forEach((t, i) => grid.append(themeLeadCard(t, i)));
+    host.append(grid);
+
+    host.append(el('div', { class: 'today-sub-head second' },
+      el('h4', {}, '오늘의 주도주 ', el('span', { class: 'badge live', text: `${stocks.length}종목` })),
+      el('span', { class: 'card-sub', text: (filter.leader && filter.leader.label) || '' })
+    ));
+    const wrap = el('div', { class: 'table-wrap' });
+    const table = el('table', { class: 'data-table' });
+    renderLeaderTable(table, stocks);
+    wrap.append(table);
+    host.append(wrap);
+
+    const notes = [];
+    if (filter.stock && filter.stock.label) {
+      notes.push(`잡주 제외: ${filter.stock.label}${reviewed ? ` (대상 ${nf(reviewed)}종목)` : ''}`);
+    }
+    if (filter.relaxed) notes.push('오늘은 거래대금 500억 기준을 넘는 종목이 5개 미만이라 300억으로 완화했습니다.');
+    if (notes.length) host.append(el('p', { class: 'hint', text: notes.join(' · ') }));
+  }
+
+  function renderTodayBlocks() {
+    renderTodayBlock('todayBlock');
+    renderTodayBlock('sectorTodayBlock');
+  }
+
   /* ---------------- 렌더: 시장종합 ---------------- */
   function quoteCard(item, opts = {}) {
     if (!item) {
@@ -947,6 +1078,12 @@
     const sectors = state.data.sectors || {};
     const themes = (sectors.themes || []).slice(0, 12);
     const details = sectors.theme_details || {};
+    const filterNote = $('#themeFilterNote');
+    if (filterNote) {
+      filterNote.textContent = sectors.filter
+        ? `잡주 제외 기준: ${sectors.filter} · 대장주는 당일 등락률 1위(동률이면 거래대금)`
+        : '';
+    }
     if (!themes.length) {
       host.append(el('div', { class: 'data-error', text: '테마 데이터가 없습니다.' }));
       return;
@@ -957,22 +1094,48 @@
       const item = el('div', { class: 'theme-item' });
       const btn = el('button', { class: 'theme-btn', type: 'button', 'aria-expanded': 'false' },
         el('span', { class: 't-rank', text: nf(t.rank || 0) }),
-        el('span', { class: 't-name', text: t.name }),
+        el('span', { class: 't-name' },
+          el('span', { text: t.name }),
+          detail
+            ? el('small', {},
+                `유효 ${nf(detail.valid || 0)}종목`,
+                detail.excluded ? ` · 잡주 ${nf(detail.excluded)}개 제외` : '')
+            : null
+        ),
         el('span', { class: `t-rate ${c}`, text: fmtPct(t.change_rate) }),
         el('span', { class: 't-toggle', text: detail ? '▾' : '' })
       );
       item.append(btn);
+
+      // 대장주·2등주는 펼치지 않아도 바로 보인다.
+      if (detail) {
+        const picks = el('div', { class: 'theme-picks' },
+          pickChip(detail.leader, 'leader') || el('span', { class: 'lt-empty', text: '유효 종목 없음' }),
+          pickChip(detail.second, 'second')
+        );
+        item.append(picks);
+      }
+
       if (detail) {
         const body = el('div', { class: 'theme-body' });
         if (detail.description) body.append(el('p', { class: 'theme-desc', text: detail.description }));
-        const stocks = el('div', { class: 'theme-stocks' });
-        for (const s of detail.stocks || []) {
-          stocks.append(el('div', { class: 'theme-stock', onclick: () => openDrawer(s.code) },
-            el('span', { class: 'ts-name', text: s.name }),
-            el('span', { class: cls(s.change_rate), text: fmtPct(s.change_rate) })
-          ));
+        const rest = (detail.stocks || []).slice(2);
+        if (rest.length) {
+          body.append(el('p', { class: 'theme-rank-note', text: '3위 이하 주요 종목' }));
+          const stocks = el('div', { class: 'theme-stocks' });
+          for (const s of rest) {
+            stocks.append(el('div', { class: 'theme-stock', onclick: () => openDrawer(s.code) },
+              el('span', { class: 'ts-name', text: `${s.rank}. ${s.name}` }),
+              el('span', { class: cls(s.change_rate), text: fmtPct(s.change_rate) })
+            ));
+          }
+          body.append(stocks);
         }
-        body.append(stocks);
+        if (detail.excluded_reasons && Object.keys(detail.excluded_reasons).length) {
+          const reasons = Object.entries(detail.excluded_reasons)
+            .map(([k, v]) => `${k} ${nf(v)}`).join(' · ');
+          body.append(el('p', { class: 'theme-excluded', text: `제외: ${reasons}` }));
+        }
         item.append(body);
         btn.addEventListener('click', () => {
           const open = item.classList.toggle('is-open');
@@ -1249,8 +1412,15 @@
         if (hit) return hit;
       }
     }
+    for (const det of Object.values((state.data.sectors || {}).theme_details || {})) {
+      const hit = (det.stocks || []).find((r) => r.code === code);
+      if (hit) return hit;
+    }
+    const lead = ((state.data.leaders || {}).stocks || []).find((r) => r.code === code);
+    if (lead) return lead;
     const u = (state.data.universe || []).find((r) => r.code === code);
-    return u || null;
+    if (u) return u;
+    return null;
   }
 
   function openDrawer(code) {
@@ -1542,7 +1712,8 @@
 
   /* ---------------- 시작 ---------------- */
   function renderAll() {
-    const sections = [renderMeta, renderFlow, renderMarket, renderSector, renderCalendar, renderDisclosure];
+    const sections = [renderMeta, renderFlow, renderMarket, renderSector, renderTodayBlocks,
+                      renderCalendar, renderDisclosure];
     for (const fn of sections) {
       try {
         fn();

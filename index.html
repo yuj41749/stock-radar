@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#070a0f">
 <title>주식 레이더 · 국내 증시 대시보드</title>
 <meta name="description" content="코스피·코스닥 수급, NXT 20시 종가와 야간 주요 지표, 거래대금 상위 주도주, 증시 일정과 DART 공시를 한 화면에 보여주는 국내 증시 대시보드">
-<link rel="stylesheet" href="assets/styles.css?v=20261130-18">
+<link rel="stylesheet" href="assets/styles.css?v=20261130-20">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
 </head>
 <body>
@@ -174,6 +174,16 @@
       <p class="hint" id="overnightHint"></p>
     </div>
 
+    <div class="card today-card">
+      <div class="card-head">
+        <div>
+          <h3>오늘의 주도테마 · 주도주 <span class="badge live">오늘</span></h3>
+          <p class="card-sub">오늘 시장을 이끈 테마와, 잡주를 뺀 진짜 주도주만 골랐습니다</p>
+        </div>
+      </div>
+      <div class="today-block" id="todayBlock"></div>
+    </div>
+
     <div class="card close-betting">
       <div class="card-head">
         <div>
@@ -211,6 +221,16 @@
           <button class="seg-btn" data-market="KOSDAQ" type="button">코스닥</button>
         </div>
       </div>
+    </div>
+
+    <div class="card today-card">
+      <div class="card-head">
+        <div>
+          <h3>오늘의 주도테마 · 주도주 <span class="badge live">오늘</span></h3>
+          <p class="card-sub">테마 대장주·2등주와 오늘의 주도주 · 종목을 누르면 상세가 열립니다</p>
+        </div>
+      </div>
+      <div class="today-block" id="sectorTodayBlock"></div>
     </div>
 
     <div class="card">
@@ -252,11 +272,12 @@
     <div class="card">
       <div class="card-head">
         <div>
-          <h3>테마별 묶음 보기</h3>
-          <p class="card-sub">상위 테마 · 종목을 눌러 펼치기</p>
+          <h3>테마별 대장주 · 2등주</h3>
+          <p class="card-sub">등락률 상위 12개 테마 · 잡주를 뺀 종목을 당일 등락률 순으로 정렬</p>
         </div>
       </div>
       <div class="theme-list" id="themeList"></div>
+      <p class="hint" id="themeFilterNote"></p>
     </div>
 
     <div class="card">
@@ -348,6 +369,6 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets/app.js?v=20261130-18"></script>
+<script src="assets/app.js?v=20261130-20"></script>
 </body>
 </html>
