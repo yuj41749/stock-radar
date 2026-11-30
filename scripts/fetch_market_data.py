@@ -1197,12 +1197,18 @@ def build() -> dict:
     prev_dates = [d for d in dates if trading_date and d < trading_date]
     prev_trading_date = prev_dates[-1] if prev_dates else None
 
-    if now.hour >= 20 and trading_date == now.date().isoformat():
+    # '가장 최근에 20:00이 지난 거래일' = 오늘 20:00이 지났으면 오늘, 아니면 오늘 이전 마지막 거래일.
+    today_iso = now.date().isoformat()
+    if now.hour >= 20 and trading_date == today_iso:
         ref_date = now.date()
     else:
-        ref_date = date.fromisoformat(prev_trading_date) if prev_trading_date else (
-            date.fromisoformat(trading_date) if trading_date else now.date()
-        )
+        before_today = [d for d in dates if d < today_iso]
+        if before_today:
+            ref_date = date.fromisoformat(before_today[-1])
+        elif trading_date:
+            ref_date = date.fromisoformat(trading_date)
+        else:
+            ref_date = now.date()
 
     print("[3/8] 거래대금·상승률·순매수 상위 종목")
     ranking = {}
