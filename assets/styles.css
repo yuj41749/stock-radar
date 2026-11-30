@@ -683,12 +683,12 @@ main {
 
 /* 테마 목록의 대장주·2등주 줄 */
 .theme-picks {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(196px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 5px;
   padding: 0 4px 8px 40px;
 }
-.theme-picks .lt-pick { grid-template-columns: 40px minmax(0, 1fr) auto; }
+.theme-picks .lt-pick { flex: 0 1 248px; grid-template-columns: 40px minmax(0, 1fr) auto; }
 .theme-picks .lt-pick .pk-val { display: none; }
 .t-name small { display: block; font-size: 9.5px; font-weight: 500; color: var(--text-3); margin-top: 1px; }
 .theme-rank-note { font-size: 10px; color: var(--text-3); margin: 0 0 6px; }
@@ -1086,6 +1086,7 @@ main {
   .brand-text small { display: none; }
   .today-themes { grid-template-columns: minmax(0, 1fr); }
   .theme-picks { padding-left: 0; }
+  .theme-picks .lt-pick { flex: 1 1 100%; }
   .search { max-width: none; }
   .search-kbd { display: none; }
   main { padding: 4px 14px 48px; }
