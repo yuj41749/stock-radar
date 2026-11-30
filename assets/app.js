@@ -649,18 +649,25 @@
     const setActive = (id) => {
       tabs.forEach((t) => t.classList.toggle('is-active', t.dataset.target === id));
     };
-    if ('IntersectionObserver' in window) {
-      const obs = new IntersectionObserver(
-        (entries) => {
-          const visible = entries
-            .filter((e) => e.isIntersecting)
-            .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-          if (visible) setActive(visible.target.id);
-        },
-        { rootMargin: '-25% 0px -60% 0px', threshold: [0, 0.2, 0.5] }
-      );
-      sections.forEach((s) => obs.observe(s));
-    }
+
+    // 스크롤 위치에 따라 현재 섹션을 표시 (긴 섹션에서도 바로 반응)
+    let ticking = false;
+    const syncActive = () => {
+      ticking = false;
+      const line = window.scrollY + 150;
+      let current = sections.length ? sections[0].id : null;
+      for (const s of sections) {
+        if (s.offsetTop <= line) current = s.id;
+      }
+      if (current) setActive(current);
+    };
+    window.addEventListener('scroll', () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(syncActive);
+    }, { passive: true });
+    window.addEventListener('resize', syncActive);
+    syncActive();
   }
 
   function bindControls() {
