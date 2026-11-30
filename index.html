@@ -3,46 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0b0f14">
+<meta name="theme-color" content="#070a0f">
 <title>주식 레이더 · 국내 증시 대시보드</title>
-<meta name="description" content="코스피·코스닥 수급, 야간·해외 지수, 거래대금 상위 종목과 주도섹터, 증시 일정을 한 화면에 보여주는 국내 증시 대시보드">
-<link rel="stylesheet" href="assets/styles.css?v=20261130-3">
+<meta name="description" content="코스피·코스닥 수급, NXT 20시 종가와 야간 주요 지표, 거래대금 상위 주도주, 증시 일정과 DART 공시를 한 화면에 보여주는 국내 증시 대시보드">
+<link rel="stylesheet" href="assets/styles.css?v=20261130-10">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
 </head>
 <body>
 
 <header class="topbar">
-  <div class="brand">
-    <span class="brand-logo">📡</span>
-    <div class="brand-text">
-      <strong>주식 레이더</strong>
-      <small>국내 증시 대시보드</small>
+  <div class="topbar-inner">
+    <a class="brand" href="#flow" aria-label="주식 레이더 홈">
+      <span class="brand-logo">📡</span>
+      <span class="brand-text">
+        <strong>주식 레이더</strong>
+        <small>국내 증시 대시보드</small>
+      </span>
+    </a>
+
+    <div class="search" id="searchWrap">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg>
+      <input id="searchInput" type="search" placeholder="종목명 또는 코드 검색" autocomplete="off" spellcheck="false" aria-label="종목 검색" role="combobox" aria-expanded="false" aria-controls="searchResults">
+      <kbd class="search-kbd" aria-hidden="true">⌘K</kbd>
+      <div class="search-results" id="searchResults" role="listbox" hidden></div>
+    </div>
+
+    <div class="topbar-actions">
+      <span class="status-pill" id="marketStatusPill" title="시장 상태">—</span>
+      <button class="icon-btn" id="refreshBtn" type="button" title="데이터 새로고침" aria-label="데이터 새로고침">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3"></path><path d="M20 4v7h-7"></path></svg>
+      </button>
+      <button class="icon-btn" id="themeBtn" type="button" title="라이트/다크 모드" aria-label="라이트/다크 모드 전환">🌙</button>
     </div>
   </div>
-  <div class="topbar-actions">
-    <span class="status-pill" id="marketStatusPill" title="시장 상태">—</span>
-    <button class="icon-btn" id="refreshBtn" type="button" title="데이터 새로고침" aria-label="데이터 새로고침">↻</button>
-    <button class="icon-btn" id="themeBtn" type="button" title="라이트/다크 모드" aria-label="라이트/다크 모드 전환">🌙</button>
-  </div>
-</header>
 
-<nav class="tabs" id="tabs" aria-label="대시보드 섹션">
-  <a class="tab is-active" href="#flow" data-target="flow">수급 동향</a>
-  <a class="tab" href="#market" data-target="market">시장종합·야간</a>
-  <a class="tab" href="#sector" data-target="sector">주도섹터</a>
-  <a class="tab" href="#calendar" data-target="calendar">증시일정</a>
-</nav>
+  <div class="ticker" id="ticker" aria-label="주요 지표 요약"></div>
+
+  <nav class="tabs" id="tabs" aria-label="대시보드 섹션">
+    <a class="tab is-active" href="#flow" data-target="flow">수급 동향</a>
+    <a class="tab" href="#market" data-target="market">시장종합·야간</a>
+    <a class="tab" href="#sector" data-target="sector">주도섹터</a>
+    <a class="tab" href="#calendar" data-target="calendar">증시일정</a>
+    <a class="tab" href="#disclosure" data-target="disclosure">공시</a>
+    <span class="tab-ink" id="tabInk" aria-hidden="true"></span>
+  </nav>
+</header>
 
 <div class="meta-line" id="metaLine">
   <span id="updateText">데이터를 불러오는 중…</span>
+  <span class="meta-right" id="metaRight"></span>
 </div>
 
 <main id="app">
 
-  <!-- 1. 수급 동향 -->
+  <!-- ================= 1. 수급 동향 ================= -->
   <section class="section" id="flow">
     <div class="section-head">
-      <h2>수급 동향</h2>
+      <div>
+        <h2>수급 동향</h2>
+        <p class="section-desc">투자자별 순매수와 장중 흐름 · 외국인·기관이 산 종목</p>
+      </div>
       <div class="seg" id="flowMarketSeg" role="tablist" aria-label="시장 선택">
         <button class="seg-btn is-active" data-market="KOSPI" type="button">코스피</button>
         <button class="seg-btn" data-market="KOSDAQ" type="button">코스닥</button>
@@ -52,22 +72,46 @@
 
     <div class="investor-cards" id="investorCards" aria-live="polite"></div>
 
+    <div class="breadth-strip" id="breadthStrip"></div>
+
+    <div class="card flow-intraday">
+      <div class="card-head">
+        <div>
+          <h3>장중 누적 순매수 흐름</h3>
+          <p class="card-sub" id="flowIntradaySub">투자자별 누적 순매수 · 단위 억원</p>
+        </div>
+        <div class="legend">
+          <span class="legend-item"><i class="dot dot-foreign"></i>외국인</span>
+          <span class="legend-item"><i class="dot dot-inst"></i>기관</span>
+          <span class="legend-item"><i class="dot dot-indiv"></i>개인</span>
+        </div>
+      </div>
+      <div class="chart-wrap chart-tall" id="intradayChart"></div>
+    </div>
+
     <div class="grid grid-2">
       <div class="card">
         <div class="card-head">
-          <h3>최근 10거래일 순매수 추이</h3>
-          <div class="legend" aria-hidden="true">
+          <div>
+            <h3>최근 10거래일 순매수</h3>
+            <p class="card-sub">위쪽이 순매수, 아래쪽이 순매도 · 단위 억원</p>
+          </div>
+          <div class="legend">
             <span class="legend-item"><i class="dot dot-foreign"></i>외국인</span>
             <span class="legend-item"><i class="dot dot-inst"></i>기관</span>
             <span class="legend-item"><i class="dot dot-indiv"></i>개인</span>
           </div>
         </div>
         <div class="chart-wrap" id="trendChart"></div>
-        <p class="hint">단위: 억원 · 위쪽이 순매수, 아래쪽이 순매도</p>
       </div>
 
       <div class="card">
-        <div class="card-head"><h3>기관 세부 순매수</h3></div>
+        <div class="card-head">
+          <div>
+            <h3>기관 세부 순매수</h3>
+            <p class="card-sub" id="instDetailSub">금융투자·연기금 등 7개 주체</p>
+          </div>
+        </div>
         <ul class="breakdown" id="institutionBreakdown"></ul>
       </div>
     </div>
@@ -79,7 +123,7 @@
           <span class="card-sub" id="foreignSub">코스피</span>
         </div>
         <div class="table-wrap"><table class="data-table" id="foreignTable"></table></div>
-        <p class="hint">네이버 증권 순매수 순위 기준 (종목별 순매수 금액은 공개 API에 없어 표시하지 않음)</p>
+        <p class="hint">네이버 증권 순매수 순위 기준 · 종목별 순매수 금액은 공개 API에 없어 표시하지 않습니다.</p>
       </div>
 
       <div class="card">
@@ -92,99 +136,218 @@
     </div>
   </section>
 
-  <!-- 2. 시장종합 -->
+  <!-- ================= 2. 시장종합 · 야간 ================= -->
   <section class="section" id="market">
     <div class="section-head">
-      <h2>시장종합 · 야간·해외지수</h2>
+      <div>
+        <h2>시장종합 · 야간</h2>
+        <p class="section-desc">국내 지수 · 대표 종목 · 야간 주요 지표 (20:00 KST 기준)</p>
+      </div>
       <span class="section-note" id="marketNote"></span>
     </div>
 
-    <div class="quote-grid" id="quoteGrid"></div>
+    <div class="quote-grid" id="domesticQuotes"></div>
 
-    <div class="card leaders-card">
-      <div class="card-head"><h3>대표 종목</h3></div>
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h3>대표 종목 · NXT 20시 종가</h3>
+          <p class="card-sub" id="leadersSub">전일 20:00 NXT 종가 대비 오늘 움직임</p>
+        </div>
+        <span class="card-sub" id="leadersRef"></span>
+      </div>
       <div class="leaders" id="leaders"></div>
     </div>
-  </section>
 
-  <!-- 3. 주도섹터 -->
-  <section class="section" id="sector">
-    <div class="section-head">
-      <h2>주도섹터 · 거래대금 상위</h2>
-      <label class="switch">
-        <input type="checkbox" id="riseFilter">
-        <span>상승률 4% 이상만</span>
-      </label>
+    <div class="card overnight-card">
+      <div class="card-head">
+        <div>
+          <h3>야간 주요 지표</h3>
+          <p class="card-sub" id="overnightSub">한국장 마감(20:00) 이후 밤사이 움직임을 한 번에</p>
+        </div>
+        <div class="seg seg-sm" id="overnightSeg" role="tablist" aria-label="야간 지표 정렬">
+          <button class="seg-btn is-active" data-sort="group" type="button">기본</button>
+          <button class="seg-btn" data-sort="move" type="button">변동 큰 순</button>
+        </div>
+      </div>
+      <div class="overnight-list" id="overnightList"></div>
+      <p class="hint" id="overnightHint"></p>
+    </div>
+
+    <div class="card close-betting">
+      <div class="card-head">
+        <div>
+          <h3>종가베팅 브리핑</h3>
+          <p class="card-sub">장 마감 뒤 바로 확인할 것만 모았습니다</p>
+        </div>
+      </div>
+      <div class="brief-grid" id="briefGrid"></div>
     </div>
 
     <div class="card">
       <div class="card-head">
-        <h3>거래대금 상위 종목</h3>
+        <h3>미국 지수 (전일 종가)</h3>
+        <span class="card-sub" id="usNote"></span>
+      </div>
+      <div class="quote-grid quote-grid-compact" id="usQuotes"></div>
+    </div>
+  </section>
+
+  <!-- ================= 3. 주도섹터 ================= -->
+  <section class="section" id="sector">
+    <div class="section-head">
+      <div>
+        <h2>주도섹터</h2>
+        <p class="section-desc">거래대금 상위 · 상승률 4% 이상 · 업종/테마 히트맵</p>
+      </div>
+      <div class="sector-controls">
+        <input class="mini-input" id="sectorSearch" type="search" placeholder="종목 필터" aria-label="종목 필터">
+        <label class="switch">
+          <input type="checkbox" id="riseFilter">
+          <span>상승률 4% 이상만</span>
+        </label>
         <div class="seg" id="sectorMarketSeg" role="tablist" aria-label="시장 선택">
           <button class="seg-btn is-active" data-market="KOSPI" type="button">코스피</button>
           <button class="seg-btn" data-market="KOSDAQ" type="button">코스닥</button>
         </div>
       </div>
-      <div class="table-wrap"><table class="data-table" id="valueTable"></table></div>
-      <p class="hint">보통주 기준(ETF·ETN 제외) · 거래대금 = 당일 체결 금액</p>
     </div>
 
     <div class="card">
       <div class="card-head">
-        <h3>상승률 상위</h3>
-        <span class="card-sub" id="gainersSub">4% 이상 · 코스피</span>
+        <div>
+          <h3>거래대금 상위 종목</h3>
+          <p class="card-sub" id="valueSub">보통주 기준 · NXT 20시 종가 대비 포함</p>
+        </div>
+        <span class="card-sub" id="valueCount"></span>
       </div>
-      <div class="table-wrap"><table class="data-table" id="gainersTable"></table></div>
+      <div class="table-wrap"><table class="data-table sortable" id="valueTable"></table></div>
     </div>
 
     <div class="card">
       <div class="card-head">
-        <h3>업종별 흐름</h3>
-        <span class="card-sub">당일 등락률 순</span>
+        <div>
+          <h3>상승률 상위</h3>
+          <p class="card-sub" id="gainersSub">4% 이상 · 코스피</p>
+        </div>
+        <span class="card-sub" id="gainersCount"></span>
       </div>
-      <div class="sector-grid" id="industryGrid"></div>
+      <div class="table-wrap"><table class="data-table sortable" id="gainersTable"></table></div>
     </div>
 
     <div class="card">
       <div class="card-head">
-        <h3>테마별 묶음 보기</h3>
-        <span class="card-sub">상위 테마 · 종목을 눌러 펼치기</span>
+        <div>
+          <h3>업종 · 테마 히트맵</h3>
+          <p class="card-sub">당일 등락률 · 칸이 클수록 거래대금이 큰 업종</p>
+        </div>
+        <div class="seg seg-sm" id="heatSeg" role="tablist" aria-label="히트맵 종류">
+          <button class="seg-btn is-active" data-kind="industries" type="button">업종</button>
+          <button class="seg-btn" data-kind="themes" type="button">테마</button>
+        </div>
+      </div>
+      <div class="heatmap" id="heatmap"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h3>테마별 묶음 보기</h3>
+          <p class="card-sub">상위 테마 · 종목을 눌러 펼치기</p>
+        </div>
       </div>
       <div class="theme-list" id="themeList"></div>
     </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h3>일별 주도섹터 기록</h3>
+          <p class="card-sub" id="historySub">최근 거래일의 1위 업종·테마</p>
+        </div>
+      </div>
+      <div class="history-list" id="sectorHistory"></div>
+    </div>
   </section>
 
-  <!-- 4. 증시 일정 -->
+  <!-- ================= 4. 증시일정 ================= -->
   <section class="section" id="calendar">
     <div class="section-head">
-      <h2>증시 일정</h2>
+      <div>
+        <h2>증시 일정</h2>
+        <p class="section-desc">경제지표 · 휴장일 · 만기 · 실적 · 공모주 · 배당</p>
+      </div>
       <div class="seg" id="calRangeSeg" role="tablist" aria-label="기간 선택">
-        <button class="seg-btn is-active" data-range="week" type="button">이번 주</button>
-        <button class="seg-btn" data-range="month" type="button">이번 달</button>
+        <button class="seg-btn is-active" data-range="month" type="button">이번 달</button>
+        <button class="seg-btn" data-range="week" type="button">이번 주</button>
       </div>
     </div>
 
-    <div class="chips" id="calChips" role="group" aria-label="일정 종류 필터">
-      <button class="chip is-active" data-cat="key" type="button">주요 일정</button>
-      <button class="chip is-active" data-cat="economicIndicators" type="button">경제지표</button>
-      <button class="chip is-active" data-cat="holiday" type="button">휴장일</button>
-      <button class="chip is-active" data-cat="expiration" type="button">선물·옵션 만기</button>
-      <button class="chip" data-cat="earnings" type="button">실적</button>
-      <button class="chip" data-cat="ipo" type="button">공모주</button>
-      <button class="chip" data-cat="dividends" type="button">배당</button>
+    <div class="chips" id="calChips" role="group" aria-label="일정 종류 필터"></div>
+
+    <div class="card cal-card">
+      <div class="cal-grid-head" id="calGridHead"></div>
+      <div class="cal-grid" id="calGrid"></div>
+      <div class="cal-legend" id="calLegend"></div>
     </div>
 
-    <div class="calendar-list" id="calendarList"></div>
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h3 id="calDayTitle">선택한 날짜</h3>
+          <p class="card-sub" id="calDaySub"></p>
+        </div>
+      </div>
+      <ul class="cal-events" id="calendarList"></ul>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <h3>가장 가까운 주요 일정</h3>
+        <span class="card-sub">경제지표 · 휴장일 · 만기</span>
+      </div>
+      <ul class="cal-events" id="upcomingList"></ul>
+    </div>
+  </section>
+
+  <!-- ================= 5. 공시 ================= -->
+  <section class="section" id="disclosure">
+    <div class="section-head">
+      <div>
+        <h2>공시</h2>
+        <p class="section-desc">전자공시시스템(DART) 최근공시 · 유상증자·CB·수주·실적을 한눈에</p>
+      </div>
+      <span class="section-note" id="discNote"></span>
+    </div>
+
+    <div class="chips" id="discChips" role="group" aria-label="공시 종류 필터"></div>
+
+    <div class="card">
+      <ul class="disc-list" id="discList"></ul>
+    </div>
   </section>
 
   <footer class="foot">
     <p id="footNote"></p>
-    <p class="foot-src">데이터: 네이버 증권 공개 API · 미 연준 FOMC 일정 · 자동 갱신</p>
+    <p class="foot-src" id="footSrc"></p>
   </footer>
 </main>
 
+<!-- 종목 상세 드로어 -->
+<div class="drawer-overlay" id="drawerOverlay" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="종목 상세">
+  <div class="drawer-head">
+    <div>
+      <span class="drawer-code" id="drawerCode"></span>
+      <h3 id="drawerName">종목</h3>
+    </div>
+    <button class="icon-btn" id="drawerClose" type="button" aria-label="닫기">✕</button>
+  </div>
+  <div class="drawer-body" id="drawerBody"></div>
+</aside>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets/app.js?v=20261130-4"></script>
+<script src="assets/app.js?v=20261130-10"></script>
 </body>
 </html>
