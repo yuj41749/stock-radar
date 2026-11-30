@@ -1,0 +1,75 @@
+name: 시장 데이터 자동 갱신
+
+# 한국 시간(KST = UTC+9) 기준
+#  08:00 장전        → 전날 23:00 UTC (일~목)
+#  10:00 장중        → 01:00 UTC
+#  13:00 장중        → 04:00 UTC
+#  15:00 장마감 직전  → 06:00 UTC
+#  16:00 장마감 후    → 07:00 UTC
+#  21:00 야간        → 12:00 UTC
+on:
+  schedule:
+    - cron: '0 23 * * 0-4'
+    - cron: '0 1 * * 1-5'
+    - cron: '0 4 * * 1-5'
+    - cron: '0 6 * * 1-5'
+    - cron: '0 7 * * 1-5'
+    - cron: '0 12 * * 1-5'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-market-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 저장소 체크아웃
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 파이썬 준비
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 시장 데이터 수집
+        run: python3 scripts/fetch_market_data.py
+
+      - name: 커밋 설정
+        run: |
+          git config user.name "stock-radar-bot"
+          git config user.email "stock-radar-bot@users.noreply.github.com"
+
+      - name: main 브랜치에 데이터 커밋
+        id: commit
+        run: |
+          git add data/market.json
+          if git diff --staged --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "변경된 데이터가 없습니다."
+            exit 0
+          fi
+          git commit -m "chore: 시장 데이터 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST')"
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: GitHub Pages(gh-pages) 반영
+        if: steps.commit.outputs.changed == 'true'
+        run: |
+          git fetch origin gh-pages
+          git checkout gh-pages
+          git checkout main -- data/market.json
+          if git diff --quiet; then
+            echo "Pages에 반영할 변경이 없습니다."
+          else
+            git commit -am "chore: 시장 데이터 갱신 (pages)"
+            git push origin gh-pages
+          fi
+          git checkout main

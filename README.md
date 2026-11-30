@@ -38,8 +38,25 @@ python3 scripts/fetch_market_data.py --out /tmp/x.json
 
 ## 자동 갱신 (GitHub Actions)
 
-`.github/workflows/update-market.yml`이 평일 아래 시각(KST)에 수집기를 돌려
-`data/market.json`을 커밋하고, GitHub Pages가 그대로 반영합니다.
+자동 갱신 워크플로우 원본은 `ci/update-market.yml`에 있습니다.
+GitHub는 저장소에 연결된 앱 토큰으로 `.github/workflows/` 파일을 올리는 것을 막는 경우가 있어,
+저장소에는 이 위치로 보관했습니다. 아래 둘 중 하나로 켜면 됩니다.
+
+**방법 A — GitHub 웹에서 파일 옮기기**
+1. 저장소에서 `ci/update-market.yml`을 열고 **Raw → 전체 복사**
+2. `Add file → Create new file` → 파일 이름 `.github/workflows/update-market.yml`
+3. 복사한 내용을 붙여넣고 Commit
+
+**방법 B — Actions 쓰기 권한이 있는 연결로 push**
+```bash
+mkdir -p .github/workflows
+cp ci/update-market.yml .github/workflows/update-market.yml
+git add .github/workflows/update-market.yml && git commit -m "ci: 자동 갱신" && git push
+```
+
+켜지면 평일 아래 시각(KST)에 수집기를 돌려 `data/market.json`을 커밋하고
+GitHub Pages(`gh-pages` 브랜치)로 반영합니다. 워크플로우는 `main` 브랜치에 데이터를 커밋한 뒤
+같은 내용을 `gh-pages`에도 반영하도록 되어 있습니다.
 
 | KST | UTC cron |
 |---|---|
@@ -56,11 +73,9 @@ GitHub Actions의 스케줄은 서버 상황에 따라 몇 분~수십 분 늦게
 
 ## GitHub Pages 설정
 
-1. 저장소 **Settings → Pages**
-2. Source: `Deploy from a branch`
-3. Branch: `main` / 폴더: `/ (root)` → Save
-
-`.nojekyll` 파일이 있어 Jekyll 처리 없이 그대로 배포됩니다.
+이 저장소는 `gh-pages` 브랜치를 배포 소스로 사용합니다(`/ (root)`).
+`main` 브랜치는 소스, `gh-pages` 브랜치는 화면에 실제로 서비스되는 사본입니다.
+Pages 설정은 저장소 **Settings → Pages**에서 확인할 수 있습니다.
 
 ## 폴더 구조
 
@@ -74,7 +89,8 @@ GitHub Actions의 스케줄은 서버 상황에 따라 몇 분~수십 분 늦게
 │   └── market.json                # 수집 결과 (자동 생성)
 ├── scripts/
 │   └── fetch_market_data.py       # 데이터 수집기
-├── .github/workflows/update-market.yml
+├── ci/
+│   └── update-market.yml          # 자동 갱신 워크플로우 원본 (아래 설명 참고)
 └── .nojekyll
 ```
 
