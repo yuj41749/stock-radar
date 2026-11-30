@@ -507,6 +507,7 @@
 
   /** 공통 종목 표 (수급용) */
   function renderStockTable(table, rows, opts = {}) {
+    table.classList.add('dense');
     const cols = opts.cols || ['현재가', '등락률', '거래대금'];
     table.innerHTML = '';
     const thead = el('thead', {}, el('tr', {},
@@ -565,7 +566,7 @@
       )
     );
     if (opts.spark && opts.spark.length > 1) {
-      node.append(sparkline(opts.spark, { width: 70, height: 24 }));
+      node.append(sparkline(opts.spark, { width: 70, height: 24, area: false }));
     }
     return node;
   }
@@ -668,7 +669,7 @@
           el('small', { text: refLabel })
         ),
         it.spark && it.spark.length > 1
-          ? el('div', { class: 'on-spark' }, sparkline(it.spark, { width: 70, height: 24, color: m === 'up' ? 'var(--up)' : 'var(--down)' }))
+          ? el('div', { class: 'on-spark' }, sparkline(it.spark, { width: 72, height: 24, area: false, color: m === 'up' ? 'var(--up)' : 'var(--down)' }))
           : el('div', { class: 'on-spark' })
       ));
     }
@@ -822,6 +823,7 @@
   }
 
   function renderDenseTable(table, sortKey, rows, kind, opts = {}) {
+    table.classList.add('dense');
     const columns = kind === 'gainers'
       ? [
           { key: 'change_rate', label: '등락률', num: true, render: (r) => span(cls(r.change_rate), fmtPct(r.change_rate)) },
