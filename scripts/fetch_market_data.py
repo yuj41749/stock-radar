@@ -842,7 +842,8 @@ LEADER_RELAXED_VALUE = 300 * 100_000_000   # 500억 기준으로 5종목이 안 
 
 STOCK_FILTER_LABEL = "시총 1,000억+ · 거래대금 30억+ · 스팩/우선주/리츠/ETF·ETN 제외"
 STOCK_FILTER_SHORT = "시총 1,000억+ · 스팩/우선주/리츠/ETF·ETN 제외"
-THEME_SCORE_LABEL = "테마 등락률 55% · 상승 종목 비중 25% · 거래대금 20% (전체 테마 내 백분위)"
+THEME_SCORE_LABEL = ("테마 등락률 50% · 상승 종목 비중 25% · "
+                     "수급 집중도(거래대금÷시총) 25% — 전체 테마 내 백분위")
 
 # 우선주는 이름이 '우'/'우B'/'우C'로 끝나고, 종목코드도 보통주(끝자리 0)와 다르다.
 PREFERRED_NAME_RE = re.compile(r"(?:우|우B|우C)$")
@@ -949,34 +950,40 @@ def _percentile_ranks(values: list[float]) -> list[float]:
 
 
 def pick_leading_themes(themes: list[dict], limit: int = LEADING_THEME_LIMIT) -> list[dict]:
-    """테마 등락률·상승 종목 비중·거래대금을 백분위로 섞어 '오늘의 주도테마'를 고른다."""
+    """테마 등락률·상승 종목 비중·수급 집중도를 백분위로 섞어 '오늘의 주도테마'를 고른다.
+
+    수급 집중도 = 테마 거래대금 ÷ 테마 시가총액. 규모가 큰 테마가 무조건 1등이 되지 않도록
+    절대 거래대금 대신 '테마 안에 돈이 얼마나 몰렸는지'를 본다.
+    """
     cands = [t for t in themes
              if t.get("code") and t.get("change_rate") is not None and (t.get("value") or 0) > 0]
     if not cands:
         return []
-    rates, log_values, breadth = [], [], []
+    rates, turnover, breadth = [], [], []
     for t in cands:
         rates.append(t["change_rate"])
-        log_values.append(math.log10(1 + (t.get("value") or 0)))
+        cap = t.get("market_cap") or 0
+        turnover.append((t.get("value") or 0) / cap if cap > 0 else 0.0)
         up = t.get("rising") or 0
         down = t.get("falling") or 0
         flat = t.get("unchanged") or 0
         total = up + down + flat
         breadth.append((up / total) if total else 0.0)
     rate_pct = _percentile_ranks(rates)
-    value_pct = _percentile_ranks(log_values)
+    turnover_pct = _percentile_ranks(turnover)
     breadth_pct = _percentile_ranks(breadth)
     scored = []
     for i, t in enumerate(cands):
-        score = 0.55 * rate_pct[i] + 0.25 * breadth_pct[i] + 0.2 * value_pct[i]
+        score = 0.5 * rate_pct[i] + 0.25 * breadth_pct[i] + 0.25 * turnover_pct[i]
         scored.append({
             **t,
             "score": rnd(score * 100, 1),
             "rising_ratio": rnd(breadth[i] * 100, 1),
+            "turnover": rnd(turnover[i] * 100, 1),
             "metrics": {
                 "change_rate_pct": rnd(rate_pct[i] * 100, 1),
                 "rising_ratio_pct": rnd(breadth_pct[i] * 100, 1),
-                "value_pct": rnd(value_pct[i] * 100, 1),
+                "turnover_pct": rnd(turnover_pct[i] * 100, 1),
             },
         })
     scored.sort(key=lambda x: (-(x["score"] or 0), -(x.get("change_rate") or -99)))
