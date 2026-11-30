@@ -651,18 +651,18 @@
       items.sort((a, b) => Math.abs(b.since_20h_pct || b.change_rate || 0) - Math.abs(a.since_20h_pct || a.change_rate || 0));
     }
     for (const it of items) {
-      const day = it.change_rate;
-      const move = isNum(it.since_20h_pct) ? it.since_20h_pct : (isNaN(day) ? null : day);
+      const move = isNum(it.since_20h_pct) ? it.since_20h_pct : it.change_rate;
       const refLabel = it.ref_kind === '20h' ? (it.ref_label || '20:00') : '전일 종가';
-      const c = cls(day);
       const m = cls(move);
-      host.append(el('div', { class: 'overnight-row', title: it.source || '' },
+      host.append(el('div', {
+        class: `overnight-row ${it.ref_kind === '20h' ? 'is-20h' : ''}`,
+        title: `${it.source || ''} · ${refLabel} 기준`,
+      },
         el('div', { class: 'on-name' },
           el('b', { text: it.label }),
-          el('span', {}, `${it.session_label || '—'}${it.unit ? ` · ${it.unit}` : ''}${it.as_of ? ` · ${String(it.as_of).slice(11, 16)}` : ''}`)
+          el('span', {}, `${it.session_label || '—'}${it.unit ? ` · ${it.unit}` : ''}${kstTime(it.as_of) ? ` · ${kstTime(it.as_of)}` : ''}`)
         ),
         el('div', { class: 'on-price', text: fmtPrice(it.price, it.digits) }),
-        el('div', { class: `on-chg ${c}`, text: fmtPct(day) }),
         el('div', { class: 'on-move' },
           el('b', { class: m, text: fmtPct(move) }),
           el('small', { text: refLabel })
@@ -733,19 +733,48 @@
   function nextTradingEvents() {
     const cal = state.data.calendar || {};
     const today = cal.today || todayISO();
-    const events = (cal.month && cal.month.events) || [];
     const KEY = ['economicIndicators', 'holiday', 'expiration'];
-    for (let add = 1; add <= 7; add++) {
-      const d = new Date(`${today}T00:00:00Z`);
-      d.setUTCDate(d.getUTCDate() + add);
-      const iso = d.toISOString().slice(0, 10);
-      const list = events.filter((e) => e.date === iso && KEY.includes(e.category));
-      if (list.length) {
-        const lab = dateLabel(iso);
-        return { label: `내일 일정 (${lab.date} ${lab.dow})`, items: list };
+    const events = [
+      ...((cal.month && cal.month.events) || []),
+      ...((cal.week && cal.week.events) || []),
+      ...(cal.upcoming_major || []),
+    ];
+    const upcoming = [];
+    const seen = new Set();
+    for (const e of events) {
+      if (!e || !e.date || e.date <= today || !KEY.includes(e.category)) continue;
+      const k = `${e.date}|${e.title}|${e.time}`;
+      if (seen.has(k)) continue;
+      seen.add(k);
+      upcoming.push(e);
+    }
+    upcoming.sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
+    if (!upcoming.length) return { label: '다음 주요 일정', items: [] };
+    const firstDate = upcoming[0].date;
+    const lab = dateLabel(firstDate);
+    const isTomorrow = firstDate === addDays(today, 1);
+    return {
+      label: `${isTomorrow ? '내일' : lab.date} 주요 일정 (${lab.dow})`,
+      items: upcoming.filter((e) => e.date === firstDate).slice(0, 4),
+    };
+  }
+
+  function addDays(iso, n) {
+    const d = new Date(`${iso}T00:00:00Z`);
+    d.setUTCDate(d.getUTCDate() + n);
+    return d.toISOString().slice(0, 10);
+  }
+
+  function kstTime(v) {
+    if (!v) return '';
+    const s = String(v);
+    if (s.includes('T') || s.includes('-')) {
+      const d = new Date(s);
+      if (!Number.isNaN(d.getTime())) {
+        return d.toLocaleTimeString('ko-KR', { timeZone: 'Asia/Seoul', hour: '2-digit', minute: '2-digit', hour12: false });
       }
     }
-    return { label: '내일 일정', items: [] };
+    return asOfTime(s);
   }
 
   /* ---------------- 렌더: 주도섹터 ---------------- */
@@ -1097,6 +1126,10 @@
     host.innerHTML = '';
     for (const [key, label] of Object.entries(CAT_LABELS)) {
       host.append(el('span', {}, el('i', { style: `background:${CAL_COLORS[key]}` }), label));
+    }
+    const range = (state.data.calendar || {}).fetched_range;
+    if (range) {
+      host.append(el('span', { class: 'cal-note', text: `수집 범위 ${shortDate(range.from)} ~ ${shortDate(range.to)} · 지난 일정은 범위 밖이면 비어 있습니다.` }));
     }
   }
 
