@@ -1,0 +1,8703 @@
+{
+ "meta": {
+  "generated_at": "2026-11-30T16:39:48+09:00",
+  "generated_at_utc": "2026-11-30T07:40:10+00:00",
+  "trading_date": "2026-11-30",
+  "market_status": {
+   "kospi": "CLOSE",
+   "kosdaq": "CLOSE"
+  },
+  "sources": [
+   "네이버 증권 공개 API (stock.naver.com, polling.finance.naver.com)",
+   "미국 연방준비제도 FOMC 일정 (federalreserve.gov)"
+  ],
+  "errors": [],
+  "notes": [],
+  "disclaimer": "본 페이지의 수치는 공개 데이터를 그대로 표시한 것으로, 투자 권유가 아닙니다. 거래 전 증권사 HTS/MTS의 시세를 다시 확인하세요."
+ },
+ "market": {
+  "kospi": {
+   "code": "KOSPI",
+   "name": "코스피",
+   "price": 5221.17,
+   "change": 305.49,
+   "change_rate": 6.21,
+   "prev_close": 4915.68,
+   "open": 5012.87,
+   "high": 5221.17,
+   "low": 5012.87,
+   "direction": "RISING",
+   "market_status": "CLOSE",
+   "as_of": "2026-11-30T16:15:00+09:00",
+   "nation": "KOR",
+   "extra": {
+    "foreignerNetBuyAmount": "28987",
+    "organizationNetBuyAmount": "-10288",
+    "individualNetBuyAmount": "-27261",
+    "upperCount": "4",
+    "risingCount": "675",
+    "unchangedCount": "28",
+    "fallingCount": "206",
+    "lowerCount": "0"
+   }
+  },
+  "kosdaq": {
+   "code": "KOSDAQ",
+   "name": "코스닥",
+   "price": 736.55,
+   "change": 27.56,
+   "change_rate": 3.89,
+   "prev_close": 708.99,
+   "open": 721.9,
+   "high": 736.55,
+   "low": 716.02,
+   "direction": "RISING",
+   "market_status": "CLOSE",
+   "as_of": "2026-11-30T16:15:00+09:00",
+   "nation": "KOR",
+   "extra": {
+    "foreignerNetBuyAmount": "-707",
+    "organizationNetBuyAmount": "2864",
+    "individualNetBuyAmount": "-2061",
+    "upperCount": "18",
+    "risingCount": "1417",
+    "unchangedCount": "52",
+    "fallingCount": "280",
+    "lowerCount": "0"
+   }
+  },
+  "kospi200": {
+   "code": "KPI200",
+   "name": "코스피 200",
+   "price": 810.01,
+   "change": 51.5,
+   "change_rate": 6.79,
+   "prev_close": 758.51,
+   "open": 774.78,
+   "high": 810.01,
+   "low": 774.33,
+   "direction": "RISING",
+   "market_status": "CLOSE",
+   "as_of": "2026-11-30T16:15:00+09:00",
+   "nation": "KOR",
+   "extra": {}
+  },
+  "kospi200_futures": {
+   "code": "FUT",
+   "name": "코스피 200 선물",
+   "price": 808.2,
+   "change": 51.05,
+   "change_rate": 6.74,
+   "prev_close": 757.15,
+   "open": 772.45,
+   "high": 809.25,
+   "low": 768.45,
+   "direction": "RISING",
+   "market_status": "CLOSE",
+   "as_of": "2026-11-30T15:34:59+09:00",
+   "nation": "KOR",
+   "extra": {}
+  },
+  "fx_usd_krw": {
+   "code": "FX_USDKRW",
+   "name": "미국 USD",
+   "price": 1328.5,
+   "change": -9.0,
+   "change_rate": -0.67,
+   "prev_close": null,
+   "open": null,
+   "high": null,
+   "low": null,
+   "direction": "FALLING",
+   "market_status": "OPEN",
+   "as_of": "2026-11-30T16:38:53+09:00",
+   "nation": null,
+   "extra": {}
+  },
+  "dxy": {
+   "code": ".DXY",
+   "name": "달러인덱스",
+   "price": 104.18,
+   "change": 0.17,
+   "change_rate": 0.16,
+   "prev_close": 104.01,
+   "open": 104.04,
+   "high": 104.26,
+   "low": 103.99,
+   "direction": "RISING",
+   "market_status": "OPEN",
+   "as_of": "2026-11-30T02:29:09-05:00",
+   "nation": "USA",
+   "extra": {}
+  },
+  "vix": {
+   "code": ".VIX",
+   "name": "VIX",
+   "price": 23.81,
+   "change": -2.99,
+   "change_rate": -11.16,
+   "prev_close": 26.8,
+   "open": 24.89,
+   "high": 27.52,
+   "low": 23.81,
+   "direction": "FALLING",
+   "market_status": "CLOSE",
+   "as_of": "2026-11-27T16:15:00-05:00",
+   "nation": "USA",
+   "extra": {}
+  },
+  "us": {
+   "nasdaq": {
+    "code": ".IXIC",
+    "name": "나스닥 종합",
+    "price": 24129.5,
+    "change": 543.7,
+    "change_rate": 2.31,
+    "prev_close": 23585.8,
+    "open": 23958.46,
+    "high": 24149.09,
+    "low": 23690.6,
+    "direction": "RISING",
+    "market_status": "CLOSE",
+    "as_of": "2026-11-27T14:15:59-05:00",
+    "nation": "USA",
+    "extra": {}
+   },
+   "sp500": {
+    "code": ".INX",
+    "name": "S&P 500",
+    "price": 7297.49,
+    "change": 114.71,
+    "change_rate": 1.6,
+    "prev_close": 7182.78,
+    "open": 7262.61,
+    "high": 7304.1,
+    "low": 7211.46,
+    "direction": "RISING",
+    "market_status": "CLOSE",
+    "as_of": "2026-11-27T13:38:39-05:00",
+    "nation": "USA",
+    "extra": {}
+   },
+   "dow": {
+    "code": ".DJI",
+    "name": "다우존스",
+    "price": 50774.94,
+    "change": 591.99,
+    "change_rate": 1.18,
+    "prev_close": 50182.95,
+    "open": 50458.86,
+    "high": 50830.19,
+    "low": 50398.29,
+    "direction": "RISING",
+    "market_status": "CLOSE",
+    "as_of": "2026-11-27T13:38:45-05:00",
+    "nation": "USA",
+    "extra": {}
+   }
+  },
+  "us_futures": {
+   "nasdaq100": {
+    "code": "NQcv1",
+    "name": "나스닥 100 선물",
+    "price": 27121.75,
+    "change": 356.75,
+    "change_rate": 1.33,
+    "prev_close": 26765.0,
+    "open": 26824.75,
+    "high": 27166.25,
+    "low": 26768.25,
+    "direction": "RISING",
+    "market_status": "OPEN",
+    "as_of": "2026-11-30T01:29:50-06:00",
+    "nation": "USA",
+    "extra": {}
+   },
+   "sp500": {
+    "code": "EScv1",
+    "name": "S&P 500 선물",
+    "price": 7372.25,
+    "change": 64.0,
+    "change_rate": 0.88,
+    "prev_close": 7308.25,
+    "open": 7318.0,
+    "high": 7373.0,
+    "low": 7309.25,
+    "direction": "RISING",
+    "market_status": "OPEN",
+    "as_of": "2026-11-30T01:29:50-06:00",
+    "nation": "USA",
+    "extra": {}
+   }
+  },
+  "leaders": [
+   {
+    "code": "005930",
+    "name": "삼성전자",
+    "price": 190800.0,
+    "change": 11700.0,
+    "change_rate": 6.53,
+    "open": 182500.0,
+    "high": 191700.0,
+    "low": 181200.0,
+    "volume": 22176600.0,
+    "value": 4171045000000.0,
+    "market_status": "OPEN",
+    "session": "afterMarket",
+    "as_of": "2026-11-30T16:39:51.251858+09:00",
+    "market": "코스피",
+    "direction": "RISING",
+    "after_hours": {
+     "price": 190800.0,
+     "change": 11700.0,
+     "change_rate": 6.53,
+     "volume": 9734341.0,
+     "value": 1808571000000.0,
+     "as_of": "2026-11-30T16:39:51.251883+09:00"
+    }
+   },
+   {
+    "code": "000660",
+    "name": "SK하이닉스",
+    "price": 1239000.0,
+    "change": 129000.0,
+    "change_rate": 11.62,
+    "open": 1165000.0,
+    "high": 1245000.0,
+    "low": 1153000.0,
+    "volume": 6158611.0,
+    "value": 7449816000000.0,
+    "market_status": "OPEN",
+    "session": "afterMarket",
+    "as_of": "2026-11-30T16:39:51.251867+09:00",
+    "market": "코스피",
+    "direction": "RISING",
+    "after_hours": {
+     "price": 1239000.0,
+     "change": 129000.0,
+     "change_rate": 11.62,
+     "volume": 2256245.0,
+     "value": 2691412000000.0,
+     "as_of": "2026-11-30T16:39:51.251892+09:00"
+    }
+   }
+  ]
+ },
+ "investor": {
+  "KOSPI": {
+   "label": "코스피",
+   "latest": {
+    "date": "2026-11-30",
+    "individual": {
+     "net": -2724853000000.0,
+     "buy": 3346980000000.0,
+     "sell": 6071833000000.0
+    },
+    "foreign": {
+     "net": 2908599000000.0,
+     "buy": 14157865000000.0,
+     "sell": 11249266000000.0
+    },
+    "institution": {
+     "net": -1029251000000.0,
+     "buy": 4686288000000.0,
+     "sell": 5715539000000.0
+    },
+    "institution_detail": [
+     {
+      "code": "1000",
+      "label": "금융투자",
+      "net": -1720737000000.0,
+      "buy": 571949000000.0,
+      "sell": 2292686000000.0
+     },
+     {
+      "code": "2000",
+      "label": "보험",
+      "net": -5213000000.0,
+      "buy": 118541000000.0,
+      "sell": 123754000000.0
+     },
+     {
+      "code": "3000",
+      "label": "투신",
+      "net": 434448000000.0,
+      "buy": 725800000000.0,
+      "sell": 291352000000.0
+     },
+     {
+      "code": "3100",
+      "label": "사모",
+      "net": -2077000000.0,
+      "buy": 319724000000.0,
+      "sell": 321801000000.0
+     },
+     {
+      "code": "4000",
+      "label": "은행",
+      "net": 6154000000.0,
+      "buy": 9107000000.0,
+      "sell": 2953000000.0
+     },
+     {
+      "code": "5000",
+      "label": "기타금융",
+      "net": 12873000000.0,
+      "buy": 17904000000.0,
+      "sell": 5031000000.0
+     },
+     {
+      "code": "6000",
+      "label": "연기금등",
+      "net": 245301000000.0,
+      "buy": 2923263000000.0,
+      "sell": 2677962000000.0
+     },
+     {
+      "code": "7100",
+      "label": "기타법인",
+      "net": 855891000000.0,
+      "buy": 959415000000.0,
+      "sell": 103524000000.0
+     },
+     {
+      "code": "9001",
+      "label": "기타외국인",
+      "net": -10387000000.0,
+      "buy": 11080000000.0,
+      "sell": 21467000000.0
+     }
+    ]
+   },
+   "history": [
+    {
+     "date": "2026-11-03",
+     "individual": 1638798000000.0,
+     "foreign": -1522982000000.0,
+     "institution": -494083000000.0
+    },
+    {
+     "date": "2026-11-04",
+     "individual": 962929000000.0,
+     "foreign": -2446742000000.0,
+     "institution": 1133352000000.0
+    },
+    {
+     "date": "2026-11-05",
+     "individual": 2208700000000.0,
+     "foreign": -3403170000000.0,
+     "institution": 881885000000.0
+    },
+    {
+     "date": "2026-11-06",
+     "individual": 520716000000.0,
+     "foreign": -2689708000000.0,
+     "institution": 1709173000000.0
+    },
+    {
+     "date": "2026-11-09",
+     "individual": -688639000000.0,
+     "foreign": -524324000000.0,
+     "institution": 753513000000.0
+    },
+    {
+     "date": "2026-11-10",
+     "individual": -1394714000000.0,
+     "foreign": 449952000000.0,
+     "institution": 464151000000.0
+    },
+    {
+     "date": "2026-11-11",
+     "individual": -714487000000.0,
+     "foreign": 677613000000.0,
+     "institution": -503409000000.0
+    },
+    {
+     "date": "2026-11-12",
+     "individual": -268899000000.0,
+     "foreign": 412396000000.0,
+     "institution": -662415000000.0
+    },
+    {
+     "date": "2026-11-13",
+     "individual": 14501000000.0,
+     "foreign": -539466000000.0,
+     "institution": -5908000000.0
+    },
+    {
+     "date": "2026-11-16",
+     "individual": 1290381000000.0,
+     "foreign": -1334806000000.0,
+     "institution": -456177000000.0
+    },
+    {
+     "date": "2026-11-17",
+     "individual": 430970000000.0,
+     "foreign": -1411954000000.0,
+     "institution": 513387000000.0
+    },
+    {
+     "date": "2026-11-18",
+     "individual": -616878000000.0,
+     "foreign": -334415000000.0,
+     "institution": 492597000000.0
+    },
+    {
+     "date": "2026-11-19",
+     "individual": -56046000000.0,
+     "foreign": -405440000000.0,
+     "institution": 11985000000.0
+    },
+    {
+     "date": "2026-11-20",
+     "individual": 1538144000000.0,
+     "foreign": -1104200000000.0,
+     "institution": -933020000000.0
+    },
+    {
+     "date": "2026-11-23",
+     "individual": -353236000000.0,
+     "foreign": -246055000000.0,
+     "institution": 175844000000.0
+    },
+    {
+     "date": "2026-11-24",
+     "individual": -2134990000000.0,
+     "foreign": 826965000000.0,
+     "institution": 873401000000.0
+    },
+    {
+     "date": "2026-11-25",
+     "individual": 1344868000000.0,
+     "foreign": -1828334000000.0,
+     "institution": 3946000000.0
+    },
+    {
+     "date": "2026-11-26",
+     "individual": -1074789000000.0,
+     "foreign": -84113000000.0,
+     "institution": 752904000000.0
+    },
+    {
+     "date": "2026-11-27",
+     "individual": -1791565000000.0,
+     "foreign": 1167485000000.0,
+     "institution": 219001000000.0
+    },
+    {
+     "date": "2026-11-30",
+     "individual": -2724853000000.0,
+     "foreign": 2908599000000.0,
+     "institution": -1029251000000.0
+    }
+   ]
+  },
+  "KOSDAQ": {
+   "label": "코스닥",
+   "latest": {
+    "date": "2026-11-30",
+    "individual": {
+     "net": -206145000000.0,
+     "buy": 4082395000000.0,
+     "sell": 4288540000000.0
+    },
+    "foreign": {
+     "net": -69310000000.0,
+     "buy": 1917619000000.0,
+     "sell": 1986929000000.0
+    },
+    "institution": {
+     "net": 286415000000.0,
+     "buy": 842308000000.0,
+     "sell": 555893000000.0
+    },
+    "institution_detail": [
+     {
+      "code": "1000",
+      "label": "금융투자",
+      "net": 158075000000.0,
+      "buy": 401414000000.0,
+      "sell": 243339000000.0
+     },
+     {
+      "code": "2000",
+      "label": "보험",
+      "net": 1861000000.0,
+      "buy": 19646000000.0,
+      "sell": 17785000000.0
+     },
+     {
+      "code": "3000",
+      "label": "투신",
+      "net": 31060000000.0,
+      "buy": 118478000000.0,
+      "sell": 87418000000.0
+     },
+     {
+      "code": "3100",
+      "label": "사모",
+      "net": 26133000000.0,
+      "buy": 132610000000.0,
+      "sell": 106477000000.0
+     },
+     {
+      "code": "4000",
+      "label": "은행",
+      "net": -2082000000.0,
+      "buy": 810000000.0,
+      "sell": 2892000000.0
+     },
+     {
+      "code": "5000",
+      "label": "기타금융",
+      "net": -783000000.0,
+      "buy": 700000000.0,
+      "sell": 1483000000.0
+     },
+     {
+      "code": "6000",
+      "label": "연기금등",
+      "net": 72151000000.0,
+      "buy": 168650000000.0,
+      "sell": 96499000000.0
+     },
+     {
+      "code": "7100",
+      "label": "기타법인",
+      "net": -9607000000.0,
+      "buy": 52105000000.0,
+      "sell": 61712000000.0
+     },
+     {
+      "code": "9001",
+      "label": "기타외국인",
+      "net": -1351000000.0,
+      "buy": 15480000000.0,
+      "sell": 16831000000.0
+     }
+    ]
+   },
+   "history": [
+    {
+     "date": "2026-11-03",
+     "individual": 317993000000.0,
+     "foreign": -72925000000.0,
+     "institution": -235900000000.0
+    },
+    {
+     "date": "2026-11-04",
+     "individual": -70602000000.0,
+     "foreign": 10141000000.0,
+     "institution": 70407000000.0
+    },
+    {
+     "date": "2026-11-05",
+     "individual": 156817000000.0,
+     "foreign": -61112000000.0,
+     "institution": -102420000000.0
+    },
+    {
+     "date": "2026-11-06",
+     "individual": -122224000000.0,
+     "foreign": -90999000000.0,
+     "institution": 206869000000.0
+    },
+    {
+     "date": "2026-11-09",
+     "individual": -60600000000.0,
+     "foreign": -59192000000.0,
+     "institution": 111858000000.0
+    },
+    {
+     "date": "2026-11-10",
+     "individual": -55600000000.0,
+     "foreign": -147752000000.0,
+     "institution": 214706000000.0
+    },
+    {
+     "date": "2026-11-11",
+     "individual": -183812000000.0,
+     "foreign": -133949000000.0,
+     "institution": 313005000000.0
+    },
+    {
+     "date": "2026-11-12",
+     "individual": 311239000000.0,
+     "foreign": -355809000000.0,
+     "institution": 41958000000.0
+    },
+    {
+     "date": "2026-11-13",
+     "individual": -51180000000.0,
+     "foreign": -80663000000.0,
+     "institution": 125948000000.0
+    },
+    {
+     "date": "2026-11-16",
+     "individual": 367372000000.0,
+     "foreign": -201904000000.0,
+     "institution": -153505000000.0
+    },
+    {
+     "date": "2026-11-17",
+     "individual": 108126000000.0,
+     "foreign": -89816000000.0,
+     "institution": -26477000000.0
+    },
+    {
+     "date": "2026-11-18",
+     "individual": -121516000000.0,
+     "foreign": -48640000000.0,
+     "institution": 179449000000.0
+    },
+    {
+     "date": "2026-11-19",
+     "individual": -6419000000.0,
+     "foreign": -216657000000.0,
+     "institution": 225726000000.0
+    },
+    {
+     "date": "2026-11-20",
+     "individual": 280262000000.0,
+     "foreign": -161998000000.0,
+     "institution": -106456000000.0
+    },
+    {
+     "date": "2026-11-23",
+     "individual": -169424000000.0,
+     "foreign": -36550000000.0,
+     "institution": 194980000000.0
+    },
+    {
+     "date": "2026-11-24",
+     "individual": -336644000000.0,
+     "foreign": 130924000000.0,
+     "institution": 222459000000.0
+    },
+    {
+     "date": "2026-11-25",
+     "individual": -51647000000.0,
+     "foreign": 16833000000.0,
+     "institution": 28147000000.0
+    },
+    {
+     "date": "2026-11-26",
+     "individual": -133879000000.0,
+     "foreign": -109609000000.0,
+     "institution": 237831000000.0
+    },
+    {
+     "date": "2026-11-27",
+     "individual": -882832000000.0,
+     "foreign": 301693000000.0,
+     "institution": 587853000000.0
+    },
+    {
+     "date": "2026-11-30",
+     "individual": -206145000000.0,
+     "foreign": -69310000000.0,
+     "institution": 286415000000.0
+    }
+   ]
+  },
+  "FUTURES": {
+   "label": "선물(코스피200)",
+   "latest": {
+    "date": "2026-11-30",
+    "individual": {
+     "net": -2932197000000.0,
+     "buy": 7433868000000.0,
+     "sell": 10366065000000.0
+    },
+    "foreign": {
+     "net": 2839804000000.0,
+     "buy": 16076708000000.0,
+     "sell": 13236904000000.0
+    },
+    "institution": {
+     "net": -742359000000.0,
+     "buy": 5529140000000.0,
+     "sell": 6271499000000.0
+    },
+    "institution_detail": [
+     {
+      "code": "1000",
+      "label": "금융투자",
+      "net": -1562677000000.0,
+      "buy": 973415000000.0,
+      "sell": 2536092000000.0
+     },
+     {
+      "code": "2000",
+      "label": "보험",
+      "net": -3352000000.0,
+      "buy": 138187000000.0,
+      "sell": 141539000000.0
+     },
+     {
+      "code": "3000",
+      "label": "투신",
+      "net": 466000000000.0,
+      "buy": 844770000000.0,
+      "sell": 378770000000.0
+     },
+     {
+      "code": "3100",
+      "label": "사모",
+      "net": 24056000000.0,
+      "buy": 452334000000.0,
+      "sell": 428278000000.0
+     },
+     {
+      "code": "4000",
+      "label": "은행",
+      "net": 4072000000.0,
+      "buy": 9917000000.0,
+      "sell": 5845000000.0
+     },
+     {
+      "code": "5000",
+      "label": "기타금융",
+      "net": 12090000000.0,
+      "buy": 18604000000.0,
+      "sell": 6514000000.0
+     },
+     {
+      "code": "6000",
+      "label": "연기금등",
+      "net": 317452000000.0,
+      "buy": 3091913000000.0,
+      "sell": 2774461000000.0
+     },
+     {
+      "code": "7100",
+      "label": "기타법인",
+      "net": 846516000000.0,
+      "buy": 1011761000000.0,
+      "sell": 165245000000.0
+     },
+     {
+      "code": "9001",
+      "label": "기타외국인",
+      "net": -11761000000.0,
+      "buy": 26567000000.0,
+      "sell": 38328000000.0
+     }
+    ]
+   },
+   "history": [
+    {
+     "date": "2026-11-03",
+     "individual": 1956791000000.0,
+     "foreign": -1595907000000.0,
+     "institution": -729983000000.0
+    },
+    {
+     "date": "2026-11-04",
+     "individual": 892327000000.0,
+     "foreign": -2436601000000.0,
+     "institution": 1203759000000.0
+    },
+    {
+     "date": "2026-11-05",
+     "individual": 2365517000000.0,
+     "foreign": -3464282000000.0,
+     "institution": 779465000000.0
+    },
+    {
+     "date": "2026-11-06",
+     "individual": 398492000000.0,
+     "foreign": -2780707000000.0,
+     "institution": 1916042000000.0
+    },
+    {
+     "date": "2026-11-09",
+     "individual": -749239000000.0,
+     "foreign": -583516000000.0,
+     "institution": 865371000000.0
+    },
+    {
+     "date": "2026-11-10",
+     "individual": -1450314000000.0,
+     "foreign": 302200000000.0,
+     "institution": 678857000000.0
+    },
+    {
+     "date": "2026-11-11",
+     "individual": -898299000000.0,
+     "foreign": 543664000000.0,
+     "institution": -190404000000.0
+    },
+    {
+     "date": "2026-11-12",
+     "individual": 42340000000.0,
+     "foreign": 56587000000.0,
+     "institution": -620457000000.0
+    },
+    {
+     "date": "2026-11-13",
+     "individual": -36679000000.0,
+     "foreign": -620129000000.0,
+     "institution": 120040000000.0
+    },
+    {
+     "date": "2026-11-16",
+     "individual": 1657753000000.0,
+     "foreign": -1536710000000.0,
+     "institution": -609682000000.0
+    },
+    {
+     "date": "2026-11-17",
+     "individual": 539096000000.0,
+     "foreign": -1501770000000.0,
+     "institution": 486910000000.0
+    },
+    {
+     "date": "2026-11-18",
+     "individual": -738394000000.0,
+     "foreign": -383055000000.0,
+     "institution": 672046000000.0
+    },
+    {
+     "date": "2026-11-19",
+     "individual": -62465000000.0,
+     "foreign": -622097000000.0,
+     "institution": 237711000000.0
+    },
+    {
+     "date": "2026-11-20",
+     "individual": 1818406000000.0,
+     "foreign": -1266198000000.0,
+     "institution": -1039476000000.0
+    },
+    {
+     "date": "2026-11-23",
+     "individual": -522660000000.0,
+     "foreign": -282605000000.0,
+     "institution": 370824000000.0
+    },
+    {
+     "date": "2026-11-24",
+     "individual": -2471634000000.0,
+     "foreign": 957889000000.0,
+     "institution": 1095860000000.0
+    },
+    {
+     "date": "2026-11-25",
+     "individual": 1293221000000.0,
+     "foreign": -1811501000000.0,
+     "institution": 32093000000.0
+    },
+    {
+     "date": "2026-11-26",
+     "individual": -1208668000000.0,
+     "foreign": -193722000000.0,
+     "institution": 990735000000.0
+    },
+    {
+     "date": "2026-11-27",
+     "individual": -2674397000000.0,
+     "foreign": 1469178000000.0,
+     "institution": 806854000000.0
+    },
+    {
+     "date": "2026-11-30",
+     "individual": -2932197000000.0,
+     "foreign": 2839804000000.0,
+     "institution": -742359000000.0
+    }
+   ]
+  }
+ },
+ "ranking": {
+  "KOSPI": {
+   "trading_value": [
+    {
+     "code": "000660",
+     "name": "SK하이닉스",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 1240000.0,
+     "change": 130000.0,
+     "change_rate": 11.71,
+     "volume": 6158102.0,
+     "value": 7449184000000.0,
+     "market_cap": 876430875000000.0,
+     "foreign_hold_rate": 49.29,
+     "high52": 2987000.0,
+     "low52": 525000.0
+    },
+    {
+     "code": "005930",
+     "name": "삼성전자",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 190800.0,
+     "change": 11700.0,
+     "change_rate": 6.53,
+     "volume": 22175273.0,
+     "value": 4170791000000.0,
+     "market_cap": 1115469958000000.0,
+     "foreign_hold_rate": 45.91,
+     "high52": 374500.0,
+     "low52": 99900.0
+    },
+    {
+     "code": "009150",
+     "name": "삼성전기",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 917000.0,
+     "change": 96000.0,
+     "change_rate": 11.69,
+     "volume": 1189708.0,
+     "value": 1061349000000.0,
+     "market_cap": 68494119000000.0,
+     "foreign_hold_rate": 34.76,
+     "high52": 2417000.0,
+     "low52": 243500.0
+    },
+    {
+     "code": "005935",
+     "name": "삼성전자우",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 154800.0,
+     "change": 9800.0,
+     "change_rate": 6.76,
+     "volume": 5845585.0,
+     "value": 893022000000.0,
+     "market_cap": 124207062000000.0,
+     "foreign_hold_rate": 74.61,
+     "high52": 243500.0,
+     "low52": 75100.0
+    },
+    {
+     "code": "402340",
+     "name": "SK스퀘어",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 772000.0,
+     "change": 85000.0,
+     "change_rate": 12.37,
+     "volume": 816224.0,
+     "value": 615534000000.0,
+     "market_cap": 101845326000000.0,
+     "foreign_hold_rate": 46.06,
+     "high52": 2189000.0,
+     "low52": 273500.0
+    },
+    {
+     "code": "105560",
+     "name": "KB금융",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 145600.0,
+     "change": 600.0,
+     "change_rate": 0.41,
+     "volume": 2075186.0,
+     "value": 301858000000.0,
+     "market_cap": 51642534000000.0,
+     "foreign_hold_rate": 78.04,
+     "high52": 194500.0,
+     "low52": 121400.0
+    },
+    {
+     "code": "006400",
+     "name": "삼성SDI",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 472000.0,
+     "change": 19500.0,
+     "change_rate": 4.31,
+     "volume": 579207.0,
+     "value": 269113000000.0,
+     "market_cap": 38036370000000.0,
+     "foreign_hold_rate": 24.48,
+     "high52": 723000.0,
+     "low52": 259000.0
+    },
+    {
+     "code": "086790",
+     "name": "하나금융지주",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 118500.0,
+     "change": 300.0,
+     "change_rate": 0.25,
+     "volume": 2092580.0,
+     "value": 248601000000.0,
+     "market_cap": 31886478000000.0,
+     "foreign_hold_rate": 68.67,
+     "high52": 142500.0,
+     "low52": 91000.0
+    },
+    {
+     "code": "066570",
+     "name": "LG전자",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 154300.0,
+     "change": 9500.0,
+     "change_rate": 6.56,
+     "volume": 1277297.0,
+     "value": 195883000000.0,
+     "market_cap": 25133099000000.0,
+     "foreign_hold_rate": 29.26,
+     "high52": 438000.0,
+     "low52": 85100.0
+    },
+    {
+     "code": "005380",
+     "name": "현대차",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 281000.0,
+     "change": 12000.0,
+     "change_rate": 4.46,
+     "volume": 693449.0,
+     "value": 194214000000.0,
+     "market_cap": 57174084000000.0,
+     "foreign_hold_rate": 23.68,
+     "high52": 783000.0,
+     "low52": 240500.0
+    },
+    {
+     "code": "055550",
+     "name": "신한지주",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 85300.0,
+     "change": 1400.0,
+     "change_rate": 1.67,
+     "volume": 2145063.0,
+     "value": 182896000000.0,
+     "market_cap": 39486369000000.0,
+     "foreign_hold_rate": 61.62,
+     "high52": 116500.0,
+     "low52": 74600.0
+    },
+    {
+     "code": "035420",
+     "name": "NAVER",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 164400.0,
+     "change": 1000.0,
+     "change_rate": 0.61,
+     "volume": 1104736.0,
+     "value": 180737000000.0,
+     "market_cap": 26087810000000.0,
+     "foreign_hold_rate": 34.9,
+     "high52": 304000.0,
+     "low52": 144900.0
+    },
+    {
+     "code": "000270",
+     "name": "기아",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 97800.0,
+     "change": 3100.0,
+     "change_rate": 3.27,
+     "volume": 1735609.0,
+     "value": 170671000000.0,
+     "market_cap": 38182391000000.0,
+     "foreign_hold_rate": 38.47,
+     "high52": 212500.0,
+     "low52": 83800.0
+    },
+    {
+     "code": "034020",
+     "name": "두산에너빌리티",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 47100.0,
+     "change": 3200.0,
+     "change_rate": 7.29,
+     "volume": 3351311.0,
+     "value": 155748000000.0,
+     "market_cap": 30170429000000.0,
+     "foreign_hold_rate": 22.4,
+     "high52": 139200.0,
+     "low52": 38400.0
+    },
+    {
+     "code": "032830",
+     "name": "삼성생명",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 260000.0,
+     "change": 24500.0,
+     "change_rate": 10.4,
+     "volume": 595977.0,
+     "value": 153356000000.0,
+     "market_cap": 52000000000000.0,
+     "foreign_hold_rate": 22.6,
+     "high52": 516500.0,
+     "low52": 150500.0
+    },
+    {
+     "code": "012330",
+     "name": "현대모비스",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 355000.0,
+     "change": 16000.0,
+     "change_rate": 4.72,
+     "volume": 400068.0,
+     "value": 141967000000.0,
+     "market_cap": 31886307000000.0,
+     "foreign_hold_rate": 36.71,
+     "high52": 822000.0,
+     "low52": 302000.0
+    },
+    {
+     "code": "042700",
+     "name": "한미반도체",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 168100.0,
+     "change": 6900.0,
+     "change_rate": 4.28,
+     "volume": 851542.0,
+     "value": 140284000000.0,
+     "market_cap": 16021980000000.0,
+     "foreign_hold_rate": 7.62,
+     "high52": 426000.0,
+     "low52": 114700.0
+    },
+    {
+     "code": "011070",
+     "name": "LG이노텍",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 319000.0,
+     "change": 43500.0,
+     "change_rate": 15.79,
+     "volume": 447331.0,
+     "value": 138901000000.0,
+     "market_cap": 7548977000000.0,
+     "foreign_hold_rate": 26.65,
+     "high52": 1788000.0,
+     "low52": 226000.0
+    },
+    {
+     "code": "034730",
+     "name": "SK",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 523000.0,
+     "change": 46000.0,
+     "change_rate": 9.64,
+     "volume": 266723.0,
+     "value": 138345000000.0,
+     "market_cap": 37918913000000.0,
+     "foreign_hold_rate": 30.99,
+     "high52": 883000.0,
+     "low52": 243000.0
+    },
+    {
+     "code": "298040",
+     "name": "효성중공업",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 1877000.0,
+     "change": 153000.0,
+     "change_rate": 8.87,
+     "volume": 73004.0,
+     "value": 136553000000.0,
+     "market_cap": 17502176000000.0,
+     "foreign_hold_rate": 25.31,
+     "high52": 4742000.0,
+     "low52": 1489000.0
+    },
+    {
+     "code": "068270",
+     "name": "셀트리온",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 221500.0,
+     "change": 500.0,
+     "change_rate": 0.23,
+     "volume": 609119.0,
+     "value": 134652000000.0,
+     "market_cap": 51416615000000.0,
+     "foreign_hold_rate": 25.81,
+     "high52": 251000.0,
+     "low52": 158500.0
+    },
+    {
+     "code": "316140",
+     "name": "우리금융지주",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 31250.0,
+     "change": 150.0,
+     "change_rate": 0.48,
+     "volume": 4092515.0,
+     "value": 127800000000.0,
+     "market_cap": 23022787000000.0,
+     "foreign_hold_rate": 50.47,
+     "high52": 41500.0,
+     "low52": 26600.0
+    },
+    {
+     "code": "267260",
+     "name": "HD현대일렉트릭",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 453000.0,
+     "change": 34500.0,
+     "change_rate": 8.24,
+     "volume": 279091.0,
+     "value": 125341000000.0,
+     "market_cap": 16329352000000.0,
+     "foreign_hold_rate": 33.81,
+     "high52": 1430000.0,
+     "low52": 346000.0
+    },
+    {
+     "code": "207940",
+     "name": "삼성바이오로직스",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 1344000.0,
+     "change": -7000.0,
+     "change_rate": -0.52,
+     "volume": 92947.0,
+     "value": 124669000000.0,
+     "market_cap": 65265918000000.0,
+     "foreign_hold_rate": 12.31,
+     "high52": 1987000.0,
+     "low52": 1150000.0
+    },
+    {
+     "code": "278470",
+     "name": "에이피알",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 305500.0,
+     "change": 6000.0,
+     "change_rate": 2.0,
+     "volume": 398663.0,
+     "value": 120692000000.0,
+     "market_cap": 11437356000000.0,
+     "foreign_hold_rate": 38.66,
+     "high52": 475000.0,
+     "low52": 210000.0
+    },
+    {
+     "code": "000810",
+     "name": "삼성화재",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 552000.0,
+     "change": 28000.0,
+     "change_rate": 5.34,
+     "volume": 209201.0,
+     "value": 114711000000.0,
+     "market_cap": 24645405000000.0,
+     "foreign_hold_rate": 56.7,
+     "high52": 757000.0,
+     "low52": 419000.0
+    },
+    {
+     "code": "010120",
+     "name": "LS ELECTRIC",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 131500.0,
+     "change": 9800.0,
+     "change_rate": 8.05,
+     "volume": 876126.0,
+     "value": 113827000000.0,
+     "market_cap": 19725000000000.0,
+     "foreign_hold_rate": 18.75,
+     "high52": 907000.0,
+     "low52": 105000.0
+    },
+    {
+     "code": "039490",
+     "name": "키움증권",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 256000.0,
+     "change": 23000.0,
+     "change_rate": 9.87,
+     "volume": 435869.0,
+     "value": 111792000000.0,
+     "market_cap": 6714448000000.0,
+     "foreign_hold_rate": 27.88,
+     "high52": 517000.0,
+     "low52": 178300.0
+    },
+    {
+     "code": "028260",
+     "name": "삼성물산",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 275500.0,
+     "change": 16500.0,
+     "change_rate": 6.37,
+     "volume": 407280.0,
+     "value": 111379000000.0,
+     "market_cap": 44677168000000.0,
+     "foreign_hold_rate": 30.29,
+     "high52": 565000.0,
+     "low52": 222000.0
+    },
+    {
+     "code": "012450",
+     "name": "한화에어로스페이스",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 680000.0,
+     "change": 17000.0,
+     "change_rate": 2.56,
+     "volume": 156964.0,
+     "value": 106190000000.0,
+     "market_cap": 35063112000000.0,
+     "foreign_hold_rate": 44.83,
+     "high52": 1655000.0,
+     "low52": 567000.0
+    }
+   ],
+   "gainers": [
+    {
+     "code": "093240",
+     "name": "형지엘리트",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 1791.0,
+     "change": 413.0,
+     "change_rate": 29.97,
+     "volume": 718248.0,
+     "value": 1286000000.0,
+     "market_cap": 21989000000.0,
+     "foreign_hold_rate": 1.55,
+     "high52": 2665.0,
+     "low52": 292.0
+    },
+    {
+     "code": "001380",
+     "name": "SG글로벌",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 703.0,
+     "change": 162.0,
+     "change_rate": 29.94,
+     "volume": 292853.0,
+     "value": 199000000.0,
+     "market_cap": 15804000000.0,
+     "foreign_hold_rate": 1.79,
+     "high52": 2270.0,
+     "low52": 496.0
+    },
+    {
+     "code": "014990",
+     "name": "인디에프",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 2760.0,
+     "change": 635.0,
+     "change_rate": 29.88,
+     "volume": 2034269.0,
+     "value": 5382000000.0,
+     "market_cap": 41462000000.0,
+     "foreign_hold_rate": 0.9,
+     "high52": 4970.0,
+     "low52": 458.0
+    },
+    {
+     "code": "003680",
+     "name": "한성기업",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 4240.0,
+     "change": 975.0,
+     "change_rate": 29.86,
+     "volume": 424749.0,
+     "value": 1697000000.0,
+     "market_cap": 26328000000.0,
+     "foreign_hold_rate": 6.25,
+     "high52": 17340.0,
+     "low52": 3050.0
+    },
+    {
+     "code": "025560",
+     "name": "미래산업",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 5980.0,
+     "change": 1055.0,
+     "change_rate": 21.42,
+     "volume": 1622481.0,
+     "value": 9511000000.0,
+     "market_cap": 166116000000.0,
+     "foreign_hold_rate": 5.55,
+     "high52": 67000.0,
+     "low52": 4105.0
+    },
+    {
+     "code": "000500",
+     "name": "가온전선",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 242500.0,
+     "change": 34500.0,
+     "change_rate": 16.59,
+     "volume": 208207.0,
+     "value": 48960000000.0,
+     "market_cap": 7221069000000.0,
+     "foreign_hold_rate": 1.74,
+     "high52": 635000.0,
+     "low52": 70000.0
+    },
+    {
+     "code": "025750",
+     "name": "한솔홈데코",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 865.0,
+     "change": 118.0,
+     "change_rate": 15.8,
+     "volume": 512449.0,
+     "value": 440000000.0,
+     "market_cap": 13937000000.0,
+     "foreign_hold_rate": 3.64,
+     "high52": 2930.0,
+     "low52": 533.0
+    },
+    {
+     "code": "011070",
+     "name": "LG이노텍",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 319000.0,
+     "change": 43500.0,
+     "change_rate": 15.79,
+     "volume": 447331.0,
+     "value": 138901000000.0,
+     "market_cap": 7548977000000.0,
+     "foreign_hold_rate": 26.65,
+     "high52": 1788000.0,
+     "low52": 226000.0
+    },
+    {
+     "code": "033240",
+     "name": "자화전자",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 16720.0,
+     "change": 2270.0,
+     "change_rate": 15.71,
+     "volume": 229545.0,
+     "value": 3727000000.0,
+     "market_cap": 361243000000.0,
+     "foreign_hold_rate": 13.04,
+     "high52": 60000.0,
+     "low52": 12330.0
+    },
+    {
+     "code": "317400",
+     "name": "자이에스앤디",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 7310.0,
+     "change": 970.0,
+     "change_rate": 15.3,
+     "volume": 875381.0,
+     "value": 5996000000.0,
+     "market_cap": 283500000000.0,
+     "foreign_hold_rate": 6.64,
+     "high52": 11920.0,
+     "low52": 3210.0
+    },
+    {
+     "code": "007110",
+     "name": "일신석재",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 2055.0,
+     "change": 267.0,
+     "change_rate": 14.93,
+     "volume": 260487.0,
+     "value": 538000000.0,
+     "market_cap": 31834000000.0,
+     "foreign_hold_rate": 0.0,
+     "high52": 3300.0,
+     "low52": 500.0
+    },
+    {
+     "code": "009155",
+     "name": "삼성전기우",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 328500.0,
+     "change": 40500.0,
+     "change_rate": 14.06,
+     "volume": 34716.0,
+     "value": 10932000000.0,
+     "market_cap": 954944000000.0,
+     "foreign_hold_rate": 30.82,
+     "high52": 1008000.0,
+     "low52": 113100.0
+    },
+    {
+     "code": "004870",
+     "name": "티웨이홀딩스",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 1075.0,
+     "change": 132.0,
+     "change_rate": 14.0,
+     "volume": 27966.0,
+     "value": 27000000.0,
+     "market_cap": 24330000000.0,
+     "foreign_hold_rate": 1.08,
+     "high52": 1622.0,
+     "low52": 230.0
+    },
+    {
+     "code": "007120",
+     "name": "미래아이앤지",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 1030.0,
+     "change": 126.0,
+     "change_rate": 13.94,
+     "volume": 233401.0,
+     "value": 225000000.0,
+     "market_cap": 28142000000.0,
+     "foreign_hold_rate": 1.88,
+     "high52": 2990.0,
+     "low52": 806.0
+    },
+    {
+     "code": "298000",
+     "name": "효성화학",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 36350.0,
+     "change": 4350.0,
+     "change_rate": 13.59,
+     "volume": 22546.0,
+     "value": 809000000.0,
+     "market_cap": 137832000000.0,
+     "foreign_hold_rate": 2.02,
+     "high52": 87500.0,
+     "low52": 27200.0
+    },
+    {
+     "code": "000150",
+     "name": "두산",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 642000.0,
+     "change": 75000.0,
+     "change_rate": 13.23,
+     "volume": 167918.0,
+     "value": 103854000000.0,
+     "market_cap": 9140417000000.0,
+     "foreign_hold_rate": 20.04,
+     "high52": 2489000.0,
+     "low52": 494000.0
+    },
+    {
+     "code": "006805",
+     "name": "미래에셋증권우",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 9560.0,
+     "change": 1080.0,
+     "change_rate": 12.74,
+     "volume": 62770.0,
+     "value": 585000000.0,
+     "market_cap": 128621000000.0,
+     "foreign_hold_rate": 9.4,
+     "high52": 29900.0,
+     "low52": 7020.0
+    },
+    {
+     "code": "465770",
+     "name": "STX그린로지스",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 1648.0,
+     "change": 184.0,
+     "change_rate": 12.57,
+     "volume": 191969.0,
+     "value": 312000000.0,
+     "market_cap": 11895000000.0,
+     "foreign_hold_rate": 4.17,
+     "high52": 9600.0,
+     "low52": 1290.0
+    },
+    {
+     "code": "402340",
+     "name": "SK스퀘어",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 772000.0,
+     "change": 85000.0,
+     "change_rate": 12.37,
+     "volume": 816224.0,
+     "value": 615534000000.0,
+     "market_cap": 101845326000000.0,
+     "foreign_hold_rate": 46.06,
+     "high52": 2189000.0,
+     "low52": 273500.0
+    },
+    {
+     "code": "004270",
+     "name": "남성",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 3235.0,
+     "change": 350.0,
+     "change_rate": 12.13,
+     "volume": 18281.0,
+     "value": 57000000.0,
+     "market_cap": 14752000000.0,
+     "foreign_hold_rate": 1.82,
+     "high52": 8050.0,
+     "low52": 681.0
+    },
+    {
+     "code": "000660",
+     "name": "SK하이닉스",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 1240000.0,
+     "change": 130000.0,
+     "change_rate": 11.71,
+     "volume": 6158102.0,
+     "value": 7449184000000.0,
+     "market_cap": 876430875000000.0,
+     "foreign_hold_rate": 49.29,
+     "high52": 2987000.0,
+     "low52": 525000.0
+    },
+    {
+     "code": "009150",
+     "name": "삼성전기",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 917000.0,
+     "change": 96000.0,
+     "change_rate": 11.69,
+     "volume": 1189708.0,
+     "value": 1061349000000.0,
+     "market_cap": 68494119000000.0,
+     "foreign_hold_rate": 34.76,
+     "high52": 2417000.0,
+     "low52": 243500.0
+    },
+    {
+     "code": "281820",
+     "name": "케이씨텍",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 92400.0,
+     "change": 9500.0,
+     "change_rate": 11.46,
+     "volume": 318130.0,
+     "value": 29260000000.0,
+     "market_cap": 1829396000000.0,
+     "foreign_hold_rate": 11.82,
+     "high52": 134100.0,
+     "low52": 35100.0
+    },
+    {
+     "code": "011390",
+     "name": "부산산업",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 39000.0,
+     "change": 4000.0,
+     "change_rate": 11.43,
+     "volume": 7014.0,
+     "value": 267000000.0,
+     "market_cap": 41184000000.0,
+     "foreign_hold_rate": 2.05,
+     "high52": 88100.0,
+     "low52": 31300.0
+    },
+    {
+     "code": "007660",
+     "name": "이수페타시스",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 75800.0,
+     "change": 7400.0,
+     "change_rate": 10.82,
+     "volume": 1142760.0,
+     "value": 84343000000.0,
+     "market_cap": 5564418000000.0,
+     "foreign_hold_rate": 14.76,
+     "high52": 164400.0,
+     "low52": 57900.0
+    },
+    {
+     "code": "062040",
+     "name": "산일전기",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 114700.0,
+     "change": 11200.0,
+     "change_rate": 10.82,
+     "volume": 218812.0,
+     "value": 24535000000.0,
+     "market_cap": 3514734000000.0,
+     "foreign_hold_rate": 17.46,
+     "high52": 341000.0,
+     "low52": 92100.0
+    },
+    {
+     "code": "00680K",
+     "name": "미래에셋증권2우B",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 8950.0,
+     "change": 850.0,
+     "change_rate": 10.49,
+     "volume": 473751.0,
+     "value": 4176000000.0,
+     "market_cap": 1139076000000.0,
+     "foreign_hold_rate": 22.67,
+     "high52": 24350.0,
+     "low52": 6620.0
+    },
+    {
+     "code": "032830",
+     "name": "삼성생명",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 260000.0,
+     "change": 24500.0,
+     "change_rate": 10.4,
+     "volume": 595977.0,
+     "value": 153356000000.0,
+     "market_cap": 52000000000000.0,
+     "foreign_hold_rate": 22.6,
+     "high52": 516500.0,
+     "low52": 150500.0
+    },
+    {
+     "code": "353200",
+     "name": "대덕전자",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 80400.0,
+     "change": 7500.0,
+     "change_rate": 10.29,
+     "volume": 1003017.0,
+     "value": 78383000000.0,
+     "market_cap": 3973120000000.0,
+     "foreign_hold_rate": 14.7,
+     "high52": 198000.0,
+     "low52": 41550.0
+    },
+    {
+     "code": "079900",
+     "name": "전진건설로봇",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 41050.0,
+     "change": 3800.0,
+     "change_rate": 10.2,
+     "volume": 256516.0,
+     "value": 10492000000.0,
+     "market_cap": 599023000000.0,
+     "foreign_hold_rate": 0.65,
+     "high52": 74350.0,
+     "low52": 25600.0
+    }
+   ],
+   "foreign_net_buy": [
+    {
+     "code": "005930",
+     "name": "삼성전자",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 190800.0,
+     "change": 11700.0,
+     "change_rate": 6.53,
+     "volume": 22175273.0,
+     "value": 4170791000000.0,
+     "market_cap": 1115469958000000.0,
+     "foreign_hold_rate": 45.91,
+     "high52": 374500.0,
+     "low52": 99900.0
+    },
+    {
+     "code": "000660",
+     "name": "SK하이닉스",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 1240000.0,
+     "change": 130000.0,
+     "change_rate": 11.71,
+     "volume": 6158102.0,
+     "value": 7449184000000.0,
+     "market_cap": 876430875000000.0,
+     "foreign_hold_rate": 49.29,
+     "high52": 2987000.0,
+     "low52": 525000.0
+    },
+    {
+     "code": "028670",
+     "name": "팬오션",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 5050.0,
+     "change": 125.0,
+     "change_rate": 2.54,
+     "volume": 2008557.0,
+     "value": 10095000000.0,
+     "market_cap": 2699576000000.0,
+     "foreign_hold_rate": 18.72,
+     "high52": 7830.0,
+     "low52": 3740.0
+    },
+    {
+     "code": "034220",
+     "name": "LG디스플레이",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 6900.0,
+     "change": 140.0,
+     "change_rate": 2.07,
+     "volume": 2637653.0,
+     "value": 18140000000.0,
+     "market_cap": 3450000000000.0,
+     "foreign_hold_rate": 24.74,
+     "high52": 17950.0,
+     "low52": 6380.0
+    },
+    {
+     "code": "055550",
+     "name": "신한지주",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 85300.0,
+     "change": 1400.0,
+     "change_rate": 1.67,
+     "volume": 2145063.0,
+     "value": 182896000000.0,
+     "market_cap": 39486369000000.0,
+     "foreign_hold_rate": 61.62,
+     "high52": 116500.0,
+     "low52": 74600.0
+    },
+    {
+     "code": "017670",
+     "name": "SK텔레콤",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 67400.0,
+     "change": 2200.0,
+     "change_rate": 3.37,
+     "volume": 1147608.0,
+     "value": 76501000000.0,
+     "market_cap": 14476849000000.0,
+     "foreign_hold_rate": 34.91,
+     "high52": 139500.0,
+     "low52": 52400.0
+    },
+    {
+     "code": "009150",
+     "name": "삼성전기",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 917000.0,
+     "change": 96000.0,
+     "change_rate": 11.69,
+     "volume": 1189708.0,
+     "value": 1061349000000.0,
+     "market_cap": 68494119000000.0,
+     "foreign_hold_rate": 34.76,
+     "high52": 2417000.0,
+     "low52": 243500.0
+    },
+    {
+     "code": "003490",
+     "name": "대한항공",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 31250.0,
+     "change": 1100.0,
+     "change_rate": 3.65,
+     "volume": 2284347.0,
+     "value": 70824000000.0,
+     "market_cap": 11506894000000.0,
+     "foreign_hold_rate": 27.72,
+     "high52": 32950.0,
+     "low52": 21600.0
+    },
+    {
+     "code": "028050",
+     "name": "삼성E&A",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 61300.0,
+     "change": 2700.0,
+     "change_rate": 4.61,
+     "volume": 1349157.0,
+     "value": 81717000000.0,
+     "market_cap": 12014800000000.0,
+     "foreign_hold_rate": 40.24,
+     "high52": 70300.0,
+     "low52": 23150.0
+    },
+    {
+     "code": "279570",
+     "name": "케이뱅크",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 5330.0,
+     "change": 120.0,
+     "change_rate": 2.3,
+     "volume": 2694372.0,
+     "value": 14428000000.0,
+     "market_cap": 2162355000000.0,
+     "foreign_hold_rate": 2.46,
+     "high52": 9880.0,
+     "low52": 5010.0
+    },
+    {
+     "code": "011200",
+     "name": "HMM",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 22750.0,
+     "change": 350.0,
+     "change_rate": 1.56,
+     "volume": 2000998.0,
+     "value": 45454000000.0,
+     "market_cap": 21458663000000.0,
+     "foreign_hold_rate": 9.86,
+     "high52": 24950.0,
+     "low52": 17910.0
+    },
+    {
+     "code": "089590",
+     "name": "제주항공",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 8170.0,
+     "change": 190.0,
+     "change_rate": 2.38,
+     "volume": 723565.0,
+     "value": 5904000000.0,
+     "market_cap": 658836000000.0,
+     "foreign_hold_rate": 8.87,
+     "high52": 9370.0,
+     "low52": 3985.0
+    },
+    {
+     "code": "005935",
+     "name": "삼성전자우",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 154800.0,
+     "change": 9800.0,
+     "change_rate": 6.76,
+     "volume": 5845585.0,
+     "value": 893022000000.0,
+     "market_cap": 124207062000000.0,
+     "foreign_hold_rate": 74.61,
+     "high52": 243500.0,
+     "low52": 75100.0
+    },
+    {
+     "code": "005880",
+     "name": "대한해운",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 2045.0,
+     "change": 70.0,
+     "change_rate": 3.54,
+     "volume": 1392430.0,
+     "value": 2825000000.0,
+     "market_cap": 660018000000.0,
+     "foreign_hold_rate": 12.57,
+     "high52": 3385.0,
+     "low52": 1650.0
+    },
+    {
+     "code": "204620",
+     "name": "글로벌텍스프리",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 6590.0,
+     "change": 10.0,
+     "change_rate": 0.15,
+     "volume": 1111516.0,
+     "value": 7261157000.0,
+     "market_cap": 463167000000.0,
+     "foreign_hold_rate": 26.96,
+     "high52": 6750.0,
+     "low52": 3955.0
+    }
+   ],
+   "institution_net_buy": [
+    {
+     "code": "005930",
+     "name": "삼성전자",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 190800.0,
+     "change": 11700.0,
+     "change_rate": 6.53,
+     "volume": 22175273.0,
+     "value": 4170791000000.0,
+     "market_cap": 1115469958000000.0,
+     "foreign_hold_rate": 45.91,
+     "high52": 374500.0,
+     "low52": 99900.0
+    },
+    {
+     "code": "006400",
+     "name": "삼성SDI",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 472000.0,
+     "change": 19500.0,
+     "change_rate": 4.31,
+     "volume": 579207.0,
+     "value": 269113000000.0,
+     "market_cap": 38036370000000.0,
+     "foreign_hold_rate": 24.48,
+     "high52": 723000.0,
+     "low52": 259000.0
+    },
+    {
+     "code": "326030",
+     "name": "SK바이오팜",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 96800.0,
+     "change": -700.0,
+     "change_rate": -0.72,
+     "volume": 301038.0,
+     "value": 29329000000.0,
+     "market_cap": 7580722000000.0,
+     "foreign_hold_rate": 10.64,
+     "high52": 140200.0,
+     "low52": 67800.0
+    },
+    {
+     "code": "277810",
+     "name": "레인보우로보틱스",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 575000.0,
+     "change": 44000.0,
+     "change_rate": 8.29,
+     "volume": 386888.0,
+     "value": 221942964000.0,
+     "market_cap": 11154918000000.0,
+     "foreign_hold_rate": 5.02,
+     "high52": 979000.0,
+     "low52": 298000.0
+    },
+    {
+     "code": "196170",
+     "name": "알테오젠",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 193000.0,
+     "change": 6700.0,
+     "change_rate": 3.6,
+     "volume": 495981.0,
+     "value": 94688698000.0,
+     "market_cap": 13446326000000.0,
+     "foreign_hold_rate": 17.22,
+     "high52": 552000.0,
+     "low52": 152500.0
+    },
+    {
+     "code": "066570",
+     "name": "LG전자",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 154300.0,
+     "change": 9500.0,
+     "change_rate": 6.56,
+     "volume": 1277297.0,
+     "value": 195883000000.0,
+     "market_cap": 25133099000000.0,
+     "foreign_hold_rate": 29.26,
+     "high52": 438000.0,
+     "low52": 85100.0
+    },
+    {
+     "code": "039490",
+     "name": "키움증권",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 256000.0,
+     "change": 23000.0,
+     "change_rate": 9.87,
+     "volume": 435869.0,
+     "value": 111792000000.0,
+     "market_cap": 6714448000000.0,
+     "foreign_hold_rate": 27.88,
+     "high52": 517000.0,
+     "low52": 178300.0
+    },
+    {
+     "code": "108490",
+     "name": "로보티즈",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 303500.0,
+     "change": 1000.0,
+     "change_rate": 0.33,
+     "volume": 477183.0,
+     "value": 145668274000.0,
+     "market_cap": 4452656000000.0,
+     "foreign_hold_rate": 6.88,
+     "high52": 464000.0,
+     "low52": 155000.0
+    },
+    {
+     "code": "086520",
+     "name": "에코프로",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 75400.0,
+     "change": 2500.0,
+     "change_rate": 3.43,
+     "volume": 912892.0,
+     "value": 68667144000.0,
+     "market_cap": 10237521000000.0,
+     "foreign_hold_rate": 17.73,
+     "high52": 190000.0,
+     "low52": 59800.0
+    },
+    {
+     "code": "036930",
+     "name": "주성엔지니어링",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 166200.0,
+     "change": 9300.0,
+     "change_rate": 5.93,
+     "volume": 1728666.0,
+     "value": 285225605000.0,
+     "market_cap": 7725162000000.0,
+     "foreign_hold_rate": 8.76,
+     "high52": 284000.0,
+     "low52": 26650.0
+    },
+    {
+     "code": "247540",
+     "name": "에코프로비엠",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 95300.0,
+     "change": 3300.0,
+     "change_rate": 3.59,
+     "volume": 461935.0,
+     "value": 43778011000.0,
+     "market_cap": 10266804000000.0,
+     "foreign_hold_rate": 14.11,
+     "high52": 260000.0,
+     "low52": 75200.0
+    },
+    {
+     "code": "298380",
+     "name": "에이비엘바이오",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 50300.0,
+     "change": 3550.0,
+     "change_rate": 7.59,
+     "volume": 804882.0,
+     "value": 39454818000.0,
+     "market_cap": 2816169000000.0,
+     "foreign_hold_rate": 14.29,
+     "high52": 257500.0,
+     "low52": 32400.0
+    },
+    {
+     "code": "128940",
+     "name": "한미약품",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 493500.0,
+     "change": 2500.0,
+     "change_rate": 0.51,
+     "volume": 110128.0,
+     "value": 55246000000.0,
+     "market_cap": 6280120000000.0,
+     "foreign_hold_rate": 10.16,
+     "high52": 647000.0,
+     "low52": 302000.0
+    },
+    {
+     "code": "278470",
+     "name": "에이피알",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 305500.0,
+     "change": 6000.0,
+     "change_rate": 2.0,
+     "volume": 398663.0,
+     "value": 120692000000.0,
+     "market_cap": 11437356000000.0,
+     "foreign_hold_rate": 38.66,
+     "high52": 475000.0,
+     "low52": 210000.0
+    }
+   ]
+  },
+  "KOSDAQ": {
+   "trading_value": [
+    {
+     "code": "036930",
+     "name": "주성엔지니어링",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 166200.0,
+     "change": 9300.0,
+     "change_rate": 5.93,
+     "volume": 1728666.0,
+     "value": 285225605000.0,
+     "market_cap": 7725162000000.0,
+     "foreign_hold_rate": 8.76,
+     "high52": 284000.0,
+     "low52": 26650.0
+    },
+    {
+     "code": "030530",
+     "name": "원익홀딩스",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 33300.0,
+     "change": 4600.0,
+     "change_rate": 16.03,
+     "volume": 7645489.0,
+     "value": 242967600000.0,
+     "market_cap": 2572024000000.0,
+     "foreign_hold_rate": 4.37,
+     "high52": 50600.0,
+     "low52": 13210.0
+    },
+    {
+     "code": "263860",
+     "name": "지니언스",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 47600.0,
+     "change": 6650.0,
+     "change_rate": 16.24,
+     "volume": 5145891.0,
+     "value": 238938547000.0,
+     "market_cap": 432188000000.0,
+     "foreign_hold_rate": 14.09,
+     "high52": 49550.0,
+     "low52": 11000.0
+    },
+    {
+     "code": "277810",
+     "name": "레인보우로보틱스",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 575000.0,
+     "change": 44000.0,
+     "change_rate": 8.29,
+     "volume": 386888.0,
+     "value": 221942964000.0,
+     "market_cap": 11154918000000.0,
+     "foreign_hold_rate": 5.02,
+     "high52": 979000.0,
+     "low52": 298000.0
+    },
+    {
+     "code": "356680",
+     "name": "엑스게이트",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 18550.0,
+     "change": 4280.0,
+     "change_rate": 29.99,
+     "volume": 12298925.0,
+     "value": 214938918000.0,
+     "market_cap": 529481000000.0,
+     "foreign_hold_rate": 1.97,
+     "high52": 30550.0,
+     "low52": 6100.0
+    },
+    {
+     "code": "0175C0",
+     "name": "유캐스트",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 13600.0,
+     "change": -5400.0,
+     "change_rate": -28.42,
+     "volume": 13040356.0,
+     "value": 201425076000.0,
+     "market_cap": 79762000000.0,
+     "foreign_hold_rate": 0.0,
+     "high52": 17500.0,
+     "low52": 13440.0
+    },
+    {
+     "code": "437730",
+     "name": "삼현",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 69100.0,
+     "change": 8600.0,
+     "change_rate": 14.21,
+     "volume": 2493614.0,
+     "value": 175779866000.0,
+     "market_cap": 2233919000000.0,
+     "foreign_hold_rate": 2.3,
+     "high52": 76900.0,
+     "low52": 25900.0
+    },
+    {
+     "code": "053800",
+     "name": "안랩",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 176200.0,
+     "change": 1700.0,
+     "change_rate": 0.97,
+     "volume": 828425.0,
+     "value": 149924999000.0,
+     "market_cap": 1960490000000.0,
+     "foreign_hold_rate": 28.25,
+     "high52": 188000.0,
+     "low52": 50800.0
+    },
+    {
+     "code": "108490",
+     "name": "로보티즈",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 303500.0,
+     "change": 1000.0,
+     "change_rate": 0.33,
+     "volume": 477183.0,
+     "value": 145668274000.0,
+     "market_cap": 4452656000000.0,
+     "foreign_hold_rate": 6.88,
+     "high52": 464000.0,
+     "low52": 155000.0
+    },
+    {
+     "code": "060720",
+     "name": "KH바텍",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 16300.0,
+     "change": 2460.0,
+     "change_rate": 17.77,
+     "volume": 8745139.0,
+     "value": 144244705000.0,
+     "market_cap": 385942000000.0,
+     "foreign_hold_rate": 8.73,
+     "high52": 19960.0,
+     "low52": 8250.0
+    },
+    {
+     "code": "222800",
+     "name": "심텍",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 112100.0,
+     "change": 5200.0,
+     "change_rate": 4.86,
+     "volume": 942626.0,
+     "value": 103442829000.0,
+     "market_cap": 4459726000000.0,
+     "foreign_hold_rate": 7.9,
+     "high52": 182600.0,
+     "low52": 42500.0
+    },
+    {
+     "code": "196170",
+     "name": "알테오젠",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 193000.0,
+     "change": 6700.0,
+     "change_rate": 3.6,
+     "volume": 495981.0,
+     "value": 94688698000.0,
+     "market_cap": 13446326000000.0,
+     "foreign_hold_rate": 17.22,
+     "high52": 552000.0,
+     "low52": 152500.0
+    },
+    {
+     "code": "042510",
+     "name": "라온시큐어",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 21150.0,
+     "change": 2280.0,
+     "change_rate": 12.08,
+     "volume": 4364426.0,
+     "value": 90865574000.0,
+     "market_cap": 234888000000.0,
+     "foreign_hold_rate": 8.59,
+     "high52": 22450.0,
+     "low52": 6320.0
+    },
+    {
+     "code": "403870",
+     "name": "HPSP",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 42550.0,
+     "change": 1650.0,
+     "change_rate": 4.03,
+     "volume": 2068186.0,
+     "value": 85941636000.0,
+     "market_cap": 3501865000000.0,
+     "foreign_hold_rate": 30.32,
+     "high52": 92000.0,
+     "low52": 27450.0
+    },
+    {
+     "code": "043260",
+     "name": "성호전자",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 25900.0,
+     "change": 1650.0,
+     "change_rate": 6.8,
+     "volume": 2938028.0,
+     "value": 75701528000.0,
+     "market_cap": 1954202000000.0,
+     "foreign_hold_rate": 2.64,
+     "high52": 59600.0,
+     "low52": 2385.0
+    },
+    {
+     "code": "086520",
+     "name": "에코프로",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 75400.0,
+     "change": 2500.0,
+     "change_rate": 3.43,
+     "volume": 912892.0,
+     "value": 68667144000.0,
+     "market_cap": 10237521000000.0,
+     "foreign_hold_rate": 17.73,
+     "high52": 190000.0,
+     "low52": 59800.0
+    },
+    {
+     "code": "158430",
+     "name": "아톤",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 6520.0,
+     "change": 1310.0,
+     "change_rate": 25.14,
+     "volume": 10597874.0,
+     "value": 67446004000.0,
+     "market_cap": 159623000000.0,
+     "foreign_hold_rate": 2.58,
+     "high52": 11370.0,
+     "low52": 3300.0
+    },
+    {
+     "code": "0035S0",
+     "name": "빅웨이브로보틱스",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 22400.0,
+     "change": 1050.0,
+     "change_rate": 4.92,
+     "volume": 2793073.0,
+     "value": 63729030000.0,
+     "market_cap": 230304000000.0,
+     "foreign_hold_rate": 2.29,
+     "high52": 60000.0,
+     "low52": 12850.0
+    },
+    {
+     "code": "218410",
+     "name": "RFHIC",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 72000.0,
+     "change": 5800.0,
+     "change_rate": 8.76,
+     "volume": 885267.0,
+     "value": 62816687000.0,
+     "market_cap": 1913586000000.0,
+     "foreign_hold_rate": 13.49,
+     "high52": 126900.0,
+     "low52": 27750.0
+    },
+    {
+     "code": "203650",
+     "name": "드림시큐리티",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 2725.0,
+     "change": 475.0,
+     "change_rate": 21.11,
+     "volume": 23810753.0,
+     "value": 62535811000.0,
+     "market_cap": 277144000000.0,
+     "foreign_hold_rate": 2.67,
+     "high52": 4810.0,
+     "low52": 1400.0
+    },
+    {
+     "code": "058610",
+     "name": "에스피지",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 98400.0,
+     "change": 5300.0,
+     "change_rate": 5.69,
+     "volume": 601128.0,
+     "value": 59102154000.0,
+     "market_cap": 2182252000000.0,
+     "foreign_hold_rate": 4.57,
+     "high52": 165700.0,
+     "low52": 60600.0
+    },
+    {
+     "code": "100790",
+     "name": "미래에셋벤처투자",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 19700.0,
+     "change": -70.0,
+     "change_rate": -0.35,
+     "volume": 2964985.0,
+     "value": 57010826000.0,
+     "market_cap": 1046475000000.0,
+     "foreign_hold_rate": 2.01,
+     "high52": 70700.0,
+     "low52": 9220.0
+    },
+    {
+     "code": "032820",
+     "name": "우리기술",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 9290.0,
+     "change": 570.0,
+     "change_rate": 6.54,
+     "volume": 6042466.0,
+     "value": 55651494000.0,
+     "market_cap": 1605169000000.0,
+     "foreign_hold_rate": 7.01,
+     "high52": 30200.0,
+     "low52": 3590.0
+    },
+    {
+     "code": "036540",
+     "name": "SFA반도체",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 9410.0,
+     "change": 970.0,
+     "change_rate": 11.49,
+     "volume": 5979187.0,
+     "value": 54637479000.0,
+     "market_cap": 1547571000000.0,
+     "foreign_hold_rate": 9.67,
+     "high52": 12370.0,
+     "low52": 3735.0
+    },
+    {
+     "code": "080220",
+     "name": "제주반도체",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 55900.0,
+     "change": 3800.0,
+     "change_rate": 7.29,
+     "volume": 977217.0,
+     "value": 53134621000.0,
+     "market_cap": 1925354000000.0,
+     "foreign_hold_rate": 0.11,
+     "high52": 138000.0,
+     "low52": 17990.0
+    },
+    {
+     "code": "090710",
+     "name": "휴림로봇",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 7360.0,
+     "change": 110.0,
+     "change_rate": 1.52,
+     "volume": 7069252.0,
+     "value": 52601870000.0,
+     "market_cap": 882796000000.0,
+     "foreign_hold_rate": 6.9,
+     "high52": 26600.0,
+     "low52": 4215.0
+    },
+    {
+     "code": "319400",
+     "name": "현대무벡스",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 19530.0,
+     "change": 30.0,
+     "change_rate": 0.15,
+     "volume": 2643018.0,
+     "value": 51694376000.0,
+     "market_cap": 2175174000000.0,
+     "foreign_hold_rate": 3.58,
+     "high52": 50400.0,
+     "low52": 9440.0
+    },
+    {
+     "code": "078600",
+     "name": "대주전자재료",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 104800.0,
+     "change": 11200.0,
+     "change_rate": 11.97,
+     "volume": 482962.0,
+     "value": 49820139000.0,
+     "market_cap": 1645793000000.0,
+     "foreign_hold_rate": 11.64,
+     "high52": 183300.0,
+     "low52": 58900.0
+    },
+    {
+     "code": "240810",
+     "name": "원익IPS",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 74200.0,
+     "change": 4500.0,
+     "change_rate": 6.46,
+     "volume": 687629.0,
+     "value": 49614630000.0,
+     "market_cap": 3642025000000.0,
+     "foreign_hold_rate": 15.78,
+     "high52": 187800.0,
+     "low52": 55400.0
+    },
+    {
+     "code": "347700",
+     "name": "스피어",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 25250.0,
+     "change": 1000.0,
+     "change_rate": 4.12,
+     "volume": 1963487.0,
+     "value": 47613674000.0,
+     "market_cap": 1301671000000.0,
+     "foreign_hold_rate": 7.68,
+     "high52": 57300.0,
+     "low52": 7050.0
+    }
+   ],
+   "gainers": [
+    {
+     "code": "340440",
+     "name": "세림B&G",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 2340.0,
+     "change": 540.0,
+     "change_rate": 30.0,
+     "volume": 61356.0,
+     "value": 138562000.0,
+     "market_cap": 13281000000.0,
+     "foreign_hold_rate": 4.53,
+     "high52": 4100.0,
+     "low52": 716.0
+    },
+    {
+     "code": "356680",
+     "name": "엑스게이트",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 18550.0,
+     "change": 4280.0,
+     "change_rate": 29.99,
+     "volume": 12298925.0,
+     "value": 214938918000.0,
+     "market_cap": 529481000000.0,
+     "foreign_hold_rate": 1.97,
+     "high52": 30550.0,
+     "low52": 6100.0
+    },
+    {
+     "code": "250930",
+     "name": "예선테크",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 1543.0,
+     "change": 356.0,
+     "change_rate": 29.99,
+     "volume": 878113.0,
+     "value": 1318231000.0,
+     "market_cap": 10183000000.0,
+     "foreign_hold_rate": 0.0,
+     "high52": 2545.0,
+     "low52": 304.0
+    },
+    {
+     "code": "475400",
+     "name": "씨메스로보틱스",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 24150.0,
+     "change": 5570.0,
+     "change_rate": 29.98,
+     "volume": 416793.0,
+     "value": 9188781000.0,
+     "market_cap": 285136000000.0,
+     "foreign_hold_rate": 3.36,
+     "high52": 46950.0,
+     "low52": 12850.0
+    },
+    {
+     "code": "060900",
+     "name": "에이전트AI",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 1487.0,
+     "change": 343.0,
+     "change_rate": 29.98,
+     "volume": 133163.0,
+     "value": 188407000.0,
+     "market_cap": 9730000000.0,
+     "foreign_hold_rate": 0.0,
+     "high52": 10200.0,
+     "low52": 229.0
+    },
+    {
+     "code": "456010",
+     "name": "아이씨티케이",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 23200.0,
+     "change": 5350.0,
+     "change_rate": 29.97,
+     "volume": 1419001.0,
+     "value": 32638891000.0,
+     "market_cap": 340086000000.0,
+     "foreign_hold_rate": 1.68,
+     "high52": 39950.0,
+     "low52": 11000.0
+    },
+    {
+     "code": "103230",
+     "name": "에스앤더블류",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 1791.0,
+     "change": 413.0,
+     "change_rate": 29.97,
+     "volume": 190523.0,
+     "value": 336225000.0,
+     "market_cap": 12895000000.0,
+     "foreign_hold_rate": 3.2,
+     "high52": 4800.0,
+     "low52": 1251.0
+    },
+    {
+     "code": "096870",
+     "name": "엘디티",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 1700.0,
+     "change": 392.0,
+     "change_rate": 29.97,
+     "volume": 100109.0,
+     "value": 161277000.0,
+     "market_cap": 13474000000.0,
+     "foreign_hold_rate": 7.2,
+     "high52": 3260.0,
+     "low52": 1263.0
+    },
+    {
+     "code": "353190",
+     "name": "휴럼",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 1545.0,
+     "change": 356.0,
+     "change_rate": 29.94,
+     "volume": 702118.0,
+     "value": 998060000.0,
+     "market_cap": 12167000000.0,
+     "foreign_hold_rate": 2.86,
+     "high52": 3440.0,
+     "low52": 613.0
+    },
+    {
+     "code": "196700",
+     "name": "웹스",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 1033.0,
+     "change": 238.0,
+     "change_rate": 29.94,
+     "volume": 218695.0,
+     "value": 221598000.0,
+     "market_cap": 14838000000.0,
+     "foreign_hold_rate": 2.13,
+     "high52": 3490.0,
+     "low52": 757.0
+    },
+    {
+     "code": "049070",
+     "name": "인탑스",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 18790.0,
+     "change": 4330.0,
+     "change_rate": 29.94,
+     "volume": 103932.0,
+     "value": 1952882000.0,
+     "market_cap": 295797000000.0,
+     "foreign_hold_rate": 8.52,
+     "high52": 24950.0,
+     "low52": 12650.0
+    },
+    {
+     "code": "208640",
+     "name": "썸에이지",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 2475.0,
+     "change": 570.0,
+     "change_rate": 29.92,
+     "volume": 1139330.0,
+     "value": 2649219000.0,
+     "market_cap": 34461000000.0,
+     "foreign_hold_rate": 0.0,
+     "high52": 2000.0,
+     "low52": 114.0
+    },
+    {
+     "code": "060260",
+     "name": "뉴보텍",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 673.0,
+     "change": 155.0,
+     "change_rate": 29.92,
+     "volume": 928367.0,
+     "value": 615299000.0,
+     "market_cap": 8979000000.0,
+     "foreign_hold_rate": 3.35,
+     "high52": 1880.0,
+     "low52": 461.0
+    },
+    {
+     "code": "131760",
+     "name": "파인텍",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 1051.0,
+     "change": 242.0,
+     "change_rate": 29.91,
+     "volume": 349153.0,
+     "value": 361359000.0,
+     "market_cap": 9129000000.0,
+     "foreign_hold_rate": 5.41,
+     "high52": 6480.0,
+     "low52": 556.0
+    },
+    {
+     "code": "006050",
+     "name": "국영지앤엠",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 2650.0,
+     "change": 610.0,
+     "change_rate": 29.9,
+     "volume": 127834.0,
+     "value": 325026000.0,
+     "market_cap": 9247000000.0,
+     "foreign_hold_rate": 6.39,
+     "high52": 5790.0,
+     "low52": 429.0
+    },
+    {
+     "code": "062970",
+     "name": "한국첨단소재",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 2420.0,
+     "change": 556.0,
+     "change_rate": 29.83,
+     "volume": 3711405.0,
+     "value": 8649466000.0,
+     "market_cap": 72896000000.0,
+     "foreign_hold_rate": 0.02,
+     "high52": 5050.0,
+     "low52": 966.0
+    },
+    {
+     "code": "070300",
+     "name": "퀀텀레일",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 305.0,
+     "change": 70.0,
+     "change_rate": 29.79,
+     "volume": 856150.0,
+     "value": 260917000.0,
+     "market_cap": 10835000000.0,
+     "foreign_hold_rate": 9.28,
+     "high52": 3580.0,
+     "low52": 163.0
+    },
+    {
+     "code": "033340",
+     "name": "좋은사람들",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 2055.0,
+     "change": 471.0,
+     "change_rate": 29.73,
+     "volume": 2801660.0,
+     "value": 5367385000.0,
+     "market_cap": 39846000000.0,
+     "foreign_hold_rate": 2.78,
+     "high52": 3120.0,
+     "low52": 255.0
+    },
+    {
+     "code": "382900",
+     "name": "범한퓨얼셀",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 18890.0,
+     "change": 4190.0,
+     "change_rate": 28.5,
+     "volume": 747657.0,
+     "value": 13645199000.0,
+     "market_cap": 165495000000.0,
+     "foreign_hold_rate": 4.56,
+     "high52": 43700.0,
+     "low52": 11810.0
+    },
+    {
+     "code": "166480",
+     "name": "코아스템켐온",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 1743.0,
+     "change": 351.0,
+     "change_rate": 25.22,
+     "volume": 387895.0,
+     "value": 591238000.0,
+     "market_cap": 92153000000.0,
+     "foreign_hold_rate": 1.65,
+     "high52": 6100.0,
+     "low52": 1156.0
+    },
+    {
+     "code": "158430",
+     "name": "아톤",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 6520.0,
+     "change": 1310.0,
+     "change_rate": 25.14,
+     "volume": 10597874.0,
+     "value": 67446004000.0,
+     "market_cap": 159623000000.0,
+     "foreign_hold_rate": 2.58,
+     "high52": 11370.0,
+     "low52": 3300.0
+    },
+    {
+     "code": "056360",
+     "name": "코위버",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 6100.0,
+     "change": 1185.0,
+     "change_rate": 24.11,
+     "volume": 496565.0,
+     "value": 2886171000.0,
+     "market_cap": 59760000000.0,
+     "foreign_hold_rate": 2.84,
+     "high52": 14550.0,
+     "low52": 4075.0
+    },
+    {
+     "code": "056730",
+     "name": "CNT85",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 650.0,
+     "change": 121.0,
+     "change_rate": 22.87,
+     "volume": 380108.0,
+     "value": 236071000.0,
+     "market_cap": 9634000000.0,
+     "foreign_hold_rate": 2.47,
+     "high52": 2500.0,
+     "low52": 429.0
+    },
+    {
+     "code": "034940",
+     "name": "조아제약",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 1770.0,
+     "change": 324.0,
+     "change_rate": 22.41,
+     "volume": 432666.0,
+     "value": 800545000.0,
+     "market_cap": 10966000000.0,
+     "foreign_hold_rate": 1.27,
+     "high52": 3500.0,
+     "low52": 497.0
+    },
+    {
+     "code": "099410",
+     "name": "동방선기",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 2340.0,
+     "change": 415.0,
+     "change_rate": 21.56,
+     "volume": 555889.0,
+     "value": 1274267000.0,
+     "market_cap": 32760000000.0,
+     "foreign_hold_rate": 3.77,
+     "high52": 6780.0,
+     "low52": 1770.0
+    },
+    {
+     "code": "177350",
+     "name": "베셀",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 939.0,
+     "change": 165.0,
+     "change_rate": 21.32,
+     "volume": 1369998.0,
+     "value": 1315047000.0,
+     "market_cap": 9310000000.0,
+     "foreign_hold_rate": 1.04,
+     "high52": 2030.0,
+     "low52": 500.0
+    },
+    {
+     "code": "203650",
+     "name": "드림시큐리티",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 2725.0,
+     "change": 475.0,
+     "change_rate": 21.11,
+     "volume": 23810753.0,
+     "value": 62535811000.0,
+     "market_cap": 277144000000.0,
+     "foreign_hold_rate": 2.67,
+     "high52": 4810.0,
+     "low52": 1400.0
+    },
+    {
+     "code": "027040",
+     "name": "서울전자통신",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 1893.0,
+     "change": 324.0,
+     "change_rate": 20.65,
+     "volume": 340231.0,
+     "value": 617895000.0,
+     "market_cap": 26346000000.0,
+     "foreign_hold_rate": 0.81,
+     "high52": 3495.0,
+     "low52": 184.0
+    },
+    {
+     "code": "354200",
+     "name": "엔젠바이오",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 878.0,
+     "change": 148.0,
+     "change_rate": 20.27,
+     "volume": 2118908.0,
+     "value": 1843189000.0,
+     "market_cap": 14124000000.0,
+     "foreign_hold_rate": 0.3,
+     "high52": 2850.0,
+     "low52": 590.0
+    },
+    {
+     "code": "092870",
+     "name": "엑시콘",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 61900.0,
+     "change": 9500.0,
+     "change_rate": 18.13,
+     "volume": 516377.0,
+     "value": 30948748000.0,
+     "market_cap": 807844000000.0,
+     "foreign_hold_rate": 5.88,
+     "high52": 68000.0,
+     "low52": 10110.0
+    }
+   ],
+   "foreign_net_buy": [
+    {
+     "code": "005930",
+     "name": "삼성전자",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 190800.0,
+     "change": 11700.0,
+     "change_rate": 6.53,
+     "volume": 22175273.0,
+     "value": 4170791000000.0,
+     "market_cap": 1115469958000000.0,
+     "foreign_hold_rate": 45.91,
+     "high52": 374500.0,
+     "low52": 99900.0
+    },
+    {
+     "code": "000660",
+     "name": "SK하이닉스",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 1240000.0,
+     "change": 130000.0,
+     "change_rate": 11.71,
+     "volume": 6158102.0,
+     "value": 7449184000000.0,
+     "market_cap": 876430875000000.0,
+     "foreign_hold_rate": 49.29,
+     "high52": 2987000.0,
+     "low52": 525000.0
+    },
+    {
+     "code": "028670",
+     "name": "팬오션",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 5050.0,
+     "change": 125.0,
+     "change_rate": 2.54,
+     "volume": 2008557.0,
+     "value": 10095000000.0,
+     "market_cap": 2699576000000.0,
+     "foreign_hold_rate": 18.72,
+     "high52": 7830.0,
+     "low52": 3740.0
+    },
+    {
+     "code": "034220",
+     "name": "LG디스플레이",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 6900.0,
+     "change": 140.0,
+     "change_rate": 2.07,
+     "volume": 2637653.0,
+     "value": 18140000000.0,
+     "market_cap": 3450000000000.0,
+     "foreign_hold_rate": 24.74,
+     "high52": 17950.0,
+     "low52": 6380.0
+    },
+    {
+     "code": "055550",
+     "name": "신한지주",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 85300.0,
+     "change": 1400.0,
+     "change_rate": 1.67,
+     "volume": 2145063.0,
+     "value": 182896000000.0,
+     "market_cap": 39486369000000.0,
+     "foreign_hold_rate": 61.62,
+     "high52": 116500.0,
+     "low52": 74600.0
+    },
+    {
+     "code": "017670",
+     "name": "SK텔레콤",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 67400.0,
+     "change": 2200.0,
+     "change_rate": 3.37,
+     "volume": 1147608.0,
+     "value": 76501000000.0,
+     "market_cap": 14476849000000.0,
+     "foreign_hold_rate": 34.91,
+     "high52": 139500.0,
+     "low52": 52400.0
+    },
+    {
+     "code": "009150",
+     "name": "삼성전기",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 917000.0,
+     "change": 96000.0,
+     "change_rate": 11.69,
+     "volume": 1189708.0,
+     "value": 1061349000000.0,
+     "market_cap": 68494119000000.0,
+     "foreign_hold_rate": 34.76,
+     "high52": 2417000.0,
+     "low52": 243500.0
+    },
+    {
+     "code": "003490",
+     "name": "대한항공",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 31250.0,
+     "change": 1100.0,
+     "change_rate": 3.65,
+     "volume": 2284347.0,
+     "value": 70824000000.0,
+     "market_cap": 11506894000000.0,
+     "foreign_hold_rate": 27.72,
+     "high52": 32950.0,
+     "low52": 21600.0
+    },
+    {
+     "code": "028050",
+     "name": "삼성E&A",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 61300.0,
+     "change": 2700.0,
+     "change_rate": 4.61,
+     "volume": 1349157.0,
+     "value": 81717000000.0,
+     "market_cap": 12014800000000.0,
+     "foreign_hold_rate": 40.24,
+     "high52": 70300.0,
+     "low52": 23150.0
+    },
+    {
+     "code": "279570",
+     "name": "케이뱅크",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 5330.0,
+     "change": 120.0,
+     "change_rate": 2.3,
+     "volume": 2694372.0,
+     "value": 14428000000.0,
+     "market_cap": 2162355000000.0,
+     "foreign_hold_rate": 2.46,
+     "high52": 9880.0,
+     "low52": 5010.0
+    },
+    {
+     "code": "011200",
+     "name": "HMM",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 22750.0,
+     "change": 350.0,
+     "change_rate": 1.56,
+     "volume": 2000998.0,
+     "value": 45454000000.0,
+     "market_cap": 21458663000000.0,
+     "foreign_hold_rate": 9.86,
+     "high52": 24950.0,
+     "low52": 17910.0
+    },
+    {
+     "code": "089590",
+     "name": "제주항공",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 8170.0,
+     "change": 190.0,
+     "change_rate": 2.38,
+     "volume": 723565.0,
+     "value": 5904000000.0,
+     "market_cap": 658836000000.0,
+     "foreign_hold_rate": 8.87,
+     "high52": 9370.0,
+     "low52": 3985.0
+    },
+    {
+     "code": "005935",
+     "name": "삼성전자우",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 154800.0,
+     "change": 9800.0,
+     "change_rate": 6.76,
+     "volume": 5845585.0,
+     "value": 893022000000.0,
+     "market_cap": 124207062000000.0,
+     "foreign_hold_rate": 74.61,
+     "high52": 243500.0,
+     "low52": 75100.0
+    },
+    {
+     "code": "005880",
+     "name": "대한해운",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 2045.0,
+     "change": 70.0,
+     "change_rate": 3.54,
+     "volume": 1392430.0,
+     "value": 2825000000.0,
+     "market_cap": 660018000000.0,
+     "foreign_hold_rate": 12.57,
+     "high52": 3385.0,
+     "low52": 1650.0
+    },
+    {
+     "code": "204620",
+     "name": "글로벌텍스프리",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 6590.0,
+     "change": 10.0,
+     "change_rate": 0.15,
+     "volume": 1111516.0,
+     "value": 7261157000.0,
+     "market_cap": 463167000000.0,
+     "foreign_hold_rate": 26.96,
+     "high52": 6750.0,
+     "low52": 3955.0
+    }
+   ],
+   "institution_net_buy": [
+    {
+     "code": "005930",
+     "name": "삼성전자",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 190800.0,
+     "change": 11700.0,
+     "change_rate": 6.53,
+     "volume": 22175273.0,
+     "value": 4170791000000.0,
+     "market_cap": 1115469958000000.0,
+     "foreign_hold_rate": 45.91,
+     "high52": 374500.0,
+     "low52": 99900.0
+    },
+    {
+     "code": "006400",
+     "name": "삼성SDI",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 472000.0,
+     "change": 19500.0,
+     "change_rate": 4.31,
+     "volume": 579207.0,
+     "value": 269113000000.0,
+     "market_cap": 38036370000000.0,
+     "foreign_hold_rate": 24.48,
+     "high52": 723000.0,
+     "low52": 259000.0
+    },
+    {
+     "code": "326030",
+     "name": "SK바이오팜",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 96800.0,
+     "change": -700.0,
+     "change_rate": -0.72,
+     "volume": 301038.0,
+     "value": 29329000000.0,
+     "market_cap": 7580722000000.0,
+     "foreign_hold_rate": 10.64,
+     "high52": 140200.0,
+     "low52": 67800.0
+    },
+    {
+     "code": "277810",
+     "name": "레인보우로보틱스",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 575000.0,
+     "change": 44000.0,
+     "change_rate": 8.29,
+     "volume": 386888.0,
+     "value": 221942964000.0,
+     "market_cap": 11154918000000.0,
+     "foreign_hold_rate": 5.02,
+     "high52": 979000.0,
+     "low52": 298000.0
+    },
+    {
+     "code": "196170",
+     "name": "알테오젠",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 193000.0,
+     "change": 6700.0,
+     "change_rate": 3.6,
+     "volume": 495981.0,
+     "value": 94688698000.0,
+     "market_cap": 13446326000000.0,
+     "foreign_hold_rate": 17.22,
+     "high52": 552000.0,
+     "low52": 152500.0
+    },
+    {
+     "code": "066570",
+     "name": "LG전자",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 154300.0,
+     "change": 9500.0,
+     "change_rate": 6.56,
+     "volume": 1277297.0,
+     "value": 195883000000.0,
+     "market_cap": 25133099000000.0,
+     "foreign_hold_rate": 29.26,
+     "high52": 438000.0,
+     "low52": 85100.0
+    },
+    {
+     "code": "039490",
+     "name": "키움증권",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 256000.0,
+     "change": 23000.0,
+     "change_rate": 9.87,
+     "volume": 435869.0,
+     "value": 111792000000.0,
+     "market_cap": 6714448000000.0,
+     "foreign_hold_rate": 27.88,
+     "high52": 517000.0,
+     "low52": 178300.0
+    },
+    {
+     "code": "108490",
+     "name": "로보티즈",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 303500.0,
+     "change": 1000.0,
+     "change_rate": 0.33,
+     "volume": 477183.0,
+     "value": 145668274000.0,
+     "market_cap": 4452656000000.0,
+     "foreign_hold_rate": 6.88,
+     "high52": 464000.0,
+     "low52": 155000.0
+    },
+    {
+     "code": "086520",
+     "name": "에코프로",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 75400.0,
+     "change": 2500.0,
+     "change_rate": 3.43,
+     "volume": 912892.0,
+     "value": 68667144000.0,
+     "market_cap": 10237521000000.0,
+     "foreign_hold_rate": 17.73,
+     "high52": 190000.0,
+     "low52": 59800.0
+    },
+    {
+     "code": "036930",
+     "name": "주성엔지니어링",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 166200.0,
+     "change": 9300.0,
+     "change_rate": 5.93,
+     "volume": 1728666.0,
+     "value": 285225605000.0,
+     "market_cap": 7725162000000.0,
+     "foreign_hold_rate": 8.76,
+     "high52": 284000.0,
+     "low52": 26650.0
+    },
+    {
+     "code": "247540",
+     "name": "에코프로비엠",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 95300.0,
+     "change": 3300.0,
+     "change_rate": 3.59,
+     "volume": 461935.0,
+     "value": 43778011000.0,
+     "market_cap": 10266804000000.0,
+     "foreign_hold_rate": 14.11,
+     "high52": 260000.0,
+     "low52": 75200.0
+    },
+    {
+     "code": "298380",
+     "name": "에이비엘바이오",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 50300.0,
+     "change": 3550.0,
+     "change_rate": 7.59,
+     "volume": 804882.0,
+     "value": 39454818000.0,
+     "market_cap": 2816169000000.0,
+     "foreign_hold_rate": 14.29,
+     "high52": 257500.0,
+     "low52": 32400.0
+    },
+    {
+     "code": "128940",
+     "name": "한미약품",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 493500.0,
+     "change": 2500.0,
+     "change_rate": 0.51,
+     "volume": 110128.0,
+     "value": 55246000000.0,
+     "market_cap": 6280120000000.0,
+     "foreign_hold_rate": 10.16,
+     "high52": 647000.0,
+     "low52": 302000.0
+    },
+    {
+     "code": "278470",
+     "name": "에이피알",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 305500.0,
+     "change": 6000.0,
+     "change_rate": 2.0,
+     "volume": 398663.0,
+     "value": 120692000000.0,
+     "market_cap": 11437356000000.0,
+     "foreign_hold_rate": 38.66,
+     "high52": 475000.0,
+     "low52": 210000.0
+    }
+   ]
+  }
+ },
+ "sectors": {
+  "industries": [
+   {
+    "code": "282",
+    "name": "전자장비와기기",
+    "rank": 1.0,
+    "change_rate": 10.49,
+    "rising": 90.0,
+    "falling": 11.0,
+    "unchanged": 2.0,
+    "market_cap": 106586075000000.0,
+    "value": 1700047619000.0,
+    "volume": 29927604.0,
+    "top": [
+     {
+      "code": "027040",
+      "name": "서울전자통신",
+      "value": 20.65
+     },
+     {
+      "code": "364950",
+      "name": "에이아이코리아",
+      "value": 17.19
+     },
+     {
+      "code": "011070",
+      "name": "LG이노텍",
+      "value": 15.79
+     }
+    ]
+   },
+   {
+    "code": "330",
+    "name": "생명보험",
+    "rank": 2.0,
+    "change_rate": 9.62,
+    "rising": 3.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 57703457000000.0,
+    "value": 163079000000.0,
+    "volume": 2896751.0,
+    "top": [
+     {
+      "code": "032830",
+      "name": "삼성생명",
+      "value": 10.4
+     },
+     {
+      "code": "088350",
+      "name": "한화생명",
+      "value": 2.88
+     },
+     {
+      "code": "085620",
+      "name": "미래에셋생명",
+      "value": 2.08
+     }
+    ]
+   },
+   {
+    "code": "306",
+    "name": "전기장비",
+    "rank": 3.0,
+    "change_rate": 8.84,
+    "rising": 31.0,
+    "falling": 0.0,
+    "unchanged": 3.0,
+    "market_cap": 84590362000000.0,
+    "value": 604628648000.0,
+    "volume": 8921694.0,
+    "top": [
+     {
+      "code": "000500",
+      "name": "가온전선",
+      "value": 16.59
+     },
+     {
+      "code": "062040",
+      "name": "산일전기",
+      "value": 10.82
+     },
+     {
+      "code": "298040",
+      "name": "효성중공업",
+      "value": 8.99
+     }
+    ]
+   },
+   {
+    "code": "278",
+    "name": "반도체와반도체장비",
+    "rank": 4.0,
+    "change_rate": 8.76,
+    "rising": 170.0,
+    "falling": 2.0,
+    "unchanged": 2.0,
+    "market_cap": 2337308323000000.0,
+    "value": 15030480123000.0,
+    "volume": 98323699.0,
+    "top": [
+     {
+      "code": "413300",
+      "name": "티엘엔지니어링",
+      "value": 36.81
+     },
+     {
+      "code": "025560",
+      "name": "미래산업",
+      "value": 21.42
+     },
+     {
+      "code": "092870",
+      "name": "엑시콘",
+      "value": 18.13
+     }
+    ]
+   },
+   {
+    "code": "287",
+    "name": "소프트웨어",
+    "rank": 5.0,
+    "change_rate": 6.62,
+    "rising": 60.0,
+    "falling": 8.0,
+    "unchanged": 3.0,
+    "market_cap": 7486675000000.0,
+    "value": 832665468000.0,
+    "volume": 45065169.0,
+    "top": [
+     {
+      "code": "356680",
+      "name": "엑스게이트",
+      "value": 29.99
+     },
+     {
+      "code": "158430",
+      "name": "아톤",
+      "value": 25.14
+     },
+     {
+      "code": "263860",
+      "name": "지니언스",
+      "value": 16.24
+     }
+    ]
+   },
+   {
+    "code": "305",
+    "name": "항공사",
+    "rank": 6.0,
+    "change_rate": 6.59,
+    "rising": 9.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 33320199000000.0,
+    "value": 201610000000.0,
+    "volume": 4496564.0,
+    "top": [
+     {
+      "code": "180640",
+      "name": "한진칼",
+      "value": 8.91
+     },
+     {
+      "code": "091810",
+      "name": "트리니티항공",
+      "value": 7.17
+     },
+     {
+      "code": "272450",
+      "name": "진에어",
+      "value": 5.9
+     }
+    ]
+   },
+   {
+    "code": "321",
+    "name": "증권",
+    "rank": 7.0,
+    "change_rate": 6.4,
+    "rising": 38.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 82352779000000.0,
+    "value": 493879381000.0,
+    "volume": 14355488.0,
+    "top": [
+     {
+      "code": "006805",
+      "name": "미래에셋증권우",
+      "value": 12.74
+     },
+     {
+      "code": "00680K",
+      "name": "미래에셋증권2우B",
+      "value": 10.49
+     },
+     {
+      "code": "071050",
+      "name": "한국금융지주",
+      "value": 10.14
+     }
+    ]
+   },
+   {
+    "code": "307",
+    "name": "전자제품",
+    "rank": 8.0,
+    "change_rate": 6.36,
+    "rising": 11.0,
+    "falling": 4.0,
+    "unchanged": 0.0,
+    "market_cap": 26675848000000.0,
+    "value": 200807991000.0,
+    "volume": 2105692.0,
+    "top": [
+     {
+      "code": "115160",
+      "name": "휴맥스",
+      "value": 13.42
+     },
+     {
+      "code": "078890",
+      "name": "가온그룹",
+      "value": 6.92
+     },
+     {
+      "code": "066570",
+      "name": "LG전자",
+      "value": 6.56
+     }
+    ]
+   },
+   {
+    "code": "313",
+    "name": "석유와가스",
+    "rank": 9.0,
+    "change_rate": 6.13,
+    "rising": 16.0,
+    "falling": 2.0,
+    "unchanged": 0.0,
+    "market_cap": 75503927000000.0,
+    "value": 265698540000.0,
+    "volume": 2250964.0,
+    "top": [
+     {
+      "code": "034730",
+      "name": "SK",
+      "value": 9.64
+     },
+     {
+      "code": "03473K",
+      "name": "SK우",
+      "value": 7.98
+     },
+     {
+      "code": "078930",
+      "name": "GS",
+      "value": 7.0
+     }
+    ]
+   },
+   {
+    "code": "293",
+    "name": "컴퓨터와주변기기",
+    "rank": 10.0,
+    "change_rate": 5.93,
+    "rising": 15.0,
+    "falling": 3.0,
+    "unchanged": 0.0,
+    "market_cap": 1206105000000.0,
+    "value": 24741474000.0,
+    "volume": 4349429.0,
+    "top": [
+     {
+      "code": "046970",
+      "name": "우리로",
+      "value": 17.15
+     },
+     {
+      "code": "094940",
+      "name": "푸른로보틱스",
+      "value": 6.72
+     },
+     {
+      "code": "131180",
+      "name": "딜리",
+      "value": 5.96
+     }
+    ]
+   },
+   {
+    "code": "292",
+    "name": "핸드셋",
+    "rank": 11.0,
+    "change_rate": 5.92,
+    "rising": 53.0,
+    "falling": 2.0,
+    "unchanged": 1.0,
+    "market_cap": 8043711000000.0,
+    "value": 272071009000.0,
+    "volume": 19677725.0,
+    "top": [
+     {
+      "code": "049070",
+      "name": "인탑스",
+      "value": 29.94
+     },
+     {
+      "code": "070300",
+      "name": "퀀텀레일",
+      "value": 29.79
+     },
+     {
+      "code": "060720",
+      "name": "KH바텍",
+      "value": 17.77
+     }
+    ]
+   },
+   {
+    "code": "299",
+    "name": "기계",
+    "rank": 12.0,
+    "change_rate": 5.59,
+    "rising": 91.0,
+    "falling": 10.0,
+    "unchanged": 2.0,
+    "market_cap": 80438822000000.0,
+    "value": 1060547973000.0,
+    "volume": 61041561.0,
+    "top": [
+     {
+      "code": "475400",
+      "name": "씨메스로보틱스",
+      "value": 29.98
+     },
+     {
+      "code": "0053F0",
+      "name": "티앤이코리아",
+      "value": 15.5
+     },
+     {
+      "code": "160190",
+      "name": "하이젠알앤엠",
+      "value": 12.39
+     }
+    ]
+   },
+   {
+    "code": "294",
+    "name": "통신장비",
+    "rank": 13.0,
+    "change_rate": 5.56,
+    "rising": 45.0,
+    "falling": 6.0,
+    "unchanged": 1.0,
+    "market_cap": 13099396000000.0,
+    "value": 473264073000.0,
+    "volume": 41031833.0,
+    "top": [
+     {
+      "code": "456010",
+      "name": "아이씨티케이",
+      "value": 29.97
+     },
+     {
+      "code": "062970",
+      "name": "한국첨단소재",
+      "value": 29.83
+     },
+     {
+      "code": "056360",
+      "name": "코위버",
+      "value": 24.11
+     }
+    ]
+   },
+   {
+    "code": "276",
+    "name": "복합기업",
+    "rank": 14.0,
+    "change_rate": 5.48,
+    "rising": 24.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 87274616000000.0,
+    "value": 301396067000.0,
+    "volume": 3162896.0,
+    "top": [
+     {
+      "code": "000150",
+      "name": "두산",
+      "value": 13.23
+     },
+     {
+      "code": "004800",
+      "name": "효성",
+      "value": 8.54
+     },
+     {
+      "code": "02826K",
+      "name": "삼성물산우B",
+      "value": 8.13
+     }
+    ]
+   },
+   {
+    "code": "332",
+    "name": "문구류",
+    "rank": 15.0,
+    "change_rate": 5.33,
+    "rising": 1.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 19407000000.0,
+    "value": 968000000.0,
+    "volume": 913217.0,
+    "top": [
+     {
+      "code": "005360",
+      "name": "모나미",
+      "value": 5.33
+     }
+    ]
+   },
+   {
+    "code": "295",
+    "name": "에너지장비및서비스",
+    "rank": 16.0,
+    "change_rate": 4.37,
+    "rising": 31.0,
+    "falling": 2.0,
+    "unchanged": 2.0,
+    "market_cap": 15477597000000.0,
+    "value": 153295007000.0,
+    "volume": 9692069.0,
+    "top": [
+     {
+      "code": "060900",
+      "name": "에이전트AI",
+      "value": 29.98
+     },
+     {
+      "code": "101970",
+      "name": "우양에이치씨",
+      "value": 14.39
+     },
+     {
+      "code": "336260",
+      "name": "두산퓨얼셀",
+      "value": 8.13
+     }
+    ]
+   },
+   {
+    "code": "269",
+    "name": "디스플레이장비및부품",
+    "rank": 17.0,
+    "change_rate": 4.32,
+    "rising": 57.0,
+    "falling": 10.0,
+    "unchanged": 2.0,
+    "market_cap": 7177771000000.0,
+    "value": 60298775000.0,
+    "volume": 9958403.0,
+    "top": [
+     {
+      "code": "250930",
+      "name": "예선테크",
+      "value": 29.99
+     },
+     {
+      "code": "096870",
+      "name": "엘디티",
+      "value": 29.97
+     },
+     {
+      "code": "131760",
+      "name": "파인텍",
+      "value": 29.91
+     }
+    ]
+   },
+   {
+    "code": "337",
+    "name": "카드",
+    "rank": 18.0,
+    "change_rate": 4.31,
+    "rising": 1.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 5045654000000.0,
+    "value": 7415000000.0,
+    "volume": 170815.0,
+    "top": [
+     {
+      "code": "029780",
+      "name": "삼성카드",
+      "value": 4.31
+     }
+    ]
+   },
+   {
+    "code": "279",
+    "name": "건설",
+    "rank": 19.0,
+    "change_rate": 4.25,
+    "rising": 57.0,
+    "falling": 12.0,
+    "unchanged": 1.0,
+    "market_cap": 40629894000000.0,
+    "value": 273548159000.0,
+    "volume": 13136256.0,
+    "top": [
+     {
+      "code": "056730",
+      "name": "CNT85",
+      "value": 22.87
+     },
+     {
+      "code": "317400",
+      "name": "자이에스앤디",
+      "value": 14.2
+     },
+     {
+      "code": "023350",
+      "name": "한국종합기술",
+      "value": 10.01
+     }
+    ]
+   },
+   {
+    "code": "288",
+    "name": "건강관리기술",
+    "rank": 20.0,
+    "change_rate": 3.99,
+    "rising": 12.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 3410562000000.0,
+    "value": 53679405000.0,
+    "volume": 4142131.0,
+    "top": [
+     {
+      "code": "394800",
+      "name": "쓰리빌리언",
+      "value": 8.11
+     },
+     {
+      "code": "458870",
+      "name": "씨어스",
+      "value": 6.57
+     },
+     {
+      "code": "380550",
+      "name": "뉴로핏",
+      "value": 5.25
+     }
+    ]
+   },
+   {
+    "code": "326",
+    "name": "항공화물운송과물류",
+    "rank": 21.0,
+    "change_rate": 3.99,
+    "rising": 11.0,
+    "falling": 2.0,
+    "unchanged": 0.0,
+    "market_cap": 18635512000000.0,
+    "value": 53659046000.0,
+    "volume": 811008.0,
+    "top": [
+     {
+      "code": "223220",
+      "name": "로지스몬",
+      "value": 11.32
+     },
+     {
+      "code": "086280",
+      "name": "현대글로비스",
+      "value": 4.44
+     },
+     {
+      "code": "000120",
+      "name": "CJ대한통운",
+      "value": 2.16
+     }
+    ]
+   },
+   {
+    "code": "273",
+    "name": "자동차",
+    "rank": 22.0,
+    "change_rate": 3.81,
+    "rising": 10.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 105419317000000.0,
+    "value": 423074945000.0,
+    "volume": 3616172.0,
+    "top": [
+     {
+      "code": "005380",
+      "name": "현대차",
+      "value": 4.46
+     },
+     {
+      "code": "067990",
+      "name": "도이치모터스",
+      "value": 3.74
+     },
+     {
+      "code": "000040",
+      "name": "다이나맥",
+      "value": 3.5
+     }
+    ]
+   },
+   {
+    "code": "262",
+    "name": "생명과학도구및서비스",
+    "rank": 23.0,
+    "change_rate": 3.67,
+    "rising": 27.0,
+    "falling": 10.0,
+    "unchanged": 2.0,
+    "market_cap": 7787025000000.0,
+    "value": 88098415000.0,
+    "volume": 8735117.0,
+    "top": [
+     {
+      "code": "354200",
+      "name": "엔젠바이오",
+      "value": 20.27
+     },
+     {
+      "code": "340450",
+      "name": "지씨지놈",
+      "value": 10.51
+     },
+     {
+      "code": "068330",
+      "name": "일신바이오",
+      "value": 8.92
+     }
+    ]
+   },
+   {
+    "code": "314",
+    "name": "출판",
+    "rank": 24.0,
+    "change_rate": 3.52,
+    "rising": 6.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 463223000000.0,
+    "value": 518722000.0,
+    "volume": 225496.0,
+    "top": [
+     {
+      "code": "016880",
+      "name": "웅진",
+      "value": 5.28
+     },
+     {
+      "code": "263720",
+      "name": "디앤씨미디어",
+      "value": 4.61
+     },
+     {
+      "code": "418470",
+      "name": "KT밀리의서재",
+      "value": 3.41
+     }
+    ]
+   },
+   {
+    "code": "270",
+    "name": "자동차부품",
+    "rank": 25.0,
+    "change_rate": 3.5,
+    "rising": 124.0,
+    "falling": 20.0,
+    "unchanged": 1.0,
+    "market_cap": 70153240000000.0,
+    "value": 541245808000.0,
+    "volume": 38680631.0,
+    "top": [
+     {
+      "code": "001380",
+      "name": "SG글로벌",
+      "value": 29.94
+     },
+     {
+      "code": "437730",
+      "name": "삼현",
+      "value": 14.21
+     },
+     {
+      "code": "0015S0",
+      "name": "페스카로",
+      "value": 12.54
+     }
+    ]
+   },
+   {
+    "code": "315",
+    "name": "손해보험",
+    "rank": 26.0,
+    "change_rate": 3.5,
+    "rising": 10.0,
+    "falling": 0.0,
+    "unchanged": 2.0,
+    "market_cap": 46715712000000.0,
+    "value": 201580870000.0,
+    "volume": 2571555.0,
+    "top": [
+     {
+      "code": "000810",
+      "name": "삼성화재",
+      "value": 5.34
+     },
+     {
+      "code": "001450",
+      "name": "현대해상",
+      "value": 3.22
+     },
+     {
+      "code": "211050",
+      "name": "인카금융서비스",
+      "value": 2.44
+     }
+    ]
+   },
+   {
+    "code": "308",
+    "name": "인터넷과카탈로그소매",
+    "rank": 27.0,
+    "change_rate": 3.34,
+    "rising": 5.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 2643852000000.0,
+    "value": 24010515000.0,
+    "volume": 985358.0,
+    "top": [
+     {
+      "code": "362320",
+      "name": "청담글로벌",
+      "value": 8.38
+     },
+     {
+      "code": "257720",
+      "name": "실리콘투",
+      "value": 3.64
+     },
+     {
+      "code": "035080",
+      "name": "그래디언트",
+      "value": 2.25
+     }
+    ]
+   },
+   {
+    "code": "291",
+    "name": "조선",
+    "rank": 28.0,
+    "change_rate": 3.28,
+    "rising": 29.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 98437250000000.0,
+    "value": 332475966000.0,
+    "volume": 10432752.0,
+    "top": [
+     {
+      "code": "103230",
+      "name": "에스앤더블류",
+      "value": 29.97
+     },
+     {
+      "code": "099410",
+      "name": "동방선기",
+      "value": 21.56
+     },
+     {
+      "code": "217590",
+      "name": "티엠씨",
+      "value": 8.2
+     }
+    ]
+   },
+   {
+    "code": "284",
+    "name": "우주항공과국방",
+    "rank": 29.0,
+    "change_rate": 3.2,
+    "rising": 33.0,
+    "falling": 4.0,
+    "unchanged": 0.0,
+    "market_cap": 80967990000000.0,
+    "value": 500544885000.0,
+    "volume": 22425658.0,
+    "top": [
+     {
+      "code": "474610",
+      "name": "RF시스템즈",
+      "value": 10.17
+     },
+     {
+      "code": "005870",
+      "name": "휴니드",
+      "value": 9.45
+     },
+     {
+      "code": "095270",
+      "name": "웨이브일렉트로",
+      "value": 8.04
+     }
+    ]
+   },
+   {
+    "code": "267",
+    "name": "IT서비스",
+    "rank": 30.0,
+    "change_rate": 2.99,
+    "rising": 100.0,
+    "falling": 15.0,
+    "unchanged": 3.0,
+    "market_cap": 56294107000000.0,
+    "value": 373827039000.0,
+    "volume": 30934249.0,
+    "top": [
+     {
+      "code": "115500",
+      "name": "케이씨에스",
+      "value": 15.94
+     },
+     {
+      "code": "488280",
+      "name": "에스투더블유",
+      "value": 15.74
+     },
+     {
+      "code": "0158S0",
+      "name": "엘리스",
+      "value": 15.36
+     }
+    ]
+   },
+   {
+    "code": "272",
+    "name": "화학",
+    "rank": 31.0,
+    "change_rate": 2.81,
+    "rising": 91.0,
+    "falling": 25.0,
+    "unchanged": 5.0,
+    "market_cap": 83676460000000.0,
+    "value": 389349887000.0,
+    "volume": 16491744.0,
+    "top": [
+     {
+      "code": "196700",
+      "name": "웹스",
+      "value": 29.94
+     },
+     {
+      "code": "177350",
+      "name": "베셀",
+      "value": 21.32
+     },
+     {
+      "code": "048830",
+      "name": "엔피케이",
+      "value": 14.01
+     }
+    ]
+   },
+   {
+    "code": "283",
+    "name": "전기제품",
+    "rank": 32.0,
+    "change_rate": 2.78,
+    "rising": 53.0,
+    "falling": 9.0,
+    "unchanged": 1.0,
+    "market_cap": 144262011000000.0,
+    "value": 682233754000.0,
+    "volume": 14753323.0,
+    "top": [
+     {
+      "code": "382900",
+      "name": "범한퓨얼셀",
+      "value": 28.57
+     },
+     {
+      "code": "240600",
+      "name": "유진테크놀로지",
+      "value": 15.38
+     },
+     {
+      "code": "014910",
+      "name": "성문전자",
+      "value": 8.09
+     }
+    ]
+   },
+   {
+    "code": "289",
+    "name": "건축자재",
+    "rank": 33.0,
+    "change_rate": 2.64,
+    "rising": 41.0,
+    "falling": 9.0,
+    "unchanged": 0.0,
+    "market_cap": 9731237000000.0,
+    "value": 31504214000.0,
+    "volume": 7269317.0,
+    "top": [
+     {
+      "code": "025750",
+      "name": "한솔홈데코",
+      "value": 15.8
+     },
+     {
+      "code": "007110",
+      "name": "일신석재",
+      "value": 14.93
+     },
+     {
+      "code": "004870",
+      "name": "티웨이홀딩스",
+      "value": 14.0
+     }
+    ]
+   },
+   {
+    "code": "286",
+    "name": "생물공학",
+    "rank": 34.0,
+    "change_rate": 2.61,
+    "rising": 37.0,
+    "falling": 17.0,
+    "unchanged": 3.0,
+    "market_cap": 36250578000000.0,
+    "value": 322004040000.0,
+    "volume": 12938461.0,
+    "top": [
+     {
+      "code": "166480",
+      "name": "코아스템켐온",
+      "value": 25.22
+     },
+     {
+      "code": "199800",
+      "name": "툴젠",
+      "value": 16.19
+     },
+     {
+      "code": "388610",
+      "name": "지에프씨생명과학",
+      "value": 12.64
+     }
+    ]
+   },
+   {
+    "code": "25",
+    "name": "기타",
+    "rank": 35.0,
+    "change_rate": 2.53,
+    "rising": 1036.0,
+    "falling": 464.0,
+    "unchanged": 52.0,
+    "market_cap": 420493926000000.0,
+    "value": 14638923000000.0,
+    "volume": 8078536736.0,
+    "top": [
+     {
+      "code": "520101",
+      "name": "미래에셋 레버리지 SK하이닉스 단일종목ETN",
+      "value": 23.16
+     },
+     {
+      "code": "0198D0",
+      "name": "1Q SK하이닉스선물단일종목레버리지",
+      "value": 20.18
+     },
+     {
+      "code": "0197W0",
+      "name": "SOL SK하이닉스단일종목레버리지",
+      "value": 20.1
+     }
+    ]
+   },
+   {
+    "code": "322",
+    "name": "비철금속",
+    "rank": 36.0,
+    "change_rate": 2.38,
+    "rising": 33.0,
+    "falling": 4.0,
+    "unchanged": 1.0,
+    "market_cap": 23709912000000.0,
+    "value": 47098142000.0,
+    "volume": 4223100.0,
+    "top": [
+     {
+      "code": "054410",
+      "name": "케이피티유",
+      "value": 12.72
+     },
+     {
+      "code": "006110",
+      "name": "삼아알미늄",
+      "value": 9.51
+     },
+     {
+      "code": "900250",
+      "name": "크리스탈신소재",
+      "value": 8.43
+     }
+    ]
+   },
+   {
+    "code": "331",
+    "name": "복합유틸리티",
+    "rank": 37.0,
+    "change_rate": 2.34,
+    "rising": 1.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 759565000000.0,
+    "value": 1069000000.0,
+    "volume": 16448.0,
+    "top": [
+     {
+      "code": "071320",
+      "name": "지역난방공사",
+      "value": 2.34
+     }
+    ]
+   },
+   {
+    "code": "316",
+    "name": "건강관리업체및서비스",
+    "rank": 38.0,
+    "change_rate": 2.31,
+    "rising": 25.0,
+    "falling": 5.0,
+    "unchanged": 1.0,
+    "market_cap": 4693682000000.0,
+    "value": 14136018000.0,
+    "volume": 2959966.0,
+    "top": [
+     {
+      "code": "353190",
+      "name": "휴럼",
+      "value": 29.94
+     },
+     {
+      "code": "377220",
+      "name": "프롬바이오",
+      "value": 8.24
+     },
+     {
+      "code": "246960",
+      "name": "SCL사이언스",
+      "value": 7.25
+     }
+    ]
+   },
+   {
+    "code": "325",
+    "name": "전기유틸리티",
+    "rank": 39.0,
+    "change_rate": 2.29,
+    "rising": 5.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 21704906000000.0,
+    "value": 61754922000.0,
+    "volume": 2115704.0,
+    "top": [
+     {
+      "code": "052690",
+      "name": "한전기술",
+      "value": 5.18
+     },
+     {
+      "code": "130660",
+      "name": "한전산업",
+      "value": 3.18
+     },
+     {
+      "code": "453450",
+      "name": "그리드위즈",
+      "value": 2.69
+     }
+    ]
+   },
+   {
+    "code": "302",
+    "name": "식품과기본식료품소매",
+    "rank": 40.0,
+    "change_rate": 2.1,
+    "rising": 7.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 573273000000.0,
+    "value": 356612000.0,
+    "volume": 74529.0,
+    "top": [
+     {
+      "code": "289170",
+      "name": "바이오텐",
+      "value": 12.2
+     },
+     {
+      "code": "250000",
+      "name": "보라티알",
+      "value": 5.79
+     },
+     {
+      "code": "223310",
+      "name": "한국첨단솔루션",
+      "value": 3.45
+     }
+    ]
+   }
+  ],
+  "themes": [
+   {
+    "code": "566",
+    "name": "딥페이크(deepfake)",
+    "rank": 1.0,
+    "change_rate": 12.4,
+    "rising": 12.0,
+    "falling": 2.0,
+    "unchanged": 0.0,
+    "market_cap": 1292695000000.0,
+    "value": 175723582000.0,
+    "volume": 22791122.0,
+    "top": [
+     {
+      "code": "456010",
+      "name": "아이씨티케이",
+      "value": 29.97
+     },
+     {
+      "code": "355390",
+      "name": "크라우드웍스",
+      "value": 12.11
+     },
+     {
+      "code": "042510",
+      "name": "라온시큐어",
+      "value": 12.08
+     }
+    ]
+   },
+   {
+    "code": "41",
+    "name": "카메라모듈/부품",
+    "rank": 2.0,
+    "change_rate": 11.86,
+    "rising": 27.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 78690169000000.0,
+    "value": 1254957289000.0,
+    "volume": 6490755.0,
+    "top": [
+     {
+      "code": "011070",
+      "name": "LG이노텍",
+      "value": 15.79
+     },
+     {
+      "code": "033240",
+      "name": "자화전자",
+      "value": 15.71
+     },
+     {
+      "code": "087600",
+      "name": "픽셀플러스",
+      "value": 12.14
+     }
+    ]
+   },
+   {
+    "code": "405",
+    "name": "MLCC(적층세라믹콘덴서)",
+    "rank": 3.0,
+    "change_rate": 11.51,
+    "rising": 10.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 72928954000000.0,
+    "value": 1144940296000.0,
+    "volume": 2907308.0,
+    "top": [
+     {
+      "code": "078600",
+      "name": "대주전자재료",
+      "value": 11.97
+     },
+     {
+      "code": "009150",
+      "name": "삼성전기",
+      "value": 11.69
+     },
+     {
+      "code": "005070",
+      "name": "코스모신소재",
+      "value": 7.82
+     }
+    ]
+   },
+   {
+    "code": "608",
+    "name": "반도체 기판(FC-BGA/PCB/MLB 등)",
+    "rank": 4.0,
+    "change_rate": 11.24,
+    "rising": 14.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 97229058000000.0,
+    "value": 1617986628000.0,
+    "volume": 9367182.0,
+    "top": [
+     {
+      "code": "011070",
+      "name": "LG이노텍",
+      "value": 15.79
+     },
+     {
+      "code": "064290",
+      "name": "인텍플러스",
+      "value": 12.31
+     },
+     {
+      "code": "009150",
+      "name": "삼성전기",
+      "value": 11.69
+     }
+    ]
+   },
+   {
+    "code": "557",
+    "name": "유리 기판",
+    "rank": 5.0,
+    "change_rate": 10.95,
+    "rising": 21.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 78072405000000.0,
+    "value": 1112237564000.0,
+    "volume": 3538971.0,
+    "top": [
+     {
+      "code": "009150",
+      "name": "삼성전기",
+      "value": 11.69
+     },
+     {
+      "code": "420770",
+      "name": "기가비스",
+      "value": 9.67
+     },
+     {
+      "code": "469750",
+      "name": "아이비젼웍스",
+      "value": 7.05
+     }
+    ]
+   },
+   {
+    "code": "178",
+    "name": "전선",
+    "rank": 6.0,
+    "change_rate": 10.51,
+    "rising": 8.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 22717019000000.0,
+    "value": 130270800000.0,
+    "volume": 4237001.0,
+    "top": [
+     {
+      "code": "000500",
+      "name": "가온전선",
+      "value": 16.59
+     },
+     {
+      "code": "006260",
+      "name": "LS",
+      "value": 8.72
+     },
+     {
+      "code": "103590",
+      "name": "일진전기",
+      "value": 8.38
+     }
+    ]
+   },
+   {
+    "code": "287",
+    "name": "PCB(FPCB 등)",
+    "rank": 7.0,
+    "change_rate": 10.51,
+    "rising": 28.0,
+    "falling": 1.0,
+    "unchanged": 1.0,
+    "market_cap": 93612744000000.0,
+    "value": 1479289985000.0,
+    "volume": 11052199.0,
+    "top": [
+     {
+      "code": "009150",
+      "name": "삼성전기",
+      "value": 11.69
+     },
+     {
+      "code": "007660",
+      "name": "이수페타시스",
+      "value": 10.82
+     },
+     {
+      "code": "353200",
+      "name": "대덕전자",
+      "value": 10.15
+     }
+    ]
+   },
+   {
+    "code": "400",
+    "name": "조림사업",
+    "rank": 8.0,
+    "change_rate": 9.58,
+    "rising": 11.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 38416453000000.0,
+    "value": 140456492000.0,
+    "volume": 1579553.0,
+    "top": [
+     {
+      "code": "025750",
+      "name": "한솔홈데코",
+      "value": 15.8
+     },
+     {
+      "code": "008250",
+      "name": "이건산업",
+      "value": 9.73
+     },
+     {
+      "code": "034730",
+      "name": "SK",
+      "value": 9.64
+     }
+    ]
+   },
+   {
+    "code": "283",
+    "name": "생명보험",
+    "rank": 9.0,
+    "change_rate": 9.3,
+    "rising": 4.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 59797601000000.0,
+    "value": 166802000000.0,
+    "volume": 3211105.0,
+    "top": [
+     {
+      "code": "032830",
+      "name": "삼성생명",
+      "value": 10.4
+     },
+     {
+      "code": "088350",
+      "name": "한화생명",
+      "value": 2.88
+     },
+     {
+      "code": "085620",
+      "name": "미래에셋생명",
+      "value": 2.08
+     }
+    ]
+   },
+   {
+    "code": "614",
+    "name": "S7(삼성전자/SK하이닉스 등)",
+    "rank": 10.0,
+    "change_rate": 8.93,
+    "rising": 7.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 2383124508000000.0,
+    "value": 14454613000000.0,
+    "volume": 37188147.0,
+    "top": [
+     {
+      "code": "402340",
+      "name": "SK스퀘어",
+      "value": 12.37
+     },
+     {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "value": 11.71
+     },
+     {
+      "code": "009150",
+      "name": "삼성전기",
+      "value": 11.69
+     }
+    ]
+   },
+   {
+    "code": "545",
+    "name": "온디바이스 AI",
+    "rank": 11.0,
+    "change_rate": 8.87,
+    "rising": 24.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 2083146855000000.0,
+    "value": 13065649767000.0,
+    "volume": 37244005.0,
+    "top": [
+     {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "value": 11.71
+     },
+     {
+      "code": "009150",
+      "name": "삼성전기",
+      "value": 11.69
+     },
+     {
+      "code": "353200",
+      "name": "대덕전자",
+      "value": 10.15
+     }
+    ]
+   },
+   {
+    "code": "547",
+    "name": "CXL(컴퓨트익스프레스링크)",
+    "rank": 12.0,
+    "change_rate": 8.82,
+    "rising": 12.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 1998823418000000.0,
+    "value": 11810330419000.0,
+    "volume": 33732407.0,
+    "top": [
+     {
+      "code": "092870",
+      "name": "엑시콘",
+      "value": 18.13
+     },
+     {
+      "code": "440110",
+      "name": "파두",
+      "value": 17.44
+     },
+     {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "value": 11.71
+     }
+    ]
+   },
+   {
+    "code": "155",
+    "name": "반도체 대표주(생산)",
+    "rank": 13.0,
+    "change_rate": 8.81,
+    "rising": 3.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 1995168027000000.0,
+    "value": 11642889000000.0,
+    "volume": 28643880.0,
+    "top": [
+     {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "value": 11.71
+     },
+     {
+      "code": "005930",
+      "name": "삼성전자",
+      "value": 6.53
+     },
+     {
+      "code": "000990",
+      "name": "DB하이텍",
+      "value": 6.37
+     }
+    ]
+   },
+   {
+    "code": "533",
+    "name": "전력반도체",
+    "rank": 14.0,
+    "change_rate": 8.8,
+    "rising": 18.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 1998456652000000.0,
+    "value": 11677236395000.0,
+    "volume": 30782230.0,
+    "top": [
+     {
+      "code": "039440",
+      "name": "에스티아이",
+      "value": 13.45
+     },
+     {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "value": 11.71
+     },
+     {
+      "code": "429270",
+      "name": "시지트로닉스",
+      "value": 10.33
+     }
+    ]
+   },
+   {
+    "code": "599",
+    "name": "소캠(SOCAMM)",
+    "rank": 15.0,
+    "change_rate": 8.8,
+    "rising": 11.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 2007463790000000.0,
+    "value": 11934087822000.0,
+    "volume": 32781224.0,
+    "top": [
+     {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "value": 11.71
+     },
+     {
+      "code": "425420",
+      "name": "티에프이",
+      "value": 10.17
+     },
+     {
+      "code": "353200",
+      "name": "대덕전자",
+      "value": 10.15
+     }
+    ]
+   },
+   {
+    "code": "388",
+    "name": "아이폰",
+    "rank": 16.0,
+    "change_rate": 8.77,
+    "rising": 20.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 2128979558000000.0,
+    "value": 13177976364000.0,
+    "volume": 34897341.0,
+    "top": [
+     {
+      "code": "011070",
+      "name": "LG이노텍",
+      "value": 15.79
+     },
+     {
+      "code": "192440",
+      "name": "슈피겐코리아",
+      "value": 14.65
+     },
+     {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "value": 11.71
+     }
+    ]
+   },
+   {
+    "code": "536",
+    "name": "HBM(고대역폭메모리)",
+    "rank": 17.0,
+    "change_rate": 8.76,
+    "rising": 35.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 2030839219000000.0,
+    "value": 11981870500000.0,
+    "volume": 36840732.0,
+    "top": [
+     {
+      "code": "039440",
+      "name": "에스티아이",
+      "value": 13.45
+     },
+     {
+      "code": "086390",
+      "name": "유니테스트",
+      "value": 13.37
+     },
+     {
+      "code": "412350",
+      "name": "레이저쎌",
+      "value": 13.19
+     }
+    ]
+   },
+   {
+    "code": "307",
+    "name": "시스템반도체",
+    "rank": 18.0,
+    "change_rate": 8.75,
+    "rising": 58.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 2035596413000000.0,
+    "value": 12135180150000.0,
+    "volume": 49435995.0,
+    "top": [
+     {
+      "code": "456010",
+      "name": "아이씨티케이",
+      "value": 29.97
+     },
+     {
+      "code": "440110",
+      "name": "파두",
+      "value": 17.44
+     },
+     {
+      "code": "131970",
+      "name": "두산테스나",
+      "value": 12.5
+     }
+    ]
+   },
+   {
+    "code": "173",
+    "name": "IT 대표주",
+    "rank": 19.0,
+    "change_rate": 8.64,
+    "rising": 6.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 2074460128000000.0,
+    "value": 12183238000000.0,
+    "volume": 33216567.0,
+    "top": [
+     {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "value": 11.71
+     },
+     {
+      "code": "066570",
+      "name": "LG전자",
+      "value": 6.56
+     },
+     {
+      "code": "005930",
+      "name": "삼성전자",
+      "value": 6.53
+     }
+    ]
+   },
+   {
+    "code": "362",
+    "name": "자율주행차",
+    "rank": 20.0,
+    "change_rate": 8.42,
+    "rising": 54.0,
+    "falling": 4.0,
+    "unchanged": 1.0,
+    "market_cap": 2293165397000000.0,
+    "value": 14108879523000.0,
+    "volume": 48237221.0,
+    "top": [
+     {
+      "code": "011070",
+      "name": "LG이노텍",
+      "value": 15.79
+     },
+     {
+      "code": "437730",
+      "name": "삼현",
+      "value": 14.21
+     },
+     {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "value": 11.71
+     }
+    ]
+   },
+   {
+    "code": "270",
+    "name": "모바일콘텐츠(스마트폰/태블릿PC)",
+    "rank": 21.0,
+    "change_rate": 8.27,
+    "rising": 28.0,
+    "falling": 4.0,
+    "unchanged": 0.0,
+    "market_cap": 156073331000000.0,
+    "value": 896110225000.0,
+    "volume": 7946832.0,
+    "top": [
+     {
+      "code": "104200",
+      "name": "NHN벅스",
+      "value": 15.92
+     },
+     {
+      "code": "417180",
+      "name": "핑거스토리",
+      "value": 13.73
+     },
+     {
+      "code": "402340",
+      "name": "SK스퀘어",
+      "value": 12.37
+     }
+    ]
+   },
+   {
+    "code": "567",
+    "name": "밸류업(24년 기업가치 제고계획 발표)",
+    "rank": 22.0,
+    "change_rate": 7.68,
+    "rising": 72.0,
+    "falling": 19.0,
+    "unchanged": 0.0,
+    "market_cap": 1822386084000000.0,
+    "value": 11738932760000.0,
+    "volume": 56016233.0,
+    "top": [
+     {
+      "code": "011070",
+      "name": "LG이노텍",
+      "value": 15.79
+     },
+     {
+      "code": "402340",
+      "name": "SK스퀘어",
+      "value": 12.37
+     },
+     {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "value": 11.71
+     }
+    ]
+   },
+   {
+    "code": "123",
+    "name": "전력설비",
+    "rank": 23.0,
+    "change_rate": 7.57,
+    "rising": 33.0,
+    "falling": 0.0,
+    "unchanged": 1.0,
+    "market_cap": 131668921000000.0,
+    "value": 756063338000.0,
+    "volume": 13403177.0,
+    "top": [
+     {
+      "code": "000500",
+      "name": "가온전선",
+      "value": 16.59
+     },
+     {
+      "code": "062040",
+      "name": "산일전기",
+      "value": 10.72
+     },
+     {
+      "code": "054220",
+      "name": "비츠로시스",
+      "value": 9.15
+     }
+    ]
+   },
+   {
+    "code": "213",
+    "name": "해저터널(지하화/지하도로 등)",
+    "rank": 24.0,
+    "change_rate": 7.46,
+    "rising": 8.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 7637426000000.0,
+    "value": 28323006000.0,
+    "volume": 861237.0,
+    "top": [
+     {
+      "code": "011390",
+      "name": "부산산업",
+      "value": 11.43
+     },
+     {
+      "code": "006260",
+      "name": "LS",
+      "value": 8.72
+     },
+     {
+      "code": "017510",
+      "name": "세명전기",
+      "value": 4.87
+     }
+    ]
+   },
+   {
+    "code": "151",
+    "name": "증권",
+    "rank": 25.0,
+    "change_rate": 7.45,
+    "rising": 21.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 54849474000000.0,
+    "value": 430835465000.0,
+    "volume": 13023647.0,
+    "top": [
+     {
+      "code": "071050",
+      "name": "한국금융지주",
+      "value": 10.14
+     },
+     {
+      "code": "039490",
+      "name": "키움증권",
+      "value": 9.87
+     },
+     {
+      "code": "016360",
+      "name": "삼성증권",
+      "value": 9.5
+     }
+    ]
+   },
+   {
+    "code": "537",
+    "name": "초전도체",
+    "rank": 26.0,
+    "change_rate": 7.41,
+    "rising": 13.0,
+    "falling": 2.0,
+    "unchanged": 0.0,
+    "market_cap": 22461703000000.0,
+    "value": 129526825000.0,
+    "volume": 2547719.0,
+    "top": [
+     {
+      "code": "010120",
+      "name": "LS ELECTRIC",
+      "value": 8.05
+     },
+     {
+      "code": "052710",
+      "name": "아모텍",
+      "value": 6.65
+     },
+     {
+      "code": "037330",
+      "name": "인지디스플레",
+      "value": 5.82
+     }
+    ]
+   },
+   {
+    "code": "568",
+    "name": "코리아 밸류업 지수(Korea Value-up Index)",
+    "rank": 27.0,
+    "change_rate": 7.27,
+    "rising": 82.0,
+    "falling": 17.0,
+    "unchanged": 0.0,
+    "market_cap": 2791636253000000.0,
+    "value": 16060660314000.0,
+    "volume": 74345595.0,
+    "top": [
+     {
+      "code": "011070",
+      "name": "LG이노텍",
+      "value": 15.79
+     },
+     {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "value": 11.71
+     },
+     {
+      "code": "031980",
+      "name": "피에스케이홀딩스",
+      "value": 10.6
+     }
+    ]
+   },
+   {
+    "code": "14",
+    "name": "반도체 재료/부품",
+    "rank": 28.0,
+    "change_rate": 7.24,
+    "rising": 71.0,
+    "falling": 2.0,
+    "unchanged": 0.0,
+    "market_cap": 45744359000000.0,
+    "value": 480451666000.0,
+    "volume": 22440225.0,
+    "top": [
+     {
+      "code": "345290",
+      "name": "영광와이케이엠씨",
+      "value": 17.45
+     },
+     {
+      "code": "170920",
+      "name": "엘티씨",
+      "value": 16.3
+     },
+     {
+      "code": "0162D0",
+      "name": "동원파츠",
+      "value": 13.33
+     }
+    ]
+   },
+   {
+    "code": "187",
+    "name": "핵융합에너지",
+    "rank": 29.0,
+    "change_rate": 7.22,
+    "rising": 8.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 33126673000000.0,
+    "value": 185407363000.0,
+    "volume": 4212182.0,
+    "top": [
+     {
+      "code": "001820",
+      "name": "삼화콘덴서",
+      "value": 7.44
+     },
+     {
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "value": 7.4
+     },
+     {
+      "code": "056190",
+      "name": "SFA",
+      "value": 6.64
+     }
+    ]
+   },
+   {
+    "code": "229",
+    "name": "스마트그리드(지능형전력망)",
+    "rank": 30.0,
+    "change_rate": 7.19,
+    "rising": 17.0,
+    "falling": 1.0,
+    "unchanged": 1.0,
+    "market_cap": 29265761000000.0,
+    "value": 165686396000.0,
+    "volume": 3471081.0,
+    "top": [
+     {
+      "code": "065770",
+      "name": "CS",
+      "value": 14.71
+     },
+     {
+      "code": "054220",
+      "name": "비츠로시스",
+      "value": 9.15
+     },
+     {
+      "code": "103590",
+      "name": "일진전기",
+      "value": 8.38
+     }
+    ]
+   },
+   {
+    "code": "586",
+    "name": "광통신(광케이블/광섬유 등)",
+    "rank": 31.0,
+    "change_rate": 7.16,
+    "rising": 15.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 14144567000000.0,
+    "value": 296486475000.0,
+    "volume": 21270882.0,
+    "top": [
+     {
+      "code": "062970",
+      "name": "한국첨단소재",
+      "value": 29.83
+     },
+     {
+      "code": "115440",
+      "name": "우리넷",
+      "value": 10.04
+     },
+     {
+      "code": "218410",
+      "name": "RFHIC",
+      "value": 8.76
+     }
+    ]
+   },
+   {
+    "code": "393",
+    "name": "갤럭시 부품주",
+    "rank": 32.0,
+    "change_rate": 6.83,
+    "rising": 36.0,
+    "falling": 2.0,
+    "unchanged": 1.0,
+    "market_cap": 1193855296000000.0,
+    "value": 5526333143000.0,
+    "volume": 41499475.0,
+    "top": [
+     {
+      "code": "049070",
+      "name": "인탑스",
+      "value": 29.94
+     },
+     {
+      "code": "060720",
+      "name": "KH바텍",
+      "value": 17.77
+     },
+     {
+      "code": "033240",
+      "name": "자화전자",
+      "value": 15.71
+     }
+    ]
+   },
+   {
+    "code": "505",
+    "name": "로봇(산업용/협동로봇 등)",
+    "rank": 33.0,
+    "change_rate": 6.81,
+    "rising": 76.0,
+    "falling": 6.0,
+    "unchanged": 0.0,
+    "market_cap": 66266871000000.0,
+    "value": 1880085071000.0,
+    "volume": 100622217.0,
+    "top": [
+     {
+      "code": "049070",
+      "name": "인탑스",
+      "value": 29.94
+     },
+     {
+      "code": "060720",
+      "name": "KH바텍",
+      "value": 17.77
+     },
+     {
+      "code": "030530",
+      "name": "원익홀딩스",
+      "value": 16.03
+     }
+    ]
+   },
+   {
+    "code": "404",
+    "name": "폴더블폰",
+    "rank": 34.0,
+    "change_rate": 6.73,
+    "rising": 25.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 1212091001000000.0,
+    "value": 5510280042000.0,
+    "volume": 39296338.0,
+    "top": [
+     {
+      "code": "131760",
+      "name": "파인텍",
+      "value": 29.91
+     },
+     {
+      "code": "060720",
+      "name": "KH바텍",
+      "value": 17.77
+     },
+     {
+      "code": "179900",
+      "name": "유티아이",
+      "value": 13.87
+     }
+    ]
+   },
+   {
+    "code": "332",
+    "name": "스마트카(SMART CAR)",
+    "rank": 35.0,
+    "change_rate": 6.71,
+    "rising": 11.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 45163692000000.0,
+    "value": 323838643000.0,
+    "volume": 2228174.0,
+    "top": [
+     {
+      "code": "011070",
+      "name": "LG이노텍",
+      "value": 15.79
+     },
+     {
+      "code": "000990",
+      "name": "DB하이텍",
+      "value": 6.37
+     },
+     {
+      "code": "086960",
+      "name": "MDS테크",
+      "value": 6.23
+     }
+    ]
+   },
+   {
+    "code": "401",
+    "name": "원자력발전소 해체",
+    "rank": 36.0,
+    "change_rate": 6.66,
+    "rising": 15.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 46728472000000.0,
+    "value": 288375525000.0,
+    "volume": 11699381.0,
+    "top": [
+     {
+      "code": "103230",
+      "name": "에스앤더블류",
+      "value": 29.97
+     },
+     {
+      "code": "046120",
+      "name": "오르비텍",
+      "value": 8.1
+     },
+     {
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "value": 7.4
+     }
+    ]
+   },
+   {
+    "code": "321",
+    "name": "무선충전기술",
+    "rank": 37.0,
+    "change_rate": 6.6,
+    "rising": 10.0,
+    "falling": 1.0,
+    "unchanged": 1.0,
+    "market_cap": 1155383247000000.0,
+    "value": 4541942310000.0,
+    "volume": 25332233.0,
+    "top": [
+     {
+      "code": "011070",
+      "name": "LG이노텍",
+      "value": 15.79
+     },
+     {
+      "code": "006260",
+      "name": "LS",
+      "value": 8.72
+     },
+     {
+      "code": "054210",
+      "name": "이랜텍",
+      "value": 7.75
+     }
+    ]
+   },
+   {
+    "code": "166",
+    "name": "항공/저가 항공사(LCC)",
+    "rank": 38.0,
+    "change_rate": 6.59,
+    "rising": 8.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 33362031000000.0,
+    "value": 160964000000.0,
+    "volume": 4156827.0,
+    "top": [
+     {
+      "code": "004870",
+      "name": "티웨이홀딩스",
+      "value": 14.0
+     },
+     {
+      "code": "180640",
+      "name": "한진칼",
+      "value": 8.91
+     },
+     {
+      "code": "091810",
+      "name": "트리니티항공",
+      "value": 7.17
+     }
+    ]
+   },
+   {
+    "code": "556",
+    "name": "뉴로모픽 반도체",
+    "rank": 39.0,
+    "change_rate": 6.53,
+    "rising": 7.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 1116547321000000.0,
+    "value": 4176744924000.0,
+    "volume": 22697056.0,
+    "top": [
+     {
+      "code": "330860",
+      "name": "네패스아크",
+      "value": 8.71
+     },
+     {
+      "code": "445090",
+      "name": "에이직랜드",
+      "value": 7.33
+     },
+     {
+      "code": "033640",
+      "name": "네패스",
+      "value": 7.13
+     }
+    ]
+   },
+   {
+    "code": "33",
+    "name": "LED",
+    "rank": 40.0,
+    "change_rate": 6.52,
+    "rising": 29.0,
+    "falling": 5.0,
+    "unchanged": 2.0,
+    "market_cap": 1149466341000000.0,
+    "value": 4538875186000.0,
+    "volume": 35694285.0,
+    "top": [
+     {
+      "code": "096870",
+      "name": "엘디티",
+      "value": 29.97
+     },
+     {
+      "code": "121600",
+      "name": "나노신소재",
+      "value": 8.27
+     },
+     {
+      "code": "072950",
+      "name": "빛샘전자",
+      "value": 7.69
+     }
+    ]
+   }
+  ],
+  "theme_details": {
+   "566": {
+    "code": "566",
+    "name": "딥페이크(deepfake)",
+    "description": "딥페이크(deepfake)는 딥러닝(deep learning)과 페이크(fake)의 합성어로 인공지능(AI)을 기반으로 한 인간 이미지 합성 기술. 얼굴 인식 알고리즘과 변분 오토인코더(VAE), 생성적 적대 신경망(GAN) 등의 인경신경망 기술과 같은 기계 학습과 인공지능 기술을 활용해 기존의 사진이나 영상을 원본이 되는 사진이나 영상에 겹쳐서 만들어 냄. 학계에서는 딥페이크가 허위 정보나 혐오 표현을 퍼뜨리거나 선거에 개입할 가능성에 대해 우려하고 있으며, 최근 딥페이크 성범죄물 피해가 확산되면서 딥페이크 기술을 개발/제공하는 AI 기업들과 딥페이크 탐지 기술을 보유하고 있는 등 정보보안 기업 등이 부각.",
+    "stocks": [
+     {
+      "code": "042510",
+      "name": "라온시큐어",
+      "market": "KOSDAQ",
+      "price": 21150.0,
+      "change_rate": 12.08,
+      "value": 90865574000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "456010",
+      "name": "아이씨티케이",
+      "market": "KOSDAQ",
+      "price": 23200.0,
+      "change_rate": 29.97,
+      "value": 32638891000.0,
+      "direction": "upperLimit"
+     },
+     {
+      "code": "150900",
+      "name": "파수AI",
+      "market": "KOSDAQ",
+      "price": 8050.0,
+      "change_rate": 3.74,
+      "value": 16471024000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "411080",
+      "name": "샌즈랩",
+      "market": "KOSDAQ",
+      "price": 6720.0,
+      "change_rate": 8.91,
+      "value": 12553965000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "443670",
+      "name": "에스피소프트",
+      "market": "KOSDAQ",
+      "price": 5250.0,
+      "change_rate": 7.69,
+      "value": 11700553000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "355390",
+      "name": "크라우드웍스",
+      "market": "KOSDAQ",
+      "price": 852.0,
+      "change_rate": 12.11,
+      "value": 8880957000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "340810",
+      "name": "시선AI",
+      "market": "KOSDAQ",
+      "price": 2580.0,
+      "change_rate": 1.98,
+      "value": 1191358000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "047560",
+      "name": "이스트소프트",
+      "market": "KOSDAQ",
+      "price": 7090.0,
+      "change_rate": -0.28,
+      "value": 770569000.0,
+      "direction": "falling"
+     },
+     {
+      "code": "476080",
+      "name": "M83",
+      "market": "KOSDAQ",
+      "price": 5320.0,
+      "change_rate": 1.33,
+      "value": 305384000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "047080",
+      "name": "한빛소프트",
+      "market": "KOSDAQ",
+      "price": 1016.0,
+      "change_rate": 6.28,
+      "value": 117466000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "347860",
+      "name": "알체라",
+      "market": "KOSDAQ",
+      "price": 1180.0,
+      "change_rate": 4.42,
+      "value": 113522000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "197140",
+      "name": "디지캡",
+      "market": "KOSDAQ",
+      "price": 2520.0,
+      "change_rate": -4.55,
+      "value": 66790000.0,
+      "direction": "falling"
+     }
+    ]
+   },
+   "41": {
+    "code": "41",
+    "name": "카메라모듈/부품",
+    "description": "카메라모듈 제조 및 부품(렌즈, IR필터, AF액추에이터, 검사장비 등) 업체들. 스마트폰 보급이 확산되면서 모바일용 고화소 카메라모듈 시장이 확대되고 있으며, 최근 자동차 전방과 후방에도 다양하게 적용되면서 차량용 카메라모듈 수요도 증가 중. 특히, 로봇이 주변 환경과 물체를 인식하는 데에도 카메라 모듈이 활용되고 있음.",
+    "stocks": [
+     {
+      "code": "009150",
+      "name": "삼성전기",
+      "market": "KOSPI",
+      "price": 916000.0,
+      "change_rate": 11.57,
+      "value": 1061401000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "011070",
+      "name": "LG이노텍",
+      "market": "KOSPI",
+      "price": 319000.0,
+      "change_rate": 15.79,
+      "value": 138901000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "190510",
+      "name": "나무가",
+      "market": "KOSDAQ",
+      "price": 19330.0,
+      "change_rate": 6.62,
+      "value": 34632481000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "290740",
+      "name": "액트로",
+      "market": "KOSDAQ",
+      "price": 9900.0,
+      "change_rate": 3.45,
+      "value": 4339442000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "033240",
+      "name": "자화전자",
+      "market": "KOSPI",
+      "price": 16720.0,
+      "change_rate": 15.71,
+      "value": 3727000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "225190",
+      "name": "LK삼양",
+      "market": "KOSDAQ",
+      "price": 4670.0,
+      "change_rate": 0.43,
+      "value": 2946749000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "094170",
+      "name": "동운아나텍",
+      "market": "KOSDAQ",
+      "price": 20950.0,
+      "change_rate": 0.48,
+      "value": 2846612000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "049630",
+      "name": "재영솔루텍",
+      "market": "KOSDAQ",
+      "price": 5640.0,
+      "change_rate": 5.42,
+      "value": 1015825000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "0011A0",
+      "name": "액스비스",
+      "market": "KOSDAQ",
+      "price": 8520.0,
+      "change_rate": 4.28,
+      "value": 1008476000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "097520",
+      "name": "엠씨넥스",
+      "market": "KOSPI",
+      "price": 16200.0,
+      "change_rate": 4.05,
+      "value": 952000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "050110",
+      "name": "캠시스",
+      "market": "KOSDAQ",
+      "price": 7160.0,
+      "change_rate": 6.07,
+      "value": 553667000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "126700",
+      "name": "하이비젼시스템",
+      "market": "KOSDAQ",
+      "price": 7870.0,
+      "change_rate": 0.25,
+      "value": 415436000.0,
+      "direction": "rising"
+     }
+    ]
+   },
+   "405": {
+    "code": "405",
+    "name": "MLCC(적층세라믹콘덴서)",
+    "description": "MLCC(Multi Layer Ceramic Capacitor, 적층세라믹콘덴서)란 가전제품의 필수부품으로 금속판 사이에 전기를 저장했다가 반도체에 필요한 만큼의 전기를 안정적으로 제어하여 반도체가 원활히 작동하도록 하는 전자부품임. 전기가 통하지 않는 세라믹과 전기가 통하는 (금속)니켈판을 여러 겹으로 쌓는 고난도 기술이 필요. IT 고기능화 및 전장, 5G 등 새로운 수요처가 맞물려 수요가 지속적으로 증가할 것으로 전망.",
+    "stocks": [
+     {
+      "code": "009150",
+      "name": "삼성전기",
+      "market": "KOSPI",
+      "price": 916000.0,
+      "change_rate": 11.57,
+      "value": 1061401000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "078600",
+      "name": "대주전자재료",
+      "market": "KOSDAQ",
+      "price": 104800.0,
+      "change_rate": 11.97,
+      "value": 49820139000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "001820",
+      "name": "삼화콘덴서",
+      "market": "KOSPI",
+      "price": 82300.0,
+      "change_rate": 7.44,
+      "value": 22123000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "052710",
+      "name": "아모텍",
+      "market": "KOSDAQ",
+      "price": 13790.0,
+      "change_rate": 6.65,
+      "value": 6328492000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "005070",
+      "name": "코스모신소재",
+      "market": "KOSPI",
+      "price": 35900.0,
+      "change_rate": 7.97,
+      "value": 2418000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "457370",
+      "name": "한켐",
+      "market": "KOSDAQ",
+      "price": 6570.0,
+      "change_rate": 5.12,
+      "value": 1125374000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "126730",
+      "name": "코칩",
+      "market": "KOSDAQ",
+      "price": 16590.0,
+      "change_rate": 5.8,
+      "value": 807712000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "149950",
+      "name": "아바텍",
+      "market": "KOSDAQ",
+      "price": 9400.0,
+      "change_rate": 2.51,
+      "value": 426707000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "320000",
+      "name": "한울반도체",
+      "market": "KOSDAQ",
+      "price": 5140.0,
+      "change_rate": 3.73,
+      "value": 408414000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "306620",
+      "name": "지아이에스",
+      "market": "KOSDAQ",
+      "price": 1378.0,
+      "change_rate": 6.0,
+      "value": 83212000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "382840",
+      "name": "원준",
+      "market": "KOSDAQ",
+      "price": 3625.0,
+      "change_rate": -0.14,
+      "value": 53313000.0,
+      "direction": "falling"
+     }
+    ]
+   },
+   "608": {
+    "code": "608",
+    "name": "반도체 기판(FC-BGA/PCB/MLB 등)",
+    "description": "반도체 기판은 칩과 외부 회로를 연결하고 전기적 신호를 전달하는 핵심 부품으로, 패키징 공정에서 반도체 성능을 좌우하는 기반 기술. FC-BGA(Flip Chip Ball Grid Array), PCB(인쇄회로기판), MLB(다층기판) 등 다양한 형태로 구성되며, 고성능 반도체일수록 미세회로·다층화·고집적 기술이 요구. AI, 서버, 데이터센터, 고성능 컴퓨팅(HPC) 수요 증가로 고다층·고밀도 기판 수요가 확대되고 있으며, 특히 FC-BGA는 CPU·GPU 등 고성능 칩에 필수적으로 적용되며 중요성이 부각.",
+    "stocks": [
+     {
+      "code": "009150",
+      "name": "삼성전기",
+      "market": "KOSPI",
+      "price": 916000.0,
+      "change_rate": 11.57,
+      "value": 1061401000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "011070",
+      "name": "LG이노텍",
+      "market": "KOSPI",
+      "price": 319000.0,
+      "change_rate": 15.79,
+      "value": 138901000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "222800",
+      "name": "심텍",
+      "market": "KOSDAQ",
+      "price": 112100.0,
+      "change_rate": 4.86,
+      "value": 103442829000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "007660",
+      "name": "이수페타시스",
+      "market": "KOSPI",
+      "price": 75800.0,
+      "change_rate": 10.82,
+      "value": 84344000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "353200",
+      "name": "대덕전자",
+      "market": "KOSPI",
+      "price": 80400.0,
+      "change_rate": 10.29,
+      "value": 78383000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "007810",
+      "name": "코리아써키트",
+      "market": "KOSPI",
+      "price": 82200.0,
+      "change_rate": 8.3,
+      "value": 61475000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "356860",
+      "name": "티엘비",
+      "market": "KOSDAQ",
+      "price": 42250.0,
+      "change_rate": 5.63,
+      "value": 28558296000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "064290",
+      "name": "인텍플러스",
+      "market": "KOSDAQ",
+      "price": 41050.0,
+      "change_rate": 12.31,
+      "value": 17896595000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "323280",
+      "name": "태성",
+      "market": "KOSDAQ",
+      "price": 53900.0,
+      "change_rate": 4.26,
+      "value": 13928537000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "420770",
+      "name": "기가비스",
+      "market": "KOSDAQ",
+      "price": 82800.0,
+      "change_rate": 9.67,
+      "value": 10908877000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "036710",
+      "name": "심텍홀딩스",
+      "market": "KOSDAQ",
+      "price": 6860.0,
+      "change_rate": 0.73,
+      "value": 9260651000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "085910",
+      "name": "네오티스",
+      "market": "KOSDAQ",
+      "price": 10620.0,
+      "change_rate": 5.78,
+      "value": 3542087000.0,
+      "direction": "rising"
+     }
+    ]
+   },
+   "557": {
+    "code": "557",
+    "name": "유리 기판",
+    "description": "유리 기판(글라스 기판)은 플라스틱 재질의 기존 반도체 기판을 유리로 대체한 차세대 기판. 기존 플라스틱 반도체 기판보다 안정성과 전력 효율이 높은 것이 특징이며, 표면이 매끄럽고 대형 사각형 패널로의 가공성이 우수하여 초미세 선폭 반도체 패키징 구현에 적합. 하나의 기판 위에 서로 다른 칩을 이어 붙여 패키징하는 과정에서 수축이나 뒤틀림을 줄일 수 있으며, 그래픽처리장치(GPU)와 고대역폭메모리(HBM) 등을 하나의 패키지로 구현해 성능을 극대화하는 AI 반도체 시대에 주목받고 있음.",
+    "stocks": [
+     {
+      "code": "009150",
+      "name": "삼성전기",
+      "market": "KOSPI",
+      "price": 916000.0,
+      "change_rate": 11.57,
+      "value": 1061401000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "323280",
+      "name": "태성",
+      "market": "KOSDAQ",
+      "price": 53900.0,
+      "change_rate": 4.26,
+      "value": 13928537000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "011790",
+      "name": "SKC",
+      "market": "KOSPI",
+      "price": 72200.0,
+      "change_rate": 5.4,
+      "value": 11043000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "420770",
+      "name": "기가비스",
+      "market": "KOSDAQ",
+      "price": 82800.0,
+      "change_rate": 9.67,
+      "value": 10908877000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "204270",
+      "name": "제이앤티씨",
+      "market": "KOSDAQ",
+      "price": 17170.0,
+      "change_rate": 5.73,
+      "value": 6638999000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "161580",
+      "name": "필옵틱스",
+      "market": "KOSDAQ",
+      "price": 26300.0,
+      "change_rate": 5.84,
+      "value": 2294553000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "089010",
+      "name": "켐트로닉스",
+      "market": "KOSDAQ",
+      "price": 19240.0,
+      "change_rate": 6.59,
+      "value": 1461474000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "452190",
+      "name": "한빛레이저",
+      "market": "KOSDAQ",
+      "price": 4110.0,
+      "change_rate": 5.25,
+      "value": 915466000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "078150",
+      "name": "HB테크놀러지",
+      "market": "KOSDAQ",
+      "price": 1831.0,
+      "change_rate": 3.1,
+      "value": 878717000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "083500",
+      "name": "에프엔에스테크",
+      "market": "KOSDAQ",
+      "price": 12920.0,
+      "change_rate": 5.13,
+      "value": 640444000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "049950",
+      "name": "미래컴퍼니",
+      "market": "KOSDAQ",
+      "price": 12040.0,
+      "change_rate": 5.15,
+      "value": 460753000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "267320",
+      "name": "나인테크",
+      "market": "KOSDAQ",
+      "price": 2030.0,
+      "change_rate": 3.31,
+      "value": 419601000.0,
+      "direction": "rising"
+     }
+    ]
+   },
+   "178": {
+    "code": "178",
+    "name": "전선",
+    "description": "각종 전선 및 전람(電纜)제조 판매업체. 인공지능(AI) 기술 발전으로 전력 인프라 수요가 급증하면서 구리 가격 상승세가 지속되는 가운데, 이에 따른 수혜가 기대되고 있음. 특히, 해상풍력과 국가 간 전력망 연계에 필요한 해저 케이블(초고압 직류 송전, HVDC 케이블) 수요가 빠르게 증가하고 있어 전선업체의 차세대 성장 동력으로 부각.",
+    "stocks": [
+     {
+      "code": "000500",
+      "name": "가온전선",
+      "market": "KOSPI",
+      "price": 242500.0,
+      "change_rate": 16.59,
+      "value": 48961000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "001440",
+      "name": "대한전선",
+      "market": "KOSPI",
+      "price": 18990.0,
+      "change_rate": 6.63,
+      "value": 26427000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "006260",
+      "name": "LS",
+      "market": "KOSPI",
+      "price": 182100.0,
+      "change_rate": 8.72,
+      "value": 23153000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "103590",
+      "name": "일진전기",
+      "market": "KOSPI",
+      "price": 58200.0,
+      "change_rate": 8.38,
+      "value": 12645000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "006340",
+      "name": "대원전선",
+      "market": "KOSPI",
+      "price": 8320.0,
+      "change_rate": 7.77,
+      "value": 8621000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "229640",
+      "name": "LS에코에너지",
+      "market": "KOSPI",
+      "price": 38150.0,
+      "change_rate": 8.38,
+      "value": 4261000000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "024840",
+      "name": "KBI메탈",
+      "market": "KOSDAQ",
+      "price": 3810.0,
+      "change_rate": 5.69,
+      "value": 3691389000.0,
+      "direction": "rising"
+     },
+     {
+      "code": "060370",
+      "name": "LS마린솔루션",
+      "market": "KOSDAQ",
+      "price": 25500.0,
+      "change_rate": 4.51,
+      "value": 2530421000.0,
+      "direction": "rising"
+     }
+    ]
+   }
+  }
+ },
+ "calendar": {
+  "fetched_range": {
+   "from": "2026-11-20",
+   "to": "2027-01-09"
+  },
+  "week": {
+   "from": "2026-11-30",
+   "to": "2026-12-06",
+   "events": [
+    {
+     "date": "2026-11-30",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "KOR",
+     "nation_label": "한국",
+     "title": "광공업생산 전월비(계절조정)",
+     "subtitle": "08:00 발표 · 시장 영향력 매우 높음",
+     "time": "08:00",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "발표",
+       "value": "-3.60%",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "KOR",
+     "nation_label": "한국",
+     "title": "서비스업생산지수 전월비(계절조정)",
+     "subtitle": "08:00 발표 · 시장 영향력 매우 높음",
+     "time": "08:00",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "발표",
+       "value": "-1.60%",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "우리금융지주 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "220원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "ipo",
+     "category_label": "공모주",
+     "nation": null,
+     "nation_label": null,
+     "title": "유캐스트 상장일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "확정공모가",
+       "value": "19,000원",
+       "badge": null
+      },
+      {
+       "label": "시초가",
+       "value": "미정",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "KOR",
+     "nation_label": "한국",
+     "title": "수출 전년대비",
+     "subtitle": "09:00 예정 · 시장 영향력 매우 높음",
+     "time": "09:00",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "이전",
+       "value": "93.70%",
+       "badge": null
+      },
+      {
+       "label": "발표",
+       "value": "-",
+       "badge": "예정"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "KOR",
+     "nation_label": "한국",
+     "title": "수입 전년대비",
+     "subtitle": "09:00 예정 · 시장 영향력 매우 높음",
+     "time": "09:00",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "이전",
+       "value": "36.00%",
+       "badge": null
+      },
+      {
+       "label": "발표",
+       "value": "-",
+       "badge": "예정"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "비자 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$0.78",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "코카콜라 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$0.53",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "웰스파고 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$0.50",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "맥도날드 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$1.93",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "KLA 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$0.23",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "코노코필립스 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$0.93",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "category": "ipo",
+     "category_label": "공모주",
+     "nation": null,
+     "nation_label": null,
+     "title": "엔키화이트햇 청약 시작일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "경쟁률",
+       "value": "미정",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "ISM 제조업 구매관리자지수(PMI)",
+     "subtitle": "00:00 예정 · 시장 영향력 매우 높음",
+     "time": "00:00",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "이전",
+       "value": "55.50",
+       "badge": null
+      },
+      {
+       "label": "발표",
+       "value": "-",
+       "badge": "예정"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "KOR",
+     "nation_label": "한국",
+     "title": "소비자물가지수(CPI) 전년대비",
+     "subtitle": "08:00 예정 · 시장 영향력 매우 높음",
+     "time": "08:00",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "이전",
+       "value": "2.80%",
+       "badge": null
+      },
+      {
+       "label": "발표",
+       "value": "-",
+       "badge": "예정"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "엔비디아 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$0.25",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "램 리서치 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$0.33",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "골드만삭스 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$5.00",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "category": "ipo",
+     "category_label": "공모주",
+     "nation": null,
+     "nation_label": null,
+     "title": "엔키화이트햇 청약 마감일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "경쟁률",
+       "value": "미정",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "HD현대 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "1,300원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "홈디포 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$2.33",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "category": "earnings",
+     "category_label": "실적",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "로열 뱅크 오브 캐나다 4분기 실적 발표",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": []
+    },
+    {
+     "date": "2026-12-03",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "린드 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$1.60",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "category": "earnings",
+     "category_label": "실적",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "토론토 도미니언 은행 4분기 실적 발표",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": []
+    },
+    {
+     "date": "2026-12-03",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "퀄컴 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$0.92",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "category": "earnings",
+     "category_label": "실적",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "세일즈포스 3분기 실적 발표",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": []
+    },
+    {
+     "date": "2026-12-03",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "TJX 컴퍼니스 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$0.48",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "공장수주 전월대비",
+     "subtitle": "00:00 예정 · 시장 영향력 높음",
+     "time": "00:00",
+     "importance": "high",
+     "information": [
+      {
+       "label": "이전",
+       "value": "1.80%",
+       "badge": null
+      },
+      {
+       "label": "발표",
+       "value": "-",
+       "badge": "예정"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "ISM 비제조업 구매자지수",
+     "subtitle": "00:00 예정 · 시장 영향력 높음",
+     "time": "00:00",
+     "importance": "high",
+     "information": [
+      {
+       "label": "이전",
+       "value": "54.50",
+       "badge": null
+      },
+      {
+       "label": "발표",
+       "value": "-",
+       "badge": "예정"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "KOR",
+     "nation_label": "한국",
+     "title": "외환보유고 (미국달러)",
+     "subtitle": "06:00 예정 · 시장 영향력 매우 높음",
+     "time": "06:00",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "이전",
+       "value": "443.16B",
+       "badge": null
+      },
+      {
+       "label": "발표",
+       "value": "-",
+       "badge": "예정"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "비농업고용지수",
+     "subtitle": "22:30 예정 · 시장 영향력 높음",
+     "time": "22:30",
+     "importance": "high",
+     "information": [
+      {
+       "label": "이전",
+       "value": "165.00K",
+       "badge": null
+      },
+      {
+       "label": "발표",
+       "value": "-",
+       "badge": "예정"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "실업률",
+     "subtitle": "22:30 예정 · 시장 영향력 매우 높음",
+     "time": "22:30",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "이전",
+       "value": "4.10%",
+       "badge": null
+      },
+      {
+       "label": "발표",
+       "value": "-",
+       "badge": "예정"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "고려아연 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "5,000원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "코스트코 홀세일 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$30.00",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "펩시코 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$1.48",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "미시간대 소비자심리지수(잠정치)",
+     "subtitle": "00:00 예정 · 시장 영향력 높음",
+     "time": "00:00",
+     "importance": "high",
+     "information": [
+      {
+       "label": "이전",
+       "value": "51.00",
+       "badge": null
+      },
+      {
+       "label": "발표",
+       "value": "-",
+       "badge": "예정"
+      }
+     ]
+    }
+   ]
+  },
+  "month": {
+   "from": "2026-11-01",
+   "to": "2026-11-30",
+   "events": [
+    {
+     "date": "2026-11-20",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "천연가스 재고량",
+     "subtitle": "00:30 발표 · 시장 영향력 낮음",
+     "time": "00:30",
+     "importance": "low",
+     "information": [
+      {
+       "label": "발표",
+       "value": "20.00B",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-20",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "KOR",
+     "nation_label": "한국",
+     "title": "생산자물가지수 전월대비",
+     "subtitle": "06:00 발표 · 시장 영향력 매우 높음",
+     "time": "06:00",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "발표",
+       "value": "-0.10%",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-20",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "하나금융지주 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "1,165원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-20",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "RTX 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$0.73",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-20",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "암젠 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$2.52",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-20",
+     "category": "ipo",
+     "category_label": "공모주",
+     "nation": null,
+     "nation_label": null,
+     "title": "하나에어로다이내믹스 상장일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "확정공모가",
+       "value": "5,700원",
+       "badge": null
+      },
+      {
+       "label": "시초가",
+       "value": "10,130원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-20",
+     "category": "expiration",
+     "category_label": "선물·옵션 만기",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "미국 옵션 만기일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": []
+    },
+    {
+     "date": "2026-11-21",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "미시간대 인플레이션 기대심리",
+     "subtitle": "00:00 발표 · 시장 영향력 낮음",
+     "time": "00:00",
+     "importance": "low",
+     "information": [
+      {
+       "label": "발표",
+       "value": "3.70%",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "두산 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "1,000원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "category": "earnings",
+     "category_label": "실적",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "크라우드 스트라이크 홀딩스 3분기 실적 발표",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": []
+    },
+    {
+     "date": "2026-11-23",
+     "category": "holiday",
+     "category_label": "휴장일",
+     "nation": "JPN",
+     "nation_label": "일본",
+     "title": "일본 휴장일",
+     "subtitle": "근로감사의 날",
+     "time": "근로감사의",
+     "importance": null,
+     "information": []
+    },
+    {
+     "date": "2026-11-24",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "KOR",
+     "nation_label": "한국",
+     "title": "소비자심리지수",
+     "subtitle": "06:00 발표 · 시장 영향력 매우 높음",
+     "time": "06:00",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "발표",
+       "value": "103.10",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "HD현대마린솔루션 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "900원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "존슨앤드존슨 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$1.34",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "코스트코 홀세일 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$30.00",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "로열 뱅크 오브 캐나다 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "1.76 CAD",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "GE 버노바 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$0.50",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "category": "earnings",
+     "category_label": "실적",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "애널로그 디바이시스 4분기 실적 발표",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": []
+    },
+    {
+     "date": "2026-11-24",
+     "category": "ipo",
+     "category_label": "공모주",
+     "nation": null,
+     "nation_label": null,
+     "title": "엠비디 상장일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "확정공모가",
+       "value": "7,000원",
+       "badge": null
+      },
+      {
+       "label": "시초가",
+       "value": "5,930원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "CB 소비자신뢰지수",
+     "subtitle": "00:00 발표 · 시장 영향력 높음",
+     "time": "00:00",
+     "importance": "high",
+     "information": [
+      {
+       "label": "발표",
+       "value": "103.30",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "KOR",
+     "nation_label": "한국",
+     "title": "기업심리지수",
+     "subtitle": "06:00 발표 · 시장 영향력 매우 높음",
+     "time": "06:00",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "발표",
+       "value": "103.50",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "내구재 수주 전월대비",
+     "subtitle": "22:30 발표 · 시장 영향력 높음",
+     "time": "22:30",
+     "importance": "high",
+     "information": [
+      {
+       "label": "발표",
+       "value": "0.20%",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "국내총생산(GDP) 전분기 대비",
+     "subtitle": "22:30 발표 · 시장 영향력 매우 높음",
+     "time": "22:30",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "발표",
+       "value": "4.30%",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "개인지출 전월대비",
+     "subtitle": "22:30 발표 · 시장 영향력 높음",
+     "time": "22:30",
+     "importance": "high",
+     "information": [
+      {
+       "label": "발표",
+       "value": "0.30%",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "신규 실업수당청구건수",
+     "subtitle": "22:30 발표 · 시장 영향력 매우 높음",
+     "time": "22:30",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "발표",
+       "value": "189.00K",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "category": "earnings",
+     "category_label": "실적",
+     "nation": null,
+     "nation_label": null,
+     "title": "주성엔지니어링 3분기 실적 발표",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": []
+    },
+    {
+     "date": "2026-11-25",
+     "category": "earnings",
+     "category_label": "실적",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "델테크놀로지 3분기 실적 발표",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": []
+    },
+    {
+     "date": "2026-11-25",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "씨티그룹 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$0.67",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "T-모바일 US 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$1.17",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "신규 주택판매",
+     "subtitle": "00:00 발표 · 시장 영향력 높음",
+     "time": "00:00",
+     "importance": "high",
+     "information": [
+      {
+       "label": "발표",
+       "value": "0.70M",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "천연가스 재고량",
+     "subtitle": "02:00 발표 · 시장 영향력 낮음",
+     "time": "02:00",
+     "importance": "low",
+     "information": [
+      {
+       "label": "발표",
+       "value": "-24.00B",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "KOR",
+     "nation_label": "한국",
+     "title": "중앙은행 기준금리",
+     "subtitle": "10:00 발표 · 시장 영향력 매우 높음",
+     "time": "10:00",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "발표",
+       "value": "3.25%",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "HD현대일렉트릭 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "1,300원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "category": "holiday",
+     "category_label": "휴장일",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "미국 휴장일",
+     "subtitle": "추수감사절",
+     "time": "추수감사절",
+     "importance": null,
+     "information": []
+    },
+    {
+     "date": "2026-11-27",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "삼성전자 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "4,601원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "SK하이닉스 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "20,000원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "삼성전자우 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "4,601원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "현대차 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "2,500원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "KB금융 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "1,167원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "신한지주 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "740원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "POSCO홀딩스 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "2,000원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "SK텔레콤 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "830원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "코웨이 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "700원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": "USA",
+     "nation_label": "미국",
+     "title": "넥스트에라 에너지 배당락일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "$0.62",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "KOR",
+     "nation_label": "한국",
+     "title": "광공업생산 전월비(계절조정)",
+     "subtitle": "08:00 발표 · 시장 영향력 매우 높음",
+     "time": "08:00",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "발표",
+       "value": "-3.60%",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "economicIndicators",
+     "category_label": "경제지표",
+     "nation": "KOR",
+     "nation_label": "한국",
+     "title": "서비스업생산지수 전월비(계절조정)",
+     "subtitle": "08:00 발표 · 시장 영향력 매우 높음",
+     "time": "08:00",
+     "importance": "very_high",
+     "information": [
+      {
+       "label": "발표",
+       "value": "-1.60%",
+       "badge": null
+      },
+      {
+       "label": "이전 대비",
+       "value": null,
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "dividends",
+     "category_label": "배당",
+     "nation": null,
+     "nation_label": null,
+     "title": "우리금융지주 배당 지급일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "주당 배당금",
+       "value": "220원",
+       "badge": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "ipo",
+     "category_label": "공모주",
+     "nation": null,
+     "nation_label": null,
+     "title": "유캐스트 상장일",
+     "subtitle": null,
+     "time": null,
+     "importance": null,
+     "information": [
+      {
+       "label": "확정공모가",
+       "value": "19,000원",
+       "badge": null
+      },
+      {
+       "label": "시초가",
+       "value": "미정",
+       "badge": null
+      }
+     ]
+    }
+   ]
+  },
+  "upcoming_major": [
+   {
+    "date": "2026-11-30",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "KOR",
+    "nation_label": "한국",
+    "title": "광공업생산 전월비(계절조정)",
+    "subtitle": "08:00 발표 · 시장 영향력 매우 높음",
+    "time": "08:00",
+    "importance": "very_high",
+    "information": [
+     {
+      "label": "발표",
+      "value": "-3.60%",
+      "badge": null
+     },
+     {
+      "label": "이전 대비",
+      "value": null,
+      "badge": null
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "KOR",
+    "nation_label": "한국",
+    "title": "서비스업생산지수 전월비(계절조정)",
+    "subtitle": "08:00 발표 · 시장 영향력 매우 높음",
+    "time": "08:00",
+    "importance": "very_high",
+    "information": [
+     {
+      "label": "발표",
+      "value": "-1.60%",
+      "badge": null
+     },
+     {
+      "label": "이전 대비",
+      "value": null,
+      "badge": null
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "KOR",
+    "nation_label": "한국",
+    "title": "수출 전년대비",
+    "subtitle": "09:00 예정 · 시장 영향력 매우 높음",
+    "time": "09:00",
+    "importance": "very_high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "93.70%",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "KOR",
+    "nation_label": "한국",
+    "title": "수입 전년대비",
+    "subtitle": "09:00 예정 · 시장 영향력 매우 높음",
+    "time": "09:00",
+    "importance": "very_high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "36.00%",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "ISM 제조업 구매관리자지수(PMI)",
+    "subtitle": "00:00 예정 · 시장 영향력 매우 높음",
+    "time": "00:00",
+    "importance": "very_high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "55.50",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "KOR",
+    "nation_label": "한국",
+    "title": "소비자물가지수(CPI) 전년대비",
+    "subtitle": "08:00 예정 · 시장 영향력 매우 높음",
+    "time": "08:00",
+    "importance": "very_high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "2.80%",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-04",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "공장수주 전월대비",
+    "subtitle": "00:00 예정 · 시장 영향력 높음",
+    "time": "00:00",
+    "importance": "high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "1.80%",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-04",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "ISM 비제조업 구매자지수",
+    "subtitle": "00:00 예정 · 시장 영향력 높음",
+    "time": "00:00",
+    "importance": "high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "54.50",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-04",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "KOR",
+    "nation_label": "한국",
+    "title": "외환보유고 (미국달러)",
+    "subtitle": "06:00 예정 · 시장 영향력 매우 높음",
+    "time": "06:00",
+    "importance": "very_high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "443.16B",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-04",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "비농업고용지수",
+    "subtitle": "22:30 예정 · 시장 영향력 높음",
+    "time": "22:30",
+    "importance": "high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "165.00K",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-04",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "실업률",
+    "subtitle": "22:30 예정 · 시장 영향력 매우 높음",
+    "time": "22:30",
+    "importance": "very_high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "4.10%",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-05",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "미시간대 소비자심리지수(잠정치)",
+    "subtitle": "00:00 예정 · 시장 영향력 높음",
+    "time": "00:00",
+    "importance": "high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "51.00",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "KOR",
+    "nation_label": "한국",
+    "title": "경상수지",
+    "subtitle": "08:00 예정 · 시장 영향력 매우 높음",
+    "time": "08:00",
+    "importance": "very_high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "61.46B",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "무역수지",
+    "subtitle": "22:30 예정 · 시장 영향력 매우 높음",
+    "time": "22:30",
+    "importance": "very_high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "-105.00B",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "date_end": "2026-12-09",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "FOMC 금리 결정",
+    "subtitle": "12월 8-9일 (미 연준)",
+    "time": null,
+    "importance": "very_high",
+    "information": [],
+    "source": "federalreserve.gov"
+   },
+   {
+    "date": "2026-12-09",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "KOR",
+    "nation_label": "한국",
+    "title": "국내총생산(GDP) 전분기 대비",
+    "subtitle": "08:00 예정 · 시장 영향력 매우 높음",
+    "time": "08:00",
+    "importance": "very_high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "0.60%",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "KOR",
+    "nation_label": "한국",
+    "title": "실업률(계절조정계열)",
+    "subtitle": "08:00 예정 · 시장 영향력 매우 높음",
+    "time": "08:00",
+    "importance": "very_high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "2.50%",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "소매판매 전월대비",
+    "subtitle": "22:30 예정 · 시장 영향력 매우 높음",
+    "time": "22:30",
+    "importance": "very_high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "0.20%",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "산업생산 전월대비",
+    "subtitle": "23:15 예정 · 시장 영향력 높음",
+    "time": "23:15",
+    "importance": "high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "-0.40%",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "주택착공건수",
+    "subtitle": "22:30 예정 · 시장 영향력 높음",
+    "time": "22:30",
+    "importance": "high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "1.31M",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "수입 물가 지수 전년대비",
+    "subtitle": "22:30 예정 · 시장 영향력 높음",
+    "time": "22:30",
+    "importance": "high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "8.10%",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "category": "economicIndicators",
+    "category_label": "경제지표",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "필라델피아 연준 제조업활동지수",
+    "subtitle": "22:30 예정 · 시장 영향력 높음",
+    "time": "22:30",
+    "importance": "high",
+    "information": [
+     {
+      "label": "이전",
+      "value": "6.30",
+      "badge": null
+     },
+     {
+      "label": "발표",
+      "value": "-",
+      "badge": "예정"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "category": "expiration",
+    "category_label": "선물·옵션 만기",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "미국 옵션 만기일",
+    "subtitle": null,
+    "time": null,
+    "importance": null,
+    "information": []
+   },
+   {
+    "date": "2026-12-18",
+    "category": "expiration",
+    "category_label": "선물·옵션 만기",
+    "nation": "USA",
+    "nation_label": "미국",
+    "title": "미국 선물 만기일",
+    "subtitle": null,
+    "time": null,
+    "importance": null,
+    "information": []
+   }
+  ],
+  "counts": {
+   "economicIndicators": 35,
+   "holiday": 13,
+   "expiration": 3,
+   "earnings": 11,
+   "dividends": 83,
+   "ipo": 27
+  }
+ }
+}
