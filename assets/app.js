@@ -59,10 +59,11 @@
     return `${sign}${nf(n, 2)}%`;
   }
 
-  function fmtChange(n) {
+  function fmtChange(n, decimals = null) {
     if (n === null || n === undefined || Number.isNaN(n)) return '—';
     const sign = n > 0 ? '+' : n < 0 ? '−' : '';
-    return `${sign}${nf(Math.abs(n), Math.abs(n) >= 100 ? 0 : 2)}`;
+    const d = decimals !== null ? decimals : Math.abs(n) >= 100 ? 0 : 2;
+    return `${sign}${nf(Math.abs(n), d)}`;
   }
 
   function fmtMoney(won) {
@@ -381,7 +382,7 @@
         opts.badge ? el('span', { class: 'mkt', text: opts.badge }) : null
       ),
       el('div', { class: 'quote-price', text: opts.index ? fmtIndex(item.price) : fmtPrice(item.price) }),
-      el('div', { class: `quote-delta ${cls}`, text: `${fmtChange(item.change)} (${fmtPct(item.change_rate)})` }),
+      el('div', { class: `quote-delta ${cls}`, text: `${fmtChange(item.change, opts.index ? 2 : null)} (${fmtPct(item.change_rate)})` }),
       el('div', { class: 'quote-foot' },
         el('span', { text: marketStatusLabel(item.market_status) }),
         el('span', { text: opts.foot || (item.as_of ? item.as_of.slice(11, 16) : '') })
@@ -396,8 +397,8 @@
 
     grid.append(el('div', { class: 'quote-group-title', text: '국내 · 환율' }));
     grid.append(
-      quoteCard(m.kospi, { name: '코스피' }),
-      quoteCard(m.kosdaq, { name: '코스닥' }),
+      quoteCard(m.kospi, { name: '코스피', index: true }),
+      quoteCard(m.kosdaq, { name: '코스닥', index: true }),
       quoteCard(m.kospi200_futures, { name: '코스피200 선물', badge: 'FUT', index: true }),
       quoteCard(m.fx_usd_krw, { name: '원/달러', index: true }),
       quoteCard(m.dxy, { name: '달러인덱스', index: true }),
@@ -440,7 +441,7 @@
           el('div', { class: 'leader-meta' },
             el('span', { text: `거래대금 ${fmtMoney(s.value)}` }),
             el('span', { text: `거래량 ${fmtVolume(s.volume)}` }),
-            ah ? el('span', { text: `시간외 ${fmtPrice(ah.price)} (${fmtPct(ah.change_rate)})` }) : null,
+            ah && ah.price !== s.price ? el('span', { text: `시간외 ${fmtPrice(ah.price)} (${fmtPct(ah.change_rate)})` }) : null,
             s.market ? el('span', { text: s.market }) : null
           )
         )
