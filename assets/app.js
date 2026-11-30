@@ -585,6 +585,7 @@
         el('span', { text: `상승 ${nf(t.rising || 0)} · 하락 ${nf(t.falling || 0)}` }),
         el('span', { text: `거래대금 ${fmtMoney(t.value)}` }),
         isNum(t.valid) ? el('span', { text: `유효 ${nf(t.valid)}종목` }) : null,
+        isNum(t.turnover) ? el('span', { text: `수급집중 ${nf(t.turnover, 1)}%` }) : null,
         isNum(t.score) ? el('span', { class: 'lt-score', text: `점수 ${nf(t.score, 1)}` }) : null
       ),
       el('div', { class: 'lt-picks' },
