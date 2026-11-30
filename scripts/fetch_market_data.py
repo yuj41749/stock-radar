@@ -25,9 +25,11 @@
 from __future__ import annotations
 
 import argparse
+import collections
 import gzip
 import html as htmllib
 import json
+import math
 import os
 import re
 import sys
@@ -824,12 +826,167 @@ def fetch_upper_limit_time(code: str, limit_price: float, now: datetime) -> str 
 
 
 # --------------------------------------------------------------------------
-# 5) 업종 / 테마
+# 5) 업종 / 테마 — 잡주 필터 · 테마 대장주/2등주 · 오늘의 주도테마
 # --------------------------------------------------------------------------
-def fetch_sectors(size: int = 40) -> dict:
+THEME_DETAIL_LIMIT = 12       # 대장주·2등주를 항상 보여줄 테마 수 (등락률 상위)
+LEADING_THEME_LIMIT = 5       # 오늘의 주도테마
+LEADING_THEME_CANDIDATES = 10  # (예약) 주도테마 후보 수
+THEME_DETAIL_MAX = 26         # 한 번 수집에 구성 종목을 받을 테마 수 상한
+LEADER_STOCK_LIMIT = 10       # 오늘의 주도주
+
+MIN_MARKET_CAP = 1_000 * 100_000_000       # 시가총액 1,000억 원
+MIN_TRADING_VALUE = 30 * 100_000_000       # 당일 거래대금 30억 원
+LEADER_MIN_CHANGE_RATE = 4.0               # 주도주: 당일 +4% 이상
+LEADER_MIN_VALUE = 500 * 100_000_000       # 주도주: 거래대금 500억 원 이상
+LEADER_RELAXED_VALUE = 300 * 100_000_000   # 500억 기준으로 5종목이 안 될 때만 300억으로 완화
+
+STOCK_FILTER_LABEL = "시총 1,000억+ · 거래대금 30억+ · 스팩/우선주/리츠/ETF·ETN 제외"
+STOCK_FILTER_SHORT = "시총 1,000억+ · 스팩/우선주/리츠/ETF·ETN 제외"
+THEME_SCORE_LABEL = "테마 등락률 55% · 상승 종목 비중 25% · 거래대금 20% (전체 테마 내 백분위)"
+
+# 우선주는 이름이 '우'/'우B'/'우C'로 끝나고, 종목코드도 보통주(끝자리 0)와 다르다.
+PREFERRED_NAME_RE = re.compile(r"(?:우|우B|우C)$")
+FUND_NAME_RE = re.compile(r"제\d+호")
+JUNK_WORDS = ("스팩", "KODEX", "TIGER", "ARIRANG", "KBSTAR", "HANARO", "TIMEFOLIO", "히어로즈", "ETN")
+JUNK_SUFFIXES = ("리츠", "인프라", "ETF", "ETN")
+
+
+def junk_reason(name: str, code: str | None, market_cap, value, end_type: str | None = None) -> str | None:
+    """잡주 제외 사유. 통과하면 None."""
+    n = (name or "").strip()
+    if not n:
+        return "종목명 없음"
+    if end_type and end_type != "stock":
+        return "ETF/ETN"
+    if any(w in n for w in JUNK_WORDS) or n.endswith(JUNK_SUFFIXES):
+        return "스팩/리츠/ETF·ETN"
+    if FUND_NAME_RE.search(n):
+        return "펀드"
+    if PREFERRED_NAME_RE.search(n) or (code and not str(code).endswith("0")):
+        return "우선주"
+    if market_cap is None:
+        return "시총 확인 불가"
+    if market_cap < MIN_MARKET_CAP:
+        return "시총 1,000억 미만"
+    if value is None:
+        return "거래대금 확인 불가"
+    if value < MIN_TRADING_VALUE:
+        return "거래대금 30억 미만"
+    return None
+
+
+def _theme_stock_row(s: dict) -> dict:
+    krx = s.get("krx") or {}
+    return {
+        "code": s.get("itemCode"),
+        "name": s.get("itemName"),
+        "market": s.get("marketType"),
+        "price": num(krx.get("currentPrice")),
+        "change": num(krx.get("changePrice")),
+        "change_rate": num(krx.get("changeRate")),
+        "value": num(krx.get("tradingValue")),
+        "volume": num(krx.get("tradingVolume")),
+        "market_cap": num(krx.get("marketCap")),
+        "direction": krx.get("priceMovement"),
+        "end_type": s.get("stockEndType"),
+    }
+
+
+def fetch_theme_detail(code: str, name: str | None) -> dict | None:
+    """테마 구성 종목을 받아 잡주를 빼고 등락률 순으로 대장주·2등주를 정한다."""
+    info = safe(f"theme:{code}:info",
+                lambda c=code: get_json(f"{BASE}/api/domestic/market/theme/{c}/info?marketType=ALL"),
+                default={}) or {}
+    stocks = safe(f"theme:{code}:stocks",
+                  lambda c=code: get_json(
+                      f"{BASE}/api/domestic/market/theme/{c}/stocklist"
+                      "?sortType=tradingValue&sortDirection=desc&size=80"))
+    if not stocks:
+        return None
+    rows = [_theme_stock_row(s) for s in (stocks.get("items") or []) if s.get("itemCode")]
+    kept, reasons = [], collections.Counter()
+    for r in rows:
+        why = junk_reason(r["name"], r["code"], r["market_cap"], r["value"], r.get("end_type"))
+        if why:
+            reasons[why] += 1
+            continue
+        kept.append(r)
+    # 당일 등락률 순 (동률이면 거래대금)
+    kept.sort(key=lambda r: (-(r["change_rate"] if r["change_rate"] is not None else -99.0),
+                             -(r["value"] or 0.0)))
+    for i, r in enumerate(kept):
+        r["rank"] = i + 1
+        if i == 0:
+            r["role"] = "leader"
+        elif i == 1:
+            r["role"] = "second"
+    return {
+        "code": code,
+        "name": name,
+        "description": info.get("categoryInfo"),
+        "stocks": kept[:6],
+        "codes": [r["code"] for r in kept if r.get("code")],
+        "leader": kept[0] if kept else None,
+        "second": kept[1] if len(kept) > 1 else None,
+        "total": len(rows),
+        "valid": len(kept),
+        "excluded": len(rows) - len(kept),
+        "excluded_reasons": dict(reasons),
+        "filter": STOCK_FILTER_LABEL,
+    }
+
+
+def _percentile_ranks(values: list[float]) -> list[float]:
+    """값이 클수록 1에 가까운 백분위 순위 (0~1)."""
+    n = len(values)
+    if n <= 1:
+        return [1.0 for _ in values]
+    order = sorted(range(n), key=lambda i: values[i])
+    out = [0.0] * n
+    for rank, idx in enumerate(order):
+        out[idx] = rank / (n - 1)
+    return out
+
+
+def pick_leading_themes(themes: list[dict], limit: int = LEADING_THEME_LIMIT) -> list[dict]:
+    """테마 등락률·상승 종목 비중·거래대금을 백분위로 섞어 '오늘의 주도테마'를 고른다."""
+    cands = [t for t in themes
+             if t.get("code") and t.get("change_rate") is not None and (t.get("value") or 0) > 0]
+    if not cands:
+        return []
+    rates, log_values, breadth = [], [], []
+    for t in cands:
+        rates.append(t["change_rate"])
+        log_values.append(math.log10(1 + (t.get("value") or 0)))
+        up = t.get("rising") or 0
+        down = t.get("falling") or 0
+        flat = t.get("unchanged") or 0
+        total = up + down + flat
+        breadth.append((up / total) if total else 0.0)
+    rate_pct = _percentile_ranks(rates)
+    value_pct = _percentile_ranks(log_values)
+    breadth_pct = _percentile_ranks(breadth)
+    scored = []
+    for i, t in enumerate(cands):
+        score = 0.55 * rate_pct[i] + 0.25 * breadth_pct[i] + 0.2 * value_pct[i]
+        scored.append({
+            **t,
+            "score": rnd(score * 100, 1),
+            "rising_ratio": rnd(breadth[i] * 100, 1),
+            "metrics": {
+                "change_rate_pct": rnd(rate_pct[i] * 100, 1),
+                "rising_ratio_pct": rnd(breadth_pct[i] * 100, 1),
+                "value_pct": rnd(value_pct[i] * 100, 1),
+            },
+        })
+    scored.sort(key=lambda x: (-(x["score"] or 0), -(x.get("change_rate") or -99)))
+    return scored[:limit]
+
+
+def fetch_sectors(size: int = 60) -> dict:
     base = f"{BASE}/api/stockSecurity/rankings/v2/domestic"
     industries = safe("sectors:industries",
-                      lambda: get_json(f"{base}/industries?sortType=changeRate&size={size}&period=daily"),
+                      lambda: get_json(f"{base}/industries?sortType=changeRate&size=100&period=daily"),
                       default={}) or {}
     themes = safe("sectors:themes",
                   lambda: get_json(f"{base}/themes?sortType=changeRate&size={size}&period=daily"),
@@ -859,40 +1016,223 @@ def fetch_sectors(size: int = 40) -> dict:
     industry_items = pack(industries)
     theme_items = pack(themes)
 
-    # 테마 상위는 구성 종목까지 담아 "테마별 묶음 보기"에 쓴다.
-    theme_details = {}
-    for t in theme_items[:8]:
-        code = t.get("code")
-        if not code:
-            continue
-        info = safe(f"theme:{code}:info",
-                    lambda c=code: get_json(f"{BASE}/api/domestic/market/theme/{c}/info?marketType=ALL"))
-        stocks = safe(f"theme:{code}:stocks",
-                      lambda c=code: get_json(
-                          f"{BASE}/api/domestic/market/theme/{c}/stocklist"
-                          "?sortType=tradingValue&sortDirection=desc&size=12"))
-        if not stocks:
-            continue
-        items = []
-        for s in stocks.get("items", [])[:12]:
-            krx = s.get("krx") or {}
-            items.append({
-                "code": s.get("itemCode"),
-                "name": s.get("itemName"),
-                "market": s.get("marketType"),
-                "price": num(krx.get("currentPrice")),
-                "change_rate": num(krx.get("changeRate")),
-                "value": num(krx.get("tradingValue")),
-                "direction": krx.get("priceMovement"),
-            })
-        theme_details[str(code)] = {
-            "code": code,
-            "name": t.get("name"),
-            "description": (info or {}).get("categoryInfo"),
-            "stocks": items,
-        }
+    # 오늘의 주도테마 후보 점수 (등락률만이 아니라 상승 종목 비중·거래대금도 함께 본다)
+    scored_all = pick_leading_themes(theme_items, limit=len(theme_items))
 
-    return {"industries": industry_items, "themes": theme_items, "theme_details": theme_details}
+    theme_details: dict[str, dict] = {}
+
+    def detail_of(t: dict) -> dict | None:
+        code = str(t.get("code") or "")
+        if not code:
+            return None
+        if code in theme_details:
+            return theme_details[code]
+        if len(theme_details) >= THEME_DETAIL_MAX:
+            return None
+        d = safe(f"theme:{code}:detail", lambda: fetch_theme_detail(code, t.get("name")))
+        if d:
+            theme_details[code] = d
+        return d
+
+    # 테마 카드(등락률 상위)는 구성 종목까지 반드시 받아 둔다.
+    for t in theme_items[:THEME_DETAIL_LIMIT]:
+        detail_of(t)
+
+    # 구성 종목이 거의 같은 테마(예: 'S7', 'IT 대표주')가 나란히 오면 한 번만 남긴다.
+    leading: list[dict] = []
+    used_codes: set[str] = set()
+    picked_sets: list[set[str]] = []
+    for t in scored_all:
+        if len(leading) >= LEADING_THEME_LIMIT:
+            break
+        detail = detail_of(t)
+        if not detail or not detail.get("valid"):
+            continue
+        codes = set(detail.get("codes") or [])
+        lead_codes = [(detail.get("leader") or {}).get("code"),
+                      (detail.get("second") or {}).get("code")]
+        # 대장주·2등주가 이미 뽑힌 테마와 같으면 같은 이야기를 두 번 하는 셈이다.
+        if any(c and c in used_codes for c in lead_codes):
+            continue
+        if codes and any(len(codes & prev) / min(len(codes), len(prev)) > 0.45
+                         for prev in picked_sets if prev):
+            continue
+        used_codes.update(c for c in lead_codes if c)
+        picked_sets.append(codes)
+        t["leader"] = detail.get("leader")
+        t["second"] = detail.get("second")
+        t["valid"] = detail.get("valid") or 0
+        t["excluded"] = detail.get("excluded") or 0
+        leading.append(t)
+
+    return {
+        "industries": industry_items,
+        "themes": theme_items,
+        "theme_details": theme_details,
+        "leading_themes": leading,
+        "filter": STOCK_FILTER_LABEL,
+        "theme_score": THEME_SCORE_LABEL,
+    }
+
+
+def build_leaders(ranking: dict, sectors: dict, tracked: list[dict], poll_by_code: dict,
+                  ref_date: date, now: datetime) -> dict:
+    """잡주를 뺀 종목 중 '상승률 + 거래대금'이 함께 뒷받침된 오늘의 주도주를 뽑는다."""
+    details = sectors.get("theme_details") or {}
+    theme_of: dict[str, list[str]] = {}
+    pool: dict[str, dict] = {}
+
+    for det in details.values():
+        for s in det.get("stocks") or []:
+            code = s.get("code")
+            if not code:
+                continue
+            held = pool.get(code)
+            if held is None:
+                pool[code] = dict(s)
+            else:
+                # 같은 종목이 여러 테마에 있으면 더 풍부한 쪽 값을 남긴다.
+                for k, v in s.items():
+                    if held.get(k) is None and v is not None:
+                        held[k] = v
+            names = theme_of.setdefault(code, [])
+            if det.get("name") and det["name"] not in names:
+                names.append(det["name"])
+
+    rank_by_code: dict[str, dict] = {}
+    for market in ("KOSPI", "KOSDAQ"):
+        for key in ("trading_value", "gainers", "foreign_net_buy", "institution_net_buy"):
+            for row in ranking.get(market, {}).get(key) or []:
+                code = row.get("code")
+                if not code:
+                    continue
+                rank_by_code.setdefault(code, row)
+                if junk_reason(row.get("name"), code, row.get("market_cap"), row.get("value"),
+                               "stock" if row.get("type") == "ST" else row.get("type")):
+                    continue
+                held = pool.get(code)
+                if held is None:
+                    pool[code] = {
+                        "code": code,
+                        "name": row.get("name"),
+                        "market": row.get("market"),
+                        "price": row.get("price"),
+                        "change_rate": row.get("change_rate"),
+                        "value": row.get("value"),
+                        "market_cap": row.get("market_cap"),
+                    }
+                else:
+                    for k in ("price", "change_rate", "value", "market_cap", "market"):
+                        if row.get(k) is not None:
+                            held[k] = row.get(k)
+
+    reviewed = len(pool)
+    rising = [s for s in pool.values()
+              if (s.get("change_rate") or -99.0) >= LEADER_MIN_CHANGE_RATE]
+
+    value_floor = LEADER_MIN_VALUE
+    picks = [s for s in rising if (s.get("value") or 0) >= value_floor]
+    if len(picks) < 5:
+        value_floor = LEADER_RELAXED_VALUE
+        picks = [s for s in rising if (s.get("value") or 0) >= value_floor]
+
+    if picks:
+        rate_pct = _percentile_ranks([s.get("change_rate") or 0.0 for s in picks])
+        value_pct = _percentile_ranks([math.log10(1 + (s.get("value") or 0.0)) for s in picks])
+        for i, s in enumerate(picks):
+            s["score"] = rnd((0.5 * rate_pct[i] + 0.5 * value_pct[i]) * 100, 1)
+        picks.sort(key=lambda s: (-(s.get("score") or 0), -(s.get("value") or 0)))
+        picks = picks[:LEADER_STOCK_LIMIT]
+
+    industry_names = {str(x.get("code")): x.get("name")
+                      for x in (sectors.get("industries") or []) if x.get("code")}
+    tracked_by_code = {r.get("code"): r for r in tracked if r.get("code")}
+
+    # 실시간 시세가 필요한 종목만 모아 한 번에 받는다.
+    missing = [s["code"] for s in picks
+               if s["code"] not in tracked_by_code and s["code"] not in poll_by_code]
+    if missing:
+        extra = safe("leaders:poll", lambda c=list(missing): fetch_stocks(c), default=[]) or []
+        for p in extra:
+            poll_by_code[p["code"]] = p
+
+    for s in picks:
+        code = s["code"]
+        tr = tracked_by_code.get(code)
+        if tr:
+            s["price"] = tr.get("price") if tr.get("price") is not None else s.get("price")
+            s["value"] = tr.get("value") or s.get("value")
+            s["market_cap"] = tr.get("market_cap") or s.get("market_cap")
+            s["close_2000"] = tr.get("close_2000")
+            s["since_20h_pct"] = tr.get("since_20h_pct")
+            s["ref_date"] = tr.get("ref_date")
+            s["nxt"] = tr.get("nxt")
+            s["spark"] = tr.get("spark") or []
+        else:
+            p = poll_by_code.get(code) or {}
+            if p:
+                s["price"] = p.get("price") if p.get("price") is not None else s.get("price")
+                s["change_rate"] = (p.get("change_rate") if p.get("change_rate") is not None
+                                    else s.get("change_rate"))
+                s["value"] = p.get("value") or s.get("value")
+                s["market_cap"] = p.get("market_cap") or s.get("market_cap")
+                s["as_of"] = p.get("as_of")
+                ah = p.get("after_hours") or {}
+                s["nxt"] = {"price": ah.get("price"), "change_rate": ah.get("change_rate"),
+                            "value": ah.get("value"), "volume": ah.get("volume"),
+                            "status": ah.get("status"), "tradable": bool(ah.get("volume"))}
+            close, refd = safe(f"leader:nxt:{code}",
+                               lambda c=code: fetch_prev_nxt_close(c, ref_date),
+                               default=(None, None))
+            s["close_2000"] = close
+            s["ref_date"] = refd.isoformat() if refd else None
+            s["since_20h_pct"] = (rnd(pct_change(s.get("price"), close))
+                                  if close and s.get("price") else None)
+
+        rank_row = rank_by_code.get(code) or {}
+        s["upper_limit_price"] = s.get("upper_limit_price") or rank_row.get("upper_limit_price")
+        s["upper_at"] = rank_row.get("upper_at")
+        limit = s["upper_limit_price"]
+        if not s["upper_at"] and limit and (s.get("price") or 0) >= limit - 0.5:
+            s["upper_at"] = safe(f"leader:upper:{code}",
+                                 lambda c=code, l=limit: fetch_upper_limit_time(c, l, now),
+                                 default=None)
+        s["themes"] = theme_of.get(code, [])[:3]
+        s["industry"] = None
+        if not s["themes"]:
+            s["industry"] = fetch_stock_industry(code, industry_names)
+
+    return {
+        "as_of": now.isoformat(timespec="seconds"),
+        "filter": {
+            "stock": {"min_market_cap": MIN_MARKET_CAP, "min_value": MIN_TRADING_VALUE,
+                      "label": STOCK_FILTER_LABEL},
+            "leader": {"min_change_rate": LEADER_MIN_CHANGE_RATE, "min_value": value_floor,
+                       "label": (f"당일 +{LEADER_MIN_CHANGE_RATE:.0f}% 이상 · 거래대금 "
+                                 f"{value_floor / 100_000_000:.0f}억+ · {STOCK_FILTER_SHORT}")},
+            "theme_score": THEME_SCORE_LABEL,
+            "relaxed": value_floor < LEADER_MIN_VALUE,
+        },
+        "reviewed": reviewed,
+        "rising_count": len(rising),
+        "themes": sectors.get("leading_themes") or [],
+        "stocks": picks,
+    }
+
+
+_industry_cache: dict[str, str | None] = {}
+
+
+def fetch_stock_industry(code: str, industry_names: dict[str, str]) -> str | None:
+    """테마에 안 묶인 주도주는 업종명을 붙인다 (네이버 종목 통합 정보의 industryCode)."""
+    if code in _industry_cache:
+        return _industry_cache[code]
+    data = safe(f"industry:{code}",
+                lambda: get_json(f"https://m.stock.naver.com/api/stock/{code}/integration"),
+                default={}) or {}
+    name = industry_names.get(str(data.get("industryCode") or ""))
+    _industry_cache[code] = name
+    return name
 
 
 def load_sector_history(trading_date: str | None, sectors: dict) -> list[dict]:
@@ -1169,7 +1509,7 @@ def fetch_disclosures(limit: int = 60) -> dict:
 # --------------------------------------------------------------------------
 def build() -> dict:
     now = datetime.now(KST)
-    print(f"[1/8] 지수·환율·해외 지표 수집 ({now:%Y-%m-%d %H:%M} KST)")
+    print(f"[1/9] 지수·환율·해외 지표 수집 ({now:%Y-%m-%d %H:%M} KST)")
     indicators = fetch_indicators()
     bonds = safe("bond_quotes", fetch_bond_quotes, default={}) or {}
 
@@ -1181,7 +1521,7 @@ def build() -> dict:
         if fallback:
             fx["FX_USDKRW"] = fallback
 
-    print("[2/8] 투자자별 매매동향 (코스피·코스닥·선물)")
+    print("[2/9] 투자자별 매매동향 (코스피·코스닥·선물)")
     investor = fetch_investor_trend()
     intraday_flow = safe("intraday_flow", lambda: fetch_intraday_flow(now), default={}) or {}
 
@@ -1210,7 +1550,7 @@ def build() -> dict:
         else:
             ref_date = now.date()
 
-    print("[3/8] 거래대금·상승률·순매수 상위 종목")
+    print("[3/9] 거래대금·상승률·순매수 상위 종목")
     ranking = {}
     for market in ("KOSPI", "KOSDAQ"):
         ranking[market] = {
@@ -1220,7 +1560,7 @@ def build() -> dict:
             "institution_net_buy": _only_stocks(fetch_ranking(market, "organizationPureBuy", 15)),
         }
 
-    print("[4/8] NXT 20시 종가 · 시간외 시세 · 당일 흐름")
+    print("[4/9] NXT 20시 종가 · 시간외 시세 · 당일 흐름")
     tracked: list[dict] = []
     seen_codes: set[str] = set()
     for market in ("KOSPI", "KOSDAQ"):
@@ -1291,18 +1631,23 @@ def build() -> dict:
                 })
     upper_rows.sort(key=lambda x: x.get("upper_at") or "99:99")
 
-    print("[5/8] 업종·테마 순위")
+    print("[5/9] 업종·테마 순위 · 테마별 대장주/2등주 (잡주 제외)")
     sectors = fetch_sectors()
     sectors["history"] = load_sector_history(trading_date, sectors)
 
-    print("[6/8] 야간 주요 지표 (20:00 기준)")
+    print("[6/9] 오늘의 주도테마 · 주도주")
+    leaders = safe("leaders",
+                   lambda: build_leaders(ranking, sectors, tracked, poll_by_code, ref_date, now),
+                   default={"themes": [], "stocks": [], "filter": {}}) or {"themes": [], "stocks": []}
+
+    print("[7/9] 야간 주요 지표 (20:00 기준)")
     overnight = safe("overnight", lambda: fetch_overnight(indicators, bonds, now),
                      default={"reference": None, "items": []}) or {"items": []}
 
-    print("[7/8] 증시 일정")
+    print("[8/9] 증시 일정")
     calendar = fetch_calendar()
 
-    print("[8/8] DART 공시")
+    print("[9/9] DART 공시")
     disclosures = safe("disclosures", fetch_disclosures,
                        default={"items": [], "counts": {}, "total": 0}) or {"items": [], "counts": {}, "total": 0}
 
@@ -1314,6 +1659,8 @@ def build() -> dict:
     if not any(ranking[m]["foreign_net_buy"] for m in ranking):
         NOTES.append("외국인 순매수 상위 종목은 네이버 증권 순매수 순위 기준이며, 종목별 순매수 금액은 공개 API에 없습니다.")
     NOTES.append("NXT(넥스트레이드) 20시 종가는 네이버 증권 1분봉(19:50~20:05)의 마지막 체결가입니다.")
+    NOTES.append(f"테마·주도주는 {STOCK_FILTER_LABEL} 기준으로 잡주를 빼고 골랐습니다.")
+    NOTES.append(f"오늘의 주도테마 점수는 {THEME_SCORE_LABEL}입니다.")
     NOTES.append("야간 지표의 '20:00 대비'는 직전 20:00(KST) 시점의 마지막 체결가와 현재가를 비교한 값입니다.")
 
     market_status = {
@@ -1349,8 +1696,15 @@ def build() -> dict:
                 universe[s["code"]] = {
                     "code": s["code"], "name": s.get("name"), "market": s.get("market"),
                     "price": s.get("price"), "change_rate": s.get("change_rate"),
-                    "value": s.get("value"), "market_cap": None,
+                    "value": s.get("value"), "market_cap": s.get("market_cap"),
                 }
+    for s in leaders.get("stocks") or []:
+        if s.get("code"):
+            universe[s["code"]] = {
+                "code": s["code"], "name": s.get("name"), "market": s.get("market"),
+                "price": s.get("price"), "change_rate": s.get("change_rate"),
+                "value": s.get("value"), "market_cap": s.get("market_cap"),
+            }
     for row in tracked:
         if row.get("code") and row["code"] not in universe:
             universe[row["code"]] = {
@@ -1412,6 +1766,7 @@ def build() -> dict:
         "tracked": tracked[:24],
         "upper_limit": upper_rows,
         "sectors": sectors,
+        "leaders": leaders,
         "calendar": calendar,
         "disclosures": disclosures,
         "universe": list(universe.values()),
@@ -1473,6 +1828,15 @@ def main() -> int:
     print(f"  상한가 {len(data.get('upper_limit') or [])}건")
     print(f"  업종 1위: {(data['sectors']['industries'] or [{}])[0].get('name')} "
           f"/ 테마 1위: {(data['sectors']['themes'] or [{}])[0].get('name')}")
+    lead = data.get("leaders") or {}
+    for t in lead.get("themes") or []:
+        lr = t.get("leader") or {}
+        se = t.get("second") or {}
+        print(f"  주도테마 {t.get('name')} {t.get('change_rate')}% (점수 {t.get('score')}) "
+              f"· 대장주 {lr.get('name')} {lr.get('change_rate')}% · 2등주 {se.get('name')}")
+    for s in (lead.get("stocks") or [])[:5]:
+        print(f"  주도주 {s.get('name')} {s.get('change_rate')}% 거래대금 {round((s.get('value') or 0)/1e8)}억 "
+              f"· {(s.get('themes') or [s.get('industry') or '-'])[0]}")
     print(f"  이번 주 일정 {len(data['calendar']['week']['events'])}건, "
           f"이번 달 {len(data['calendar']['month']['events'])}건")
     print(f"  공시 {data['disclosures'].get('total')}건 (저장 {len(data['disclosures'].get('items') or [])}건)")
