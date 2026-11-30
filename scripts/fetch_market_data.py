@@ -221,6 +221,8 @@ def since_20h(series: list[tuple[datetime, float]], now: datetime, tolerance_hou
         return None, None
     if (ref - best[0]) > timedelta(hours=tolerance_hours):
         return None, None
+    if (now - best[0]) > timedelta(hours=26):
+        return None, None
     return best[1], best[0]
 
 
@@ -393,7 +395,8 @@ def fetch_stocks(codes: list[str]) -> list[dict]:
 # 2) 야간 주요 지표 (20:00 KST 기준)
 # --------------------------------------------------------------------------
 def fetch_futures_series(code: str, exchange: str, now: datetime) -> tuple[list, str | None]:
-    start = (now - timedelta(days=2)).strftime("%Y%m%d000000")
+    # 직전 20:00(KST)까지 담으려면 3일치가 필요하다 (세션 경계 때문에 2일치는 오늘 세션만 온다).
+    start = (now - timedelta(days=3)).strftime("%Y%m%d000000")
     end = now.strftime("%Y%m%d235959")
     url = (f"{BASE}/api/securityService/chart/foreign/FUTURES/{exchange}/{code}/interval/5"
            f"?startDateTime={start}&endDateTime={end}&utc=false")
@@ -575,7 +578,8 @@ def fetch_overnight(indicators: dict, bonds: dict, now: datetime) -> dict:
             item["spark_from"] = series[-min(len(series), 400)][0].astimezone(TZ_KST).isoformat(timespec="minutes")
             item["spark_to"] = series[-1][0].astimezone(TZ_KST).isoformat(timespec="minutes")
             item["zone"] = zone
-        if not item["since_20h_pct"] and spec.get("prev_close") and item["change_rate"] is not None:
+        # 20:00 기준값을 쓸 수 없으면 '전일 종가 대비'로 대체하고 그 사실을 함께 남긴다.
+        if item["since_20h_pct"] is None and item["change_rate"] is not None:
             item["since_20h_pct"] = rnd(item["change_rate"])
             item["ref_kind"] = "prev_close"
             item["ref_label"] = "전일 종가"
@@ -1124,6 +1128,9 @@ def fetch_disclosures(limit: int = 60) -> dict:
         market_m = re.search(r'<span class="webOnly">([^<]*시장)</span>', row)
         market = market_m.group(1).strip() if market_m else None
         if not title:
+            continue
+        # 상장사 공시만 남긴다 (집합투자증권·펀드류 '기타법인' 공시는 제외).
+        if market not in ("유가증권시장", "코스닥시장", "코넥스시장"):
             continue
         category = _dart_category(title)
         items.append({

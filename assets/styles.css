@@ -621,7 +621,7 @@ main {
 .overnight-list { display: flex; flex-direction: column; }
 .overnight-row {
   display: grid;
-  grid-template-columns: 1.35fr 1fr 1fr 1.1fr 76px;
+  grid-template-columns: 1.5fr 1fr 1.2fr 76px;
   align-items: center;
   gap: 10px;
   padding: 10px 4px;
@@ -993,7 +993,7 @@ main {
 /* ---------------- 반응형 ---------------- */
 @media (max-width: 1080px) {
   .quote-grid { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
-  .overnight-row { grid-template-columns: 1.3fr 1fr 1fr 62px; }
+  .overnight-row { grid-template-columns: 1.4fr 1fr 1fr 62px; }
   .on-spark { display: none; }
 }
 
@@ -1016,8 +1016,7 @@ main {
   .cal-day-cell { min-height: 54px; padding: 4px; }
   .cal-mini { display: none; }
   .cal-grid { gap: 3px; }
-  .overnight-row { grid-template-columns: 1.2fr 1fr 1fr; gap: 8px; }
-  .overnight-row .on-chg { display: none; }
+  .overnight-row { grid-template-columns: 1.3fr 1fr 1fr; gap: 8px; }
   .on-move small { display: none; }
   .data-table { min-width: 420px; }
   .heatmap { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
@@ -1040,3 +1039,8 @@ main {
 html[data-theme="light"] .card { box-shadow: 0 1px 2px rgba(19, 33, 58, 0.04); }
 html[data-theme="light"] .topbar { background: rgba(255, 255, 255, 0.86); }
 html[data-theme="light"] .drawer-overlay { background: rgba(20, 30, 45, 0.35); }
+
+/* 야간 지표: 20:00 기준이 아닌 행은 참조값을 흐리게 */
+.overnight-row:not(.is-20h) .on-move { opacity: .5; }
+.overnight-row.is-20h .on-move b { text-shadow: 0 0 18px rgba(78, 224, 168, 0.25); }
+.cal-note { margin-top: 10px; font-size: 10.5px; color: var(--text-3); }
