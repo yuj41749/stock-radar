@@ -496,6 +496,13 @@ main {
   font-size: 12.5px;
   min-width: 480px;
 }
+.data-table.dense { table-layout: fixed; }
+.data-table.dense th:first-child,
+.data-table.dense td:first-child { width: 38px; }
+.data-table.dense th:nth-child(2),
+.data-table.dense td:nth-child(2) { width: 30%; }
+.data-table.dense td:nth-child(2) { overflow: hidden; text-overflow: ellipsis; }
+
 .data-table th {
   position: sticky;
   top: 0;
@@ -688,7 +695,10 @@ main {
   transition: transform .12s, border-color .12s;
 }
 .heat-cell:hover { transform: translateY(-1px); border-color: var(--text-3); }
-.heat-name { font-size: 11.5px; font-weight: 600; line-height: 1.25; word-break: keep-all; }
+.heat-name {
+  font-size: 11.5px; font-weight: 600; line-height: 1.25; word-break: keep-all;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
 .heat-rate { font-family: var(--mono); font-size: 13px; font-weight: 700; }
 .heat-meta { font-size: 9.5px; color: var(--text-3); }
 
@@ -787,7 +797,7 @@ main {
 .cal-grid-head div.sun { color: var(--up); }
 .cal-grid-head div.sat { color: var(--down); }
 .cal-day-cell {
-  min-height: 74px;
+  min-height: 66px;
   border: 1px solid var(--border-soft);
   border-radius: 8px;
   padding: 5px 6px;
@@ -825,14 +835,14 @@ main {
 .cal-events { display: flex; flex-direction: column; }
 .cal-event {
   display: grid;
-  grid-template-columns: 56px 1fr auto;
+  grid-template-columns: 72px 1fr auto;
   gap: 10px;
   padding: 9px 0;
   border-bottom: 1px solid var(--border-soft);
   font-size: 12px;
 }
 .cal-event:last-child { border-bottom: 0; }
-.cal-time { font-family: var(--mono); font-size: 11px; color: var(--text-3); padding-top: 1px; }
+.cal-time { font-family: var(--mono); font-size: 11px; color: var(--text-3); padding-top: 1px; white-space: nowrap; }
 .cal-title { display: flex; align-items: center; gap: 6px; font-weight: 600; flex-wrap: wrap; }
 .cal-sub { font-size: 11px; color: var(--text-3); margin-top: 2px; }
 .cal-values { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
@@ -861,7 +871,7 @@ main {
 .empty-note { padding: 22px 8px; text-align: center; color: var(--text-3); font-size: 12px; }
 
 /* ---------------- 공시 ---------------- */
-.disc-list { display: flex; flex-direction: column; max-height: 720px; overflow: auto; }
+.disc-list { display: flex; flex-direction: column; }
 .disc-item {
   display: grid;
   grid-template-columns: 50px 1fr auto;
