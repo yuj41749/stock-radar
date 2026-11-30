@@ -232,7 +232,8 @@
     ];
     let maxAbs = 1;
     for (const r of rows) for (const s of series) maxAbs = Math.max(maxAbs, Math.abs(r[s.key] || 0));
-    const W = 620, H = 210, padL = 4, padR = 4, top = 10, bottom = 26;
+    const W = Math.max(300, Math.round(host.clientWidth || 620)), H = 210;
+    const padL = 4, padR = 4, top = 10, bottom = 26;
     const midY = (top + (H - bottom)) / 2;
     const half = (H - bottom - top) / 2 - 4;
     const slot = (W - padL - padR) / rows.length;
@@ -282,7 +283,8 @@
     }
     const pad = (max - min) * 0.12 || 1;
     min -= pad; max += pad;
-    const W = 900, H = 260, padL = 52, padR = 12, top = 12, bottom = 26;
+    const W = Math.max(320, Math.round(host.clientWidth || 900)), H = 260;
+    const padL = 52, padR = 12, top = 12, bottom = 26;
     const x = (i) => padL + (i / Math.max(1, points.length - 1)) * (W - padL - padR);
     const y = (v) => top + ((max - v) / (max - min)) * (H - top - bottom);
     const parts = [];
@@ -1527,6 +1529,15 @@
 
     $('#drawerClose').addEventListener('click', closeDrawer);
     $('#drawerOverlay').addEventListener('click', closeDrawer);
+
+    let resizeTimer = null;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        if (!state.data) return;
+        try { renderFlow(); } catch (e) { /* noop */ }
+      }, 220);
+    });
   }
 
   /* ---------------- 시작 ---------------- */
