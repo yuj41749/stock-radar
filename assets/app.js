@@ -213,7 +213,7 @@
     return svgEl(
       `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true">` +
       (area ? `<path class="area" d="${area}" fill="${color}"/>` : '') +
-      `<path class="line" d="${d}" stroke="${color}"/>` + refLine + `</svg>`
+      `<path class="line" d="${d}" stroke="${color}" vector-effect="non-scaling-stroke"/>` + refLine + `</svg>`
     );
   }
 
@@ -562,7 +562,7 @@
       el('div', { class: `quote-delta ${c}`, text: `${fmtChange(item.change, opts.index ? 2 : null)} (${fmtPct(item.change_rate)})` }),
       el('div', { class: 'quote-foot' },
         el('span', { text: marketStatusLabel(item.market_status) }),
-        el('span', { text: opts.foot || (item.as_of ? item.as_of.slice(11, 16) : '') })
+        el('span', { text: opts.foot || kstTime(item.as_of) })
       )
     );
     if (opts.spark && opts.spark.length > 1) {

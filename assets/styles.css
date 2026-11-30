@@ -1049,7 +1049,9 @@ main {
 
 /* 라이트 모드 미세 조정 */
 html[data-theme="light"] .card { box-shadow: 0 1px 2px rgba(19, 33, 58, 0.04); }
-html[data-theme="light"] .topbar { background: rgba(255, 255, 255, 0.86); }
+html[data-theme="light"] .topbar { background: rgba(255, 255, 255, 0.9); }
+html[data-theme="light"] .ticker { background: var(--panel); }
+html[data-theme="light"] .tick-name { color: var(--text-2); }
 html[data-theme="light"] .drawer-overlay { background: rgba(20, 30, 45, 0.35); }
 
 /* 야간 지표: 20:00 기준이 아닌 행은 참조값을 흐리게 */
