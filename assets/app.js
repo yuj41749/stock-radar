@@ -204,7 +204,7 @@
     });
     const last = nums[nums.length - 1];
     const color = opts.color || (last >= nums[0] ? 'var(--up)' : 'var(--down)');
-    const area = `${d}L${(w - pad).toFixed(2)},${h}L${pad},${h}Z`;
+    const area = opts.area === false ? '' : `${d}L${(w - pad).toFixed(2)},${h}L${pad},${h}Z`;
     const refIdx = opts.refIndex;
     let refLine = '';
     if (refIdx !== undefined && refIdx !== null && nums[refIdx] !== undefined) {
@@ -212,7 +212,7 @@
     }
     return svgEl(
       `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true">` +
-      `<path class="area" d="${area}" fill="${color}"/>` +
+      (area ? `<path class="area" d="${area}" fill="${color}"/>` : '') +
       `<path class="line" d="${d}" stroke="${color}"/>` + refLine + `</svg>`
     );
   }
@@ -628,7 +628,7 @@
         el('div', { class: 'leader-name' }, s.name || '—'),
         el('div', { class: 'leader-price', text: fmtPrice(s.price) }),
         el('div', { class: `leader-rate ${c}`, text: `${fmtChange(s.change)} (${fmtPct(s.change_rate)})` }),
-        s.spark && s.spark.length > 1 ? sparkline(s.spark, { width: 240, height: 30, color: c === 'up' ? 'var(--up)' : 'var(--down)' }) : null,
+        s.spark && s.spark.length > 1 ? sparkline(s.spark, { width: 240, height: 26, area: false, color: c === 'up' ? 'var(--up)' : 'var(--down)' }) : null,
         el('div', { class: 'leader-meta' },
           el('span', {}, 'NXT ', el('b', { class: c, text: fmtPrice((s.nxt || {}).price) })),
           s.close_2000 ? el('span', {}, `20:00 종가 ${fmtPrice(s.close_2000)}` ) : null,
