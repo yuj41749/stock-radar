@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-30T16:39:48+09:00",
-  "generated_at_utc": "2026-11-30T07:40:10+00:00",
+  "generated_at": "2026-11-30T16:51:31+09:00",
+  "generated_at_utc": "2026-11-30T07:51:53+00:00",
   "trading_date": "2026-11-30",
   "market_status": {
    "kospi": "CLOSE",
@@ -31,9 +31,9 @@
    "as_of": "2026-11-30T16:15:00+09:00",
    "nation": "KOR",
    "extra": {
-    "foreignerNetBuyAmount": "28987",
-    "organizationNetBuyAmount": "-10288",
-    "individualNetBuyAmount": "-27261",
+    "foreignerNetBuyAmount": "29009",
+    "organizationNetBuyAmount": "-10247",
+    "individualNetBuyAmount": "-27324",
     "upperCount": "4",
     "risingCount": "675",
     "unchangedCount": "28",
@@ -56,9 +56,9 @@
    "as_of": "2026-11-30T16:15:00+09:00",
    "nation": "KOR",
    "extra": {
-    "foreignerNetBuyAmount": "-707",
+    "foreignerNetBuyAmount": "-709",
     "organizationNetBuyAmount": "2864",
-    "individualNetBuyAmount": "-2061",
+    "individualNetBuyAmount": "-2060",
     "upperCount": "18",
     "risingCount": "1417",
     "unchangedCount": "52",
@@ -101,32 +101,32 @@
   "fx_usd_krw": {
    "code": "FX_USDKRW",
    "name": "미국 USD",
-   "price": 1328.5,
-   "change": -9.0,
-   "change_rate": -0.67,
+   "price": 1327.6,
+   "change": -9.9,
+   "change_rate": -0.74,
    "prev_close": null,
    "open": null,
    "high": null,
    "low": null,
    "direction": "FALLING",
    "market_status": "OPEN",
-   "as_of": "2026-11-30T16:38:53+09:00",
+   "as_of": "2026-11-30T16:49:53+09:00",
    "nation": null,
    "extra": {}
   },
   "dxy": {
    "code": ".DXY",
    "name": "달러인덱스",
-   "price": 104.18,
-   "change": 0.17,
-   "change_rate": 0.16,
+   "price": 104.2,
+   "change": 0.19,
+   "change_rate": 0.18,
    "prev_close": 104.01,
    "open": 104.04,
    "high": 104.26,
    "low": 103.99,
    "direction": "RISING",
    "market_status": "OPEN",
-   "as_of": "2026-11-30T02:29:09-05:00",
+   "as_of": "2026-11-30T02:41:27-05:00",
    "nation": "USA",
    "extra": {}
   },
@@ -200,32 +200,32 @@
    "nasdaq100": {
     "code": "NQcv1",
     "name": "나스닥 100 선물",
-    "price": 27121.75,
-    "change": 356.75,
-    "change_rate": 1.33,
+    "price": 27084.25,
+    "change": 319.25,
+    "change_rate": 1.19,
     "prev_close": 26765.0,
     "open": 26824.75,
     "high": 27166.25,
     "low": 26768.25,
     "direction": "RISING",
     "market_status": "OPEN",
-    "as_of": "2026-11-30T01:29:50-06:00",
+    "as_of": "2026-11-30T01:41:34-06:00",
     "nation": "USA",
     "extra": {}
    },
    "sp500": {
     "code": "EScv1",
     "name": "S&P 500 선물",
-    "price": 7372.25,
-    "change": 64.0,
-    "change_rate": 0.88,
+    "price": 7365.5,
+    "change": 57.25,
+    "change_rate": 0.78,
     "prev_close": 7308.25,
     "open": 7318.0,
     "high": 7373.0,
     "low": 7309.25,
     "direction": "RISING",
     "market_status": "OPEN",
-    "as_of": "2026-11-30T01:29:50-06:00",
+    "as_of": "2026-11-30T01:41:34-06:00",
     "nation": "USA",
     "extra": {}
    }
@@ -234,51 +234,51 @@
    {
     "code": "005930",
     "name": "삼성전자",
-    "price": 190800.0,
-    "change": 11700.0,
-    "change_rate": 6.53,
+    "price": 190500.0,
+    "change": 11400.0,
+    "change_rate": 6.37,
     "open": 182500.0,
     "high": 191700.0,
     "low": 181200.0,
-    "volume": 22176600.0,
-    "value": 4171045000000.0,
+    "volume": 22206842.0,
+    "value": 4176809000000.0,
     "market_status": "OPEN",
     "session": "afterMarket",
-    "as_of": "2026-11-30T16:39:51.251858+09:00",
+    "as_of": "2026-11-30T16:51:34.518655+09:00",
     "market": "코스피",
     "direction": "RISING",
     "after_hours": {
-     "price": 190800.0,
-     "change": 11700.0,
-     "change_rate": 6.53,
-     "volume": 9734341.0,
-     "value": 1808571000000.0,
-     "as_of": "2026-11-30T16:39:51.251883+09:00"
+     "price": 190400.0,
+     "change": 11300.0,
+     "change_rate": 6.31,
+     "volume": 9810818.0,
+     "value": 1823143000000.0,
+     "as_of": "2026-11-30T16:51:34.518694+09:00"
     }
    },
    {
     "code": "000660",
     "name": "SK하이닉스",
-    "price": 1239000.0,
-    "change": 129000.0,
-    "change_rate": 11.62,
+    "price": 1240000.0,
+    "change": 130000.0,
+    "change_rate": 11.71,
     "open": 1165000.0,
     "high": 1245000.0,
     "low": 1153000.0,
-    "volume": 6158611.0,
-    "value": 7449816000000.0,
+    "volume": 6172387.0,
+    "value": 7466895000000.0,
     "market_status": "OPEN",
     "session": "afterMarket",
-    "as_of": "2026-11-30T16:39:51.251867+09:00",
+    "as_of": "2026-11-30T16:51:34.518669+09:00",
     "market": "코스피",
     "direction": "RISING",
     "after_hours": {
      "price": 1239000.0,
      "change": 129000.0,
      "change_rate": 11.62,
-     "volume": 2256245.0,
-     "value": 2691412000000.0,
-     "as_of": "2026-11-30T16:39:51.251892+09:00"
+     "volume": 2280969.0,
+     "value": 2722056000000.0,
+     "as_of": "2026-11-30T16:51:34.518708+09:00"
     }
    }
   ]
@@ -289,27 +289,27 @@
    "latest": {
     "date": "2026-11-30",
     "individual": {
-     "net": -2724853000000.0,
-     "buy": 3346980000000.0,
-     "sell": 6071833000000.0
+     "net": -2731445000000.0,
+     "buy": 3362401000000.0,
+     "sell": 6093846000000.0
     },
     "foreign": {
-     "net": 2908599000000.0,
-     "buy": 14157865000000.0,
-     "sell": 11249266000000.0
+     "net": 2911350000000.0,
+     "buy": 14165176000000.0,
+     "sell": 11253826000000.0
     },
     "institution": {
-     "net": -1029251000000.0,
-     "buy": 4686288000000.0,
-     "sell": 5715539000000.0
+     "net": -1025849000000.0,
+     "buy": 4689907000000.0,
+     "sell": 5715756000000.0
     },
     "institution_detail": [
      {
       "code": "1000",
       "label": "금융투자",
-      "net": -1720737000000.0,
-      "buy": 571949000000.0,
-      "sell": 2292686000000.0
+      "net": -1719710000000.0,
+      "buy": 573193000000.0,
+      "sell": 2292903000000.0
      },
      {
       "code": "2000",
@@ -321,8 +321,8 @@
      {
       "code": "3000",
       "label": "투신",
-      "net": 434448000000.0,
-      "buy": 725800000000.0,
+      "net": 436823000000.0,
+      "buy": 728175000000.0,
       "sell": 291352000000.0
      },
      {
@@ -356,16 +356,16 @@
      {
       "code": "7100",
       "label": "기타법인",
-      "net": 855891000000.0,
-      "buy": 959415000000.0,
-      "sell": 103524000000.0
+      "net": 856545000000.0,
+      "buy": 960111000000.0,
+      "sell": 103566000000.0
      },
      {
       "code": "9001",
       "label": "기타외국인",
-      "net": -10387000000.0,
-      "buy": 11080000000.0,
-      "sell": 21467000000.0
+      "net": -10600000000.0,
+      "buy": 11105000000.0,
+      "sell": 21705000000.0
      }
     ]
    },
@@ -486,9 +486,9 @@
     },
     {
      "date": "2026-11-30",
-     "individual": -2724853000000.0,
-     "foreign": 2908599000000.0,
-     "institution": -1029251000000.0
+     "individual": -2731445000000.0,
+     "foreign": 2911350000000.0,
+     "institution": -1025849000000.0
     }
    ]
   },
@@ -497,27 +497,27 @@
    "latest": {
     "date": "2026-11-30",
     "individual": {
-     "net": -206145000000.0,
-     "buy": 4082395000000.0,
-     "sell": 4288540000000.0
+     "net": -205951000000.0,
+     "buy": 4102023000000.0,
+     "sell": 4307974000000.0
     },
     "foreign": {
-     "net": -69310000000.0,
-     "buy": 1917619000000.0,
-     "sell": 1986929000000.0
+     "net": -69543000000.0,
+     "buy": 1919353000000.0,
+     "sell": 1988896000000.0
     },
     "institution": {
-     "net": 286415000000.0,
-     "buy": 842308000000.0,
-     "sell": 555893000000.0
+     "net": 286366000000.0,
+     "buy": 842345000000.0,
+     "sell": 555979000000.0
     },
     "institution_detail": [
      {
       "code": "1000",
       "label": "금융투자",
-      "net": 158075000000.0,
-      "buy": 401414000000.0,
-      "sell": 243339000000.0
+      "net": 158026000000.0,
+      "buy": 401451000000.0,
+      "sell": 243425000000.0
      },
      {
       "code": "2000",
@@ -564,16 +564,16 @@
      {
       "code": "7100",
       "label": "기타법인",
-      "net": -9607000000.0,
-      "buy": 52105000000.0,
-      "sell": 61712000000.0
+      "net": -9528000000.0,
+      "buy": 52257000000.0,
+      "sell": 61785000000.0
      },
      {
       "code": "9001",
       "label": "기타외국인",
-      "net": -1351000000.0,
-      "buy": 15480000000.0,
-      "sell": 16831000000.0
+      "net": -1344000000.0,
+      "buy": 15571000000.0,
+      "sell": 16915000000.0
      }
     ]
    },
@@ -694,9 +694,9 @@
     },
     {
      "date": "2026-11-30",
-     "individual": -206145000000.0,
-     "foreign": -69310000000.0,
-     "institution": 286415000000.0
+     "individual": -205951000000.0,
+     "foreign": -69543000000.0,
+     "institution": 286366000000.0
     }
    ]
   },
@@ -705,27 +705,27 @@
    "latest": {
     "date": "2026-11-30",
     "individual": {
-     "net": -2932197000000.0,
-     "buy": 7433868000000.0,
-     "sell": 10366065000000.0
+     "net": -2938357000000.0,
+     "buy": 7475824000000.0,
+     "sell": 10414181000000.0
     },
     "foreign": {
-     "net": 2839804000000.0,
-     "buy": 16076708000000.0,
-     "sell": 13236904000000.0
+     "net": 2841972000000.0,
+     "buy": 16092058000000.0,
+     "sell": 13250086000000.0
     },
     "institution": {
-     "net": -742359000000.0,
-     "buy": 5529140000000.0,
-     "sell": 6271499000000.0
+     "net": -738338000000.0,
+     "buy": 5534269000000.0,
+     "sell": 6272607000000.0
     },
     "institution_detail": [
      {
       "code": "1000",
       "label": "금융투자",
-      "net": -1562677000000.0,
-      "buy": 973415000000.0,
-      "sell": 2536092000000.0
+      "net": -1562142000000.0,
+      "buy": 974685000000.0,
+      "sell": 2536827000000.0
      },
      {
       "code": "2000",
@@ -737,9 +737,9 @@
      {
       "code": "3000",
       "label": "투신",
-      "net": 466000000000.0,
-      "buy": 844770000000.0,
-      "sell": 378770000000.0
+      "net": 469486000000.0,
+      "buy": 848629000000.0,
+      "sell": 379143000000.0
      },
      {
       "code": "3100",
@@ -772,16 +772,16 @@
      {
       "code": "7100",
       "label": "기타법인",
-      "net": 846516000000.0,
-      "buy": 1011761000000.0,
-      "sell": 165245000000.0
+      "net": 846645000000.0,
+      "buy": 1012416000000.0,
+      "sell": 165771000000.0
      },
      {
       "code": "9001",
       "label": "기타외국인",
-      "net": -11761000000.0,
-      "buy": 26567000000.0,
-      "sell": 38328000000.0
+      "net": -11921000000.0,
+      "buy": 26732000000.0,
+      "sell": 38653000000.0
      }
     ]
    },
@@ -902,9 +902,9 @@
     },
     {
      "date": "2026-11-30",
-     "individual": -2932197000000.0,
-     "foreign": 2839804000000.0,
-     "institution": -742359000000.0
+     "individual": -2938357000000.0,
+     "foreign": 2841972000000.0,
+     "institution": -738338000000.0
     }
    ]
   }
@@ -920,8 +920,8 @@
      "price": 1240000.0,
      "change": 130000.0,
      "change_rate": 11.71,
-     "volume": 6158102.0,
-     "value": 7449184000000.0,
+     "volume": 6171779.0,
+     "value": 7466141000000.0,
      "market_cap": 876430875000000.0,
      "foreign_hold_rate": 49.29,
      "high52": 2987000.0,
@@ -932,12 +932,12 @@
      "name": "삼성전자",
      "type": "ST",
      "market": "KOSPI",
-     "price": 190800.0,
-     "change": 11700.0,
-     "change_rate": 6.53,
-     "volume": 22175273.0,
-     "value": 4170791000000.0,
-     "market_cap": 1115469958000000.0,
+     "price": 190500.0,
+     "change": 11400.0,
+     "change_rate": 6.37,
+     "volume": 22206508.0,
+     "value": 4176745000000.0,
+     "market_cap": 1113716074000000.0,
      "foreign_hold_rate": 45.91,
      "high52": 374500.0,
      "low52": 99900.0
@@ -947,12 +947,12 @@
      "name": "삼성전기",
      "type": "ST",
      "market": "KOSPI",
-     "price": 917000.0,
-     "change": 96000.0,
-     "change_rate": 11.69,
-     "volume": 1189708.0,
-     "value": 1061349000000.0,
-     "market_cap": 68494119000000.0,
+     "price": 916000.0,
+     "change": 95000.0,
+     "change_rate": 11.57,
+     "volume": 1190843.0,
+     "value": 1062389000000.0,
+     "market_cap": 68419425000000.0,
      "foreign_hold_rate": 34.76,
      "high52": 2417000.0,
      "low52": 243500.0
@@ -962,12 +962,12 @@
      "name": "삼성전자우",
      "type": "ST",
      "market": "KOSPI",
-     "price": 154800.0,
-     "change": 9800.0,
-     "change_rate": 6.76,
-     "volume": 5845585.0,
-     "value": 893022000000.0,
-     "market_cap": 124207062000000.0,
+     "price": 154700.0,
+     "change": 9700.0,
+     "change_rate": 6.69,
+     "volume": 5856443.0,
+     "value": 894701000000.0,
+     "market_cap": 124126825000000.0,
      "foreign_hold_rate": 74.61,
      "high52": 243500.0,
      "low52": 75100.0
@@ -977,12 +977,12 @@
      "name": "SK스퀘어",
      "type": "ST",
      "market": "KOSPI",
-     "price": 772000.0,
-     "change": 85000.0,
-     "change_rate": 12.37,
-     "volume": 816224.0,
-     "value": 615534000000.0,
-     "market_cap": 101845326000000.0,
+     "price": 771000.0,
+     "change": 84000.0,
+     "change_rate": 12.23,
+     "volume": 816716.0,
+     "value": 615913000000.0,
+     "market_cap": 101713402000000.0,
      "foreign_hold_rate": 46.06,
      "high52": 2189000.0,
      "low52": 273500.0
@@ -992,12 +992,12 @@
      "name": "KB금융",
      "type": "ST",
      "market": "KOSPI",
-     "price": 145600.0,
-     "change": 600.0,
-     "change_rate": 0.41,
-     "volume": 2075186.0,
-     "value": 301858000000.0,
-     "market_cap": 51642534000000.0,
+     "price": 145700.0,
+     "change": 700.0,
+     "change_rate": 0.48,
+     "volume": 2075606.0,
+     "value": 301919000000.0,
+     "market_cap": 51678002000000.0,
      "foreign_hold_rate": 78.04,
      "high52": 194500.0,
      "low52": 121400.0
@@ -1010,8 +1010,8 @@
      "price": 472000.0,
      "change": 19500.0,
      "change_rate": 4.31,
-     "volume": 579207.0,
-     "value": 269113000000.0,
+     "volume": 579855.0,
+     "value": 269419000000.0,
      "market_cap": 38036370000000.0,
      "foreign_hold_rate": 24.48,
      "high52": 723000.0,
@@ -1022,12 +1022,12 @@
      "name": "하나금융지주",
      "type": "ST",
      "market": "KOSPI",
-     "price": 118500.0,
-     "change": 300.0,
-     "change_rate": 0.25,
-     "volume": 2092580.0,
-     "value": 248601000000.0,
-     "market_cap": 31886478000000.0,
+     "price": 118400.0,
+     "change": 200.0,
+     "change_rate": 0.17,
+     "volume": 2093344.0,
+     "value": 248692000000.0,
+     "market_cap": 31859569000000.0,
      "foreign_hold_rate": 68.67,
      "high52": 142500.0,
      "low52": 91000.0
@@ -1037,12 +1037,12 @@
      "name": "LG전자",
      "type": "ST",
      "market": "KOSPI",
-     "price": 154300.0,
-     "change": 9500.0,
-     "change_rate": 6.56,
-     "volume": 1277297.0,
-     "value": 195883000000.0,
-     "market_cap": 25133099000000.0,
+     "price": 154100.0,
+     "change": 9300.0,
+     "change_rate": 6.42,
+     "volume": 1277882.0,
+     "value": 195973000000.0,
+     "market_cap": 25100522000000.0,
      "foreign_hold_rate": 29.26,
      "high52": 438000.0,
      "low52": 85100.0
@@ -1052,12 +1052,12 @@
      "name": "현대차",
      "type": "ST",
      "market": "KOSPI",
-     "price": 281000.0,
-     "change": 12000.0,
-     "change_rate": 4.46,
-     "volume": 693449.0,
-     "value": 194214000000.0,
-     "market_cap": 57174084000000.0,
+     "price": 280500.0,
+     "change": 11500.0,
+     "change_rate": 4.28,
+     "volume": 693784.0,
+     "value": 194308000000.0,
+     "market_cap": 57072351000000.0,
      "foreign_hold_rate": 23.68,
      "high52": 783000.0,
      "low52": 240500.0
@@ -1067,12 +1067,12 @@
      "name": "신한지주",
      "type": "ST",
      "market": "KOSPI",
-     "price": 85300.0,
-     "change": 1400.0,
-     "change_rate": 1.67,
-     "volume": 2145063.0,
-     "value": 182896000000.0,
-     "market_cap": 39486369000000.0,
+     "price": 85500.0,
+     "change": 1600.0,
+     "change_rate": 1.91,
+     "volume": 2148141.0,
+     "value": 183159000000.0,
+     "market_cap": 39578952000000.0,
      "foreign_hold_rate": 61.62,
      "high52": 116500.0,
      "low52": 74600.0
@@ -1082,12 +1082,12 @@
      "name": "NAVER",
      "type": "ST",
      "market": "KOSPI",
-     "price": 164400.0,
-     "change": 1000.0,
-     "change_rate": 0.61,
-     "volume": 1104736.0,
-     "value": 180737000000.0,
-     "market_cap": 26087810000000.0,
+     "price": 164200.0,
+     "change": 800.0,
+     "change_rate": 0.49,
+     "volume": 1106401.0,
+     "value": 181010000000.0,
+     "market_cap": 26056073000000.0,
      "foreign_hold_rate": 34.9,
      "high52": 304000.0,
      "low52": 144900.0
@@ -1097,12 +1097,12 @@
      "name": "기아",
      "type": "ST",
      "market": "KOSPI",
-     "price": 97800.0,
-     "change": 3100.0,
-     "change_rate": 3.27,
-     "volume": 1735609.0,
-     "value": 170671000000.0,
-     "market_cap": 38182391000000.0,
+     "price": 98000.0,
+     "change": 3300.0,
+     "change_rate": 3.48,
+     "volume": 1737614.0,
+     "value": 170867000000.0,
+     "market_cap": 38260473000000.0,
      "foreign_hold_rate": 38.47,
      "high52": 212500.0,
      "low52": 83800.0
@@ -1115,8 +1115,8 @@
      "price": 47100.0,
      "change": 3200.0,
      "change_rate": 7.29,
-     "volume": 3351311.0,
-     "value": 155748000000.0,
+     "volume": 3363126.0,
+     "value": 156304000000.0,
      "market_cap": 30170429000000.0,
      "foreign_hold_rate": 22.4,
      "high52": 139200.0,
@@ -1127,12 +1127,12 @@
      "name": "삼성생명",
      "type": "ST",
      "market": "KOSPI",
-     "price": 260000.0,
-     "change": 24500.0,
-     "change_rate": 10.4,
-     "volume": 595977.0,
-     "value": 153356000000.0,
-     "market_cap": 52000000000000.0,
+     "price": 259500.0,
+     "change": 24000.0,
+     "change_rate": 10.19,
+     "volume": 595989.0,
+     "value": 153359000000.0,
+     "market_cap": 51900000000000.0,
      "foreign_hold_rate": 22.6,
      "high52": 516500.0,
      "low52": 150500.0
@@ -1145,8 +1145,8 @@
      "price": 355000.0,
      "change": 16000.0,
      "change_rate": 4.72,
-     "volume": 400068.0,
-     "value": 141967000000.0,
+     "volume": 400298.0,
+     "value": 142048000000.0,
      "market_cap": 31886307000000.0,
      "foreign_hold_rate": 36.71,
      "high52": 822000.0,
@@ -1157,12 +1157,12 @@
      "name": "한미반도체",
      "type": "ST",
      "market": "KOSPI",
-     "price": 168100.0,
-     "change": 6900.0,
-     "change_rate": 4.28,
-     "volume": 851542.0,
-     "value": 140284000000.0,
-     "market_cap": 16021980000000.0,
+     "price": 167700.0,
+     "change": 6500.0,
+     "change_rate": 4.03,
+     "volume": 854085.0,
+     "value": 140711000000.0,
+     "market_cap": 15983855000000.0,
      "foreign_hold_rate": 7.62,
      "high52": 426000.0,
      "low52": 114700.0
@@ -1172,12 +1172,12 @@
      "name": "LG이노텍",
      "type": "ST",
      "market": "KOSPI",
-     "price": 319000.0,
-     "change": 43500.0,
-     "change_rate": 15.79,
-     "volume": 447331.0,
-     "value": 138901000000.0,
-     "market_cap": 7548977000000.0,
+     "price": 318000.0,
+     "change": 42500.0,
+     "change_rate": 15.43,
+     "volume": 447710.0,
+     "value": 139022000000.0,
+     "market_cap": 7525313000000.0,
      "foreign_hold_rate": 26.65,
      "high52": 1788000.0,
      "low52": 226000.0
@@ -1190,8 +1190,8 @@
      "price": 523000.0,
      "change": 46000.0,
      "change_rate": 9.64,
-     "volume": 266723.0,
-     "value": 138345000000.0,
+     "volume": 266731.0,
+     "value": 138349000000.0,
      "market_cap": 37918913000000.0,
      "foreign_hold_rate": 30.99,
      "high52": 883000.0,
@@ -1202,12 +1202,12 @@
      "name": "효성중공업",
      "type": "ST",
      "market": "KOSPI",
-     "price": 1877000.0,
-     "change": 153000.0,
-     "change_rate": 8.87,
-     "volume": 73004.0,
-     "value": 136553000000.0,
-     "market_cap": 17502176000000.0,
+     "price": 1876000.0,
+     "change": 152000.0,
+     "change_rate": 8.82,
+     "volume": 73111.0,
+     "value": 136754000000.0,
+     "market_cap": 17492852000000.0,
      "foreign_hold_rate": 25.31,
      "high52": 4742000.0,
      "low52": 1489000.0
@@ -1217,12 +1217,12 @@
      "name": "셀트리온",
      "type": "ST",
      "market": "KOSPI",
-     "price": 221500.0,
-     "change": 500.0,
-     "change_rate": 0.23,
-     "volume": 609119.0,
-     "value": 134652000000.0,
-     "market_cap": 51416615000000.0,
+     "price": 221000.0,
+     "change": 0.0,
+     "change_rate": 0.0,
+     "volume": 609369.0,
+     "value": 134707000000.0,
+     "market_cap": 51300550000000.0,
      "foreign_hold_rate": 25.81,
      "high52": 251000.0,
      "low52": 158500.0
@@ -1235,8 +1235,8 @@
      "price": 31250.0,
      "change": 150.0,
      "change_rate": 0.48,
-     "volume": 4092515.0,
-     "value": 127800000000.0,
+     "volume": 4094195.0,
+     "value": 127853000000.0,
      "market_cap": 23022787000000.0,
      "foreign_hold_rate": 50.47,
      "high52": 41500.0,
@@ -1247,12 +1247,12 @@
      "name": "HD현대일렉트릭",
      "type": "ST",
      "market": "KOSPI",
-     "price": 453000.0,
-     "change": 34500.0,
-     "change_rate": 8.24,
-     "volume": 279091.0,
-     "value": 125341000000.0,
-     "market_cap": 16329352000000.0,
+     "price": 452500.0,
+     "change": 34000.0,
+     "change_rate": 8.12,
+     "volume": 279124.0,
+     "value": 125356000000.0,
+     "market_cap": 16311328000000.0,
      "foreign_hold_rate": 33.81,
      "high52": 1430000.0,
      "low52": 346000.0
@@ -1265,8 +1265,8 @@
      "price": 1344000.0,
      "change": -7000.0,
      "change_rate": -0.52,
-     "volume": 92947.0,
-     "value": 124669000000.0,
+     "volume": 92971.0,
+     "value": 124702000000.0,
      "market_cap": 65265918000000.0,
      "foreign_hold_rate": 12.31,
      "high52": 1987000.0,
@@ -1280,8 +1280,8 @@
      "price": 305500.0,
      "change": 6000.0,
      "change_rate": 2.0,
-     "volume": 398663.0,
-     "value": 120692000000.0,
+     "volume": 399106.0,
+     "value": 120827000000.0,
      "market_cap": 11437356000000.0,
      "foreign_hold_rate": 38.66,
      "high52": 475000.0,
@@ -1310,8 +1310,8 @@
      "price": 131500.0,
      "change": 9800.0,
      "change_rate": 8.05,
-     "volume": 876126.0,
-     "value": 113827000000.0,
+     "volume": 876896.0,
+     "value": 113928000000.0,
      "market_cap": 19725000000000.0,
      "foreign_hold_rate": 18.75,
      "high52": 907000.0,
@@ -1322,12 +1322,12 @@
      "name": "키움증권",
      "type": "ST",
      "market": "KOSPI",
-     "price": 256000.0,
-     "change": 23000.0,
-     "change_rate": 9.87,
-     "volume": 435869.0,
-     "value": 111792000000.0,
-     "market_cap": 6714448000000.0,
+     "price": 256500.0,
+     "change": 23500.0,
+     "change_rate": 10.09,
+     "volume": 435970.0,
+     "value": 111818000000.0,
+     "market_cap": 6727563000000.0,
      "foreign_hold_rate": 27.88,
      "high52": 517000.0,
      "low52": 178300.0
@@ -1337,12 +1337,12 @@
      "name": "삼성물산",
      "type": "ST",
      "market": "KOSPI",
-     "price": 275500.0,
-     "change": 16500.0,
-     "change_rate": 6.37,
-     "volume": 407280.0,
-     "value": 111379000000.0,
-     "market_cap": 44677168000000.0,
+     "price": 275000.0,
+     "change": 16000.0,
+     "change_rate": 6.18,
+     "volume": 407407.0,
+     "value": 111414000000.0,
+     "market_cap": 44596084000000.0,
      "foreign_hold_rate": 30.29,
      "high52": 565000.0,
      "low52": 222000.0
@@ -1355,8 +1355,8 @@
      "price": 680000.0,
      "change": 17000.0,
      "change_rate": 2.56,
-     "volume": 156964.0,
-     "value": 106190000000.0,
+     "volume": 157027.0,
+     "value": 106233000000.0,
      "market_cap": 35063112000000.0,
      "foreign_hold_rate": 44.83,
      "high52": 1655000.0,
@@ -1429,12 +1429,12 @@
      "name": "미래산업",
      "type": "ST",
      "market": "KOSPI",
-     "price": 5980.0,
-     "change": 1055.0,
-     "change_rate": 21.42,
-     "volume": 1622481.0,
-     "value": 9511000000.0,
-     "market_cap": 166116000000.0,
+     "price": 6050.0,
+     "change": 1125.0,
+     "change_rate": 22.84,
+     "volume": 1629209.0,
+     "value": 9552000000.0,
+     "market_cap": 168061000000.0,
      "foreign_hold_rate": 5.55,
      "high52": 67000.0,
      "low52": 4105.0
@@ -1444,12 +1444,12 @@
      "name": "가온전선",
      "type": "ST",
      "market": "KOSPI",
-     "price": 242500.0,
-     "change": 34500.0,
-     "change_rate": 16.59,
-     "volume": 208207.0,
-     "value": 48960000000.0,
-     "market_cap": 7221069000000.0,
+     "price": 242000.0,
+     "change": 34000.0,
+     "change_rate": 16.35,
+     "volume": 208615.0,
+     "value": 49059000000.0,
+     "market_cap": 7206180000000.0,
      "foreign_hold_rate": 1.74,
      "high52": 635000.0,
      "low52": 70000.0
@@ -1470,21 +1470,6 @@
      "low52": 533.0
     },
     {
-     "code": "011070",
-     "name": "LG이노텍",
-     "type": "ST",
-     "market": "KOSPI",
-     "price": 319000.0,
-     "change": 43500.0,
-     "change_rate": 15.79,
-     "volume": 447331.0,
-     "value": 138901000000.0,
-     "market_cap": 7548977000000.0,
-     "foreign_hold_rate": 26.65,
-     "high52": 1788000.0,
-     "low52": 226000.0
-    },
-    {
      "code": "033240",
      "name": "자화전자",
      "type": "ST",
@@ -1492,7 +1477,7 @@
      "price": 16720.0,
      "change": 2270.0,
      "change_rate": 15.71,
-     "volume": 229545.0,
+     "volume": 229551.0,
      "value": 3727000000.0,
      "market_cap": 361243000000.0,
      "foreign_hold_rate": 13.04,
@@ -1500,19 +1485,19 @@
      "low52": 12330.0
     },
     {
-     "code": "317400",
-     "name": "자이에스앤디",
+     "code": "011070",
+     "name": "LG이노텍",
      "type": "ST",
      "market": "KOSPI",
-     "price": 7310.0,
-     "change": 970.0,
-     "change_rate": 15.3,
-     "volume": 875381.0,
-     "value": 5996000000.0,
-     "market_cap": 283500000000.0,
-     "foreign_hold_rate": 6.64,
-     "high52": 11920.0,
-     "low52": 3210.0
+     "price": 318000.0,
+     "change": 42500.0,
+     "change_rate": 15.43,
+     "volume": 447710.0,
+     "value": 139022000000.0,
+     "market_cap": 7525313000000.0,
+     "foreign_hold_rate": 26.65,
+     "high52": 1788000.0,
+     "low52": 226000.0
     },
     {
      "code": "007110",
@@ -1530,19 +1515,34 @@
      "low52": 500.0
     },
     {
-     "code": "009155",
-     "name": "삼성전기우",
+     "code": "006805",
+     "name": "미래에셋증권우",
      "type": "ST",
      "market": "KOSPI",
-     "price": 328500.0,
-     "change": 40500.0,
-     "change_rate": 14.06,
-     "volume": 34716.0,
-     "value": 10932000000.0,
-     "market_cap": 954944000000.0,
-     "foreign_hold_rate": 30.82,
-     "high52": 1008000.0,
-     "low52": 113100.0
+     "price": 9710.0,
+     "change": 1230.0,
+     "change_rate": 14.5,
+     "volume": 62778.0,
+     "value": 585000000.0,
+     "market_cap": 130639000000.0,
+     "foreign_hold_rate": 9.4,
+     "high52": 29900.0,
+     "low52": 7020.0
+    },
+    {
+     "code": "011390",
+     "name": "부산산업",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 39900.0,
+     "change": 4900.0,
+     "change_rate": 14.0,
+     "volume": 7306.0,
+     "value": 279000000.0,
+     "market_cap": 42134000000.0,
+     "foreign_hold_rate": 2.05,
+     "high52": 88100.0,
+     "low52": 31300.0
     },
     {
      "code": "004870",
@@ -1560,64 +1560,49 @@
      "low52": 230.0
     },
     {
-     "code": "007120",
-     "name": "미래아이앤지",
+     "code": "317400",
+     "name": "자이에스앤디",
      "type": "ST",
      "market": "KOSPI",
-     "price": 1030.0,
-     "change": 126.0,
-     "change_rate": 13.94,
-     "volume": 233401.0,
-     "value": 225000000.0,
-     "market_cap": 28142000000.0,
-     "foreign_hold_rate": 1.88,
-     "high52": 2990.0,
-     "low52": 806.0
+     "price": 7200.0,
+     "change": 860.0,
+     "change_rate": 13.56,
+     "volume": 889223.0,
+     "value": 6097000000.0,
+     "market_cap": 279234000000.0,
+     "foreign_hold_rate": 6.64,
+     "high52": 11920.0,
+     "low52": 3210.0
     },
     {
-     "code": "298000",
-     "name": "효성화학",
+     "code": "009155",
+     "name": "삼성전기우",
      "type": "ST",
      "market": "KOSPI",
-     "price": 36350.0,
-     "change": 4350.0,
-     "change_rate": 13.59,
-     "volume": 22546.0,
-     "value": 809000000.0,
-     "market_cap": 137832000000.0,
-     "foreign_hold_rate": 2.02,
-     "high52": 87500.0,
-     "low52": 27200.0
+     "price": 326000.0,
+     "change": 38000.0,
+     "change_rate": 13.19,
+     "volume": 34877.0,
+     "value": 10985000000.0,
+     "market_cap": 947676000000.0,
+     "foreign_hold_rate": 30.82,
+     "high52": 1008000.0,
+     "low52": 113100.0
     },
     {
      "code": "000150",
      "name": "두산",
      "type": "ST",
      "market": "KOSPI",
-     "price": 642000.0,
-     "change": 75000.0,
-     "change_rate": 13.23,
-     "volume": 167918.0,
-     "value": 103854000000.0,
-     "market_cap": 9140417000000.0,
+     "price": 639000.0,
+     "change": 72000.0,
+     "change_rate": 12.7,
+     "volume": 168660.0,
+     "value": 104329000000.0,
+     "market_cap": 9097705000000.0,
      "foreign_hold_rate": 20.04,
      "high52": 2489000.0,
      "low52": 494000.0
-    },
-    {
-     "code": "006805",
-     "name": "미래에셋증권우",
-     "type": "ST",
-     "market": "KOSPI",
-     "price": 9560.0,
-     "change": 1080.0,
-     "change_rate": 12.74,
-     "volume": 62770.0,
-     "value": 585000000.0,
-     "market_cap": 128621000000.0,
-     "foreign_hold_rate": 9.4,
-     "high52": 29900.0,
-     "low52": 7020.0
     },
     {
      "code": "465770",
@@ -1639,12 +1624,12 @@
      "name": "SK스퀘어",
      "type": "ST",
      "market": "KOSPI",
-     "price": 772000.0,
-     "change": 85000.0,
-     "change_rate": 12.37,
-     "volume": 816224.0,
-     "value": 615534000000.0,
-     "market_cap": 101845326000000.0,
+     "price": 771000.0,
+     "change": 84000.0,
+     "change_rate": 12.23,
+     "volume": 816716.0,
+     "value": 615913000000.0,
+     "market_cap": 101713402000000.0,
      "foreign_hold_rate": 46.06,
      "high52": 2189000.0,
      "low52": 273500.0
@@ -1665,6 +1650,21 @@
      "low52": 681.0
     },
     {
+     "code": "298000",
+     "name": "효성화학",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 35850.0,
+     "change": 3850.0,
+     "change_rate": 12.03,
+     "volume": 22553.0,
+     "value": 809000000.0,
+     "market_cap": 135936000000.0,
+     "foreign_hold_rate": 2.02,
+     "high52": 87500.0,
+     "low52": 27200.0
+    },
+    {
      "code": "000660",
      "name": "SK하이닉스",
      "type": "ST",
@@ -1672,72 +1672,42 @@
      "price": 1240000.0,
      "change": 130000.0,
      "change_rate": 11.71,
-     "volume": 6158102.0,
-     "value": 7449184000000.0,
+     "volume": 6171779.0,
+     "value": 7466141000000.0,
      "market_cap": 876430875000000.0,
      "foreign_hold_rate": 49.29,
      "high52": 2987000.0,
      "low52": 525000.0
     },
     {
-     "code": "009150",
-     "name": "삼성전기",
-     "type": "ST",
-     "market": "KOSPI",
-     "price": 917000.0,
-     "change": 96000.0,
-     "change_rate": 11.69,
-     "volume": 1189708.0,
-     "value": 1061349000000.0,
-     "market_cap": 68494119000000.0,
-     "foreign_hold_rate": 34.76,
-     "high52": 2417000.0,
-     "low52": 243500.0
-    },
-    {
      "code": "281820",
      "name": "케이씨텍",
      "type": "ST",
      "market": "KOSPI",
-     "price": 92400.0,
-     "change": 9500.0,
-     "change_rate": 11.46,
-     "volume": 318130.0,
-     "value": 29260000000.0,
-     "market_cap": 1829396000000.0,
+     "price": 92500.0,
+     "change": 9600.0,
+     "change_rate": 11.58,
+     "volume": 318352.0,
+     "value": 29281000000.0,
+     "market_cap": 1831376000000.0,
      "foreign_hold_rate": 11.82,
      "high52": 134100.0,
      "low52": 35100.0
     },
     {
-     "code": "011390",
-     "name": "부산산업",
+     "code": "009150",
+     "name": "삼성전기",
      "type": "ST",
      "market": "KOSPI",
-     "price": 39000.0,
-     "change": 4000.0,
-     "change_rate": 11.43,
-     "volume": 7014.0,
-     "value": 267000000.0,
-     "market_cap": 41184000000.0,
-     "foreign_hold_rate": 2.05,
-     "high52": 88100.0,
-     "low52": 31300.0
-    },
-    {
-     "code": "007660",
-     "name": "이수페타시스",
-     "type": "ST",
-     "market": "KOSPI",
-     "price": 75800.0,
-     "change": 7400.0,
-     "change_rate": 10.82,
-     "volume": 1142760.0,
-     "value": 84343000000.0,
-     "market_cap": 5564418000000.0,
-     "foreign_hold_rate": 14.76,
-     "high52": 164400.0,
-     "low52": 57900.0
+     "price": 916000.0,
+     "change": 95000.0,
+     "change_rate": 11.57,
+     "volume": 1190843.0,
+     "value": 1062389000000.0,
+     "market_cap": 68419425000000.0,
+     "foreign_hold_rate": 34.76,
+     "high52": 2417000.0,
+     "low52": 243500.0
     },
     {
      "code": "062040",
@@ -1747,72 +1717,102 @@
      "price": 114700.0,
      "change": 11200.0,
      "change_rate": 10.82,
-     "volume": 218812.0,
-     "value": 24535000000.0,
+     "volume": 218994.0,
+     "value": 24556000000.0,
      "market_cap": 3514734000000.0,
      "foreign_hold_rate": 17.46,
      "high52": 341000.0,
      "low52": 92100.0
     },
     {
-     "code": "00680K",
-     "name": "미래에셋증권2우B",
+     "code": "007660",
+     "name": "이수페타시스",
      "type": "ST",
      "market": "KOSPI",
-     "price": 8950.0,
-     "change": 850.0,
-     "change_rate": 10.49,
-     "volume": 473751.0,
-     "value": 4176000000.0,
-     "market_cap": 1139076000000.0,
-     "foreign_hold_rate": 22.67,
-     "high52": 24350.0,
-     "low52": 6620.0
-    },
-    {
-     "code": "032830",
-     "name": "삼성생명",
-     "type": "ST",
-     "market": "KOSPI",
-     "price": 260000.0,
-     "change": 24500.0,
-     "change_rate": 10.4,
-     "volume": 595977.0,
-     "value": 153356000000.0,
-     "market_cap": 52000000000000.0,
-     "foreign_hold_rate": 22.6,
-     "high52": 516500.0,
-     "low52": 150500.0
-    },
-    {
-     "code": "353200",
-     "name": "대덕전자",
-     "type": "ST",
-     "market": "KOSPI",
-     "price": 80400.0,
-     "change": 7500.0,
-     "change_rate": 10.29,
-     "volume": 1003017.0,
-     "value": 78383000000.0,
-     "market_cap": 3973120000000.0,
-     "foreign_hold_rate": 14.7,
-     "high52": 198000.0,
-     "low52": 41550.0
+     "price": 75800.0,
+     "change": 7400.0,
+     "change_rate": 10.82,
+     "volume": 1145338.0,
+     "value": 84538000000.0,
+     "market_cap": 5564418000000.0,
+     "foreign_hold_rate": 14.76,
+     "high52": 164400.0,
+     "low52": 57900.0
     },
     {
      "code": "079900",
      "name": "전진건설로봇",
      "type": "ST",
      "market": "KOSPI",
-     "price": 41050.0,
-     "change": 3800.0,
-     "change_rate": 10.2,
-     "volume": 256516.0,
-     "value": 10492000000.0,
-     "market_cap": 599023000000.0,
+     "price": 41150.0,
+     "change": 3900.0,
+     "change_rate": 10.47,
+     "volume": 256569.0,
+     "value": 10495000000.0,
+     "market_cap": 600483000000.0,
      "foreign_hold_rate": 0.65,
      "high52": 74350.0,
      "low52": 25600.0
+    },
+    {
+     "code": "003010",
+     "name": "혜인",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 7200.0,
+     "change": 680.0,
+     "change_rate": 10.43,
+     "volume": 933734.0,
+     "value": 6477000000.0,
+     "market_cap": 91531000000.0,
+     "foreign_hold_rate": 6.08,
+     "high52": 13290.0,
+     "low52": 3925.0
+    },
+    {
+     "code": "00680K",
+     "name": "미래에셋증권2우B",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 8940.0,
+     "change": 840.0,
+     "change_rate": 10.37,
+     "volume": 474282.0,
+     "value": 4181000000.0,
+     "market_cap": 1137804000000.0,
+     "foreign_hold_rate": 22.67,
+     "high52": 24350.0,
+     "low52": 6620.0
+    },
+    {
+     "code": "005870",
+     "name": "휴니드",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 4025.0,
+     "change": 375.0,
+     "change_rate": 10.27,
+     "volume": 490341.0,
+     "value": 1948000000.0,
+     "market_cap": 56816000000.0,
+     "foreign_hold_rate": 26.58,
+     "high52": 11850.0,
+     "low52": 3110.0
+    },
+    {
+     "code": "032830",
+     "name": "삼성생명",
+     "type": "ST",
+     "market": "KOSPI",
+     "price": 259500.0,
+     "change": 24000.0,
+     "change_rate": 10.19,
+     "volume": 595989.0,
+     "value": 153359000000.0,
+     "market_cap": 51900000000000.0,
+     "foreign_hold_rate": 22.6,
+     "high52": 516500.0,
+     "low52": 150500.0
     }
    ],
    "foreign_net_buy": [
@@ -1821,12 +1821,12 @@
      "name": "삼성전자",
      "type": "ST",
      "market": "KOSPI",
-     "price": 190800.0,
-     "change": 11700.0,
-     "change_rate": 6.53,
-     "volume": 22175273.0,
-     "value": 4170791000000.0,
-     "market_cap": 1115469958000000.0,
+     "price": 190500.0,
+     "change": 11400.0,
+     "change_rate": 6.37,
+     "volume": 22206508.0,
+     "value": 4176745000000.0,
+     "market_cap": 1113716074000000.0,
      "foreign_hold_rate": 45.91,
      "high52": 374500.0,
      "low52": 99900.0
@@ -1839,8 +1839,8 @@
      "price": 1240000.0,
      "change": 130000.0,
      "change_rate": 11.71,
-     "volume": 6158102.0,
-     "value": 7449184000000.0,
+     "volume": 6171779.0,
+     "value": 7466141000000.0,
      "market_cap": 876430875000000.0,
      "foreign_hold_rate": 49.29,
      "high52": 2987000.0,
@@ -1854,8 +1854,8 @@
      "price": 5050.0,
      "change": 125.0,
      "change_rate": 2.54,
-     "volume": 2008557.0,
-     "value": 10095000000.0,
+     "volume": 2018950.0,
+     "value": 10148000000.0,
      "market_cap": 2699576000000.0,
      "foreign_hold_rate": 18.72,
      "high52": 7830.0,
@@ -1869,8 +1869,8 @@
      "price": 6900.0,
      "change": 140.0,
      "change_rate": 2.07,
-     "volume": 2637653.0,
-     "value": 18140000000.0,
+     "volume": 2640157.0,
+     "value": 18157000000.0,
      "market_cap": 3450000000000.0,
      "foreign_hold_rate": 24.74,
      "high52": 17950.0,
@@ -1881,12 +1881,12 @@
      "name": "신한지주",
      "type": "ST",
      "market": "KOSPI",
-     "price": 85300.0,
-     "change": 1400.0,
-     "change_rate": 1.67,
-     "volume": 2145063.0,
-     "value": 182896000000.0,
-     "market_cap": 39486369000000.0,
+     "price": 85500.0,
+     "change": 1600.0,
+     "change_rate": 1.91,
+     "volume": 2148141.0,
+     "value": 183159000000.0,
+     "market_cap": 39578952000000.0,
      "foreign_hold_rate": 61.62,
      "high52": 116500.0,
      "low52": 74600.0
@@ -1896,12 +1896,12 @@
      "name": "SK텔레콤",
      "type": "ST",
      "market": "KOSPI",
-     "price": 67400.0,
-     "change": 2200.0,
-     "change_rate": 3.37,
-     "volume": 1147608.0,
-     "value": 76501000000.0,
-     "market_cap": 14476849000000.0,
+     "price": 67300.0,
+     "change": 2100.0,
+     "change_rate": 3.22,
+     "volume": 1148585.0,
+     "value": 76566000000.0,
+     "market_cap": 14455370000000.0,
      "foreign_hold_rate": 34.91,
      "high52": 139500.0,
      "low52": 52400.0
@@ -1911,12 +1911,12 @@
      "name": "삼성전기",
      "type": "ST",
      "market": "KOSPI",
-     "price": 917000.0,
-     "change": 96000.0,
-     "change_rate": 11.69,
-     "volume": 1189708.0,
-     "value": 1061349000000.0,
-     "market_cap": 68494119000000.0,
+     "price": 916000.0,
+     "change": 95000.0,
+     "change_rate": 11.57,
+     "volume": 1190843.0,
+     "value": 1062389000000.0,
+     "market_cap": 68419425000000.0,
      "foreign_hold_rate": 34.76,
      "high52": 2417000.0,
      "low52": 243500.0
@@ -1929,8 +1929,8 @@
      "price": 31250.0,
      "change": 1100.0,
      "change_rate": 3.65,
-     "volume": 2284347.0,
-     "value": 70824000000.0,
+     "volume": 2286935.0,
+     "value": 70905000000.0,
      "market_cap": 11506894000000.0,
      "foreign_hold_rate": 27.72,
      "high52": 32950.0,
@@ -1941,12 +1941,12 @@
      "name": "삼성E&A",
      "type": "ST",
      "market": "KOSPI",
-     "price": 61300.0,
-     "change": 2700.0,
-     "change_rate": 4.61,
-     "volume": 1349157.0,
-     "value": 81717000000.0,
-     "market_cap": 12014800000000.0,
+     "price": 61200.0,
+     "change": 2600.0,
+     "change_rate": 4.44,
+     "volume": 1350138.0,
+     "value": 81777000000.0,
+     "market_cap": 11995200000000.0,
      "foreign_hold_rate": 40.24,
      "high52": 70300.0,
      "low52": 23150.0
@@ -1956,12 +1956,12 @@
      "name": "케이뱅크",
      "type": "ST",
      "market": "KOSPI",
-     "price": 5330.0,
-     "change": 120.0,
-     "change_rate": 2.3,
-     "volume": 2694372.0,
-     "value": 14428000000.0,
-     "market_cap": 2162355000000.0,
+     "price": 5300.0,
+     "change": 90.0,
+     "change_rate": 1.73,
+     "volume": 2696917.0,
+     "value": 14442000000.0,
+     "market_cap": 2150184000000.0,
      "foreign_hold_rate": 2.46,
      "high52": 9880.0,
      "low52": 5010.0
@@ -1974,8 +1974,8 @@
      "price": 22750.0,
      "change": 350.0,
      "change_rate": 1.56,
-     "volume": 2000998.0,
-     "value": 45454000000.0,
+     "volume": 2002218.0,
+     "value": 45482000000.0,
      "market_cap": 21458663000000.0,
      "foreign_hold_rate": 9.86,
      "high52": 24950.0,
@@ -1986,12 +1986,12 @@
      "name": "제주항공",
      "type": "ST",
      "market": "KOSPI",
-     "price": 8170.0,
-     "change": 190.0,
-     "change_rate": 2.38,
-     "volume": 723565.0,
-     "value": 5904000000.0,
-     "market_cap": 658836000000.0,
+     "price": 8160.0,
+     "change": 180.0,
+     "change_rate": 2.26,
+     "volume": 724899.0,
+     "value": 5915000000.0,
+     "market_cap": 658030000000.0,
      "foreign_hold_rate": 8.87,
      "high52": 9370.0,
      "low52": 3985.0
@@ -2001,12 +2001,12 @@
      "name": "삼성전자우",
      "type": "ST",
      "market": "KOSPI",
-     "price": 154800.0,
-     "change": 9800.0,
-     "change_rate": 6.76,
-     "volume": 5845585.0,
-     "value": 893022000000.0,
-     "market_cap": 124207062000000.0,
+     "price": 154700.0,
+     "change": 9700.0,
+     "change_rate": 6.69,
+     "volume": 5856443.0,
+     "value": 894701000000.0,
+     "market_cap": 124126825000000.0,
      "foreign_hold_rate": 74.61,
      "high52": 243500.0,
      "low52": 75100.0
@@ -2016,12 +2016,12 @@
      "name": "대한해운",
      "type": "ST",
      "market": "KOSPI",
-     "price": 2045.0,
-     "change": 70.0,
-     "change_rate": 3.54,
-     "volume": 1392430.0,
-     "value": 2825000000.0,
-     "market_cap": 660018000000.0,
+     "price": 2035.0,
+     "change": 60.0,
+     "change_rate": 3.04,
+     "volume": 1393911.0,
+     "value": 2828000000.0,
+     "market_cap": 656790000000.0,
      "foreign_hold_rate": 12.57,
      "high52": 3385.0,
      "low52": 1650.0
@@ -2031,12 +2031,12 @@
      "name": "글로벌텍스프리",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 6590.0,
-     "change": 10.0,
-     "change_rate": 0.15,
-     "volume": 1111516.0,
-     "value": 7261157000.0,
-     "market_cap": 463167000000.0,
+     "price": 6600.0,
+     "change": 20.0,
+     "change_rate": 0.3,
+     "volume": 1114044.0,
+     "value": 7277817000.0,
+     "market_cap": 463869000000.0,
      "foreign_hold_rate": 26.96,
      "high52": 6750.0,
      "low52": 3955.0
@@ -2048,12 +2048,12 @@
      "name": "삼성전자",
      "type": "ST",
      "market": "KOSPI",
-     "price": 190800.0,
-     "change": 11700.0,
-     "change_rate": 6.53,
-     "volume": 22175273.0,
-     "value": 4170791000000.0,
-     "market_cap": 1115469958000000.0,
+     "price": 190500.0,
+     "change": 11400.0,
+     "change_rate": 6.37,
+     "volume": 22206508.0,
+     "value": 4176745000000.0,
+     "market_cap": 1113716074000000.0,
      "foreign_hold_rate": 45.91,
      "high52": 374500.0,
      "low52": 99900.0
@@ -2066,8 +2066,8 @@
      "price": 472000.0,
      "change": 19500.0,
      "change_rate": 4.31,
-     "volume": 579207.0,
-     "value": 269113000000.0,
+     "volume": 579855.0,
+     "value": 269419000000.0,
      "market_cap": 38036370000000.0,
      "foreign_hold_rate": 24.48,
      "high52": 723000.0,
@@ -2078,12 +2078,12 @@
      "name": "SK바이오팜",
      "type": "ST",
      "market": "KOSPI",
-     "price": 96800.0,
-     "change": -700.0,
-     "change_rate": -0.72,
-     "volume": 301038.0,
-     "value": 29329000000.0,
-     "market_cap": 7580722000000.0,
+     "price": 96700.0,
+     "change": -800.0,
+     "change_rate": -0.82,
+     "volume": 301289.0,
+     "value": 29354000000.0,
+     "market_cap": 7572891000000.0,
      "foreign_hold_rate": 10.64,
      "high52": 140200.0,
      "low52": 67800.0
@@ -2096,8 +2096,8 @@
      "price": 575000.0,
      "change": 44000.0,
      "change_rate": 8.29,
-     "volume": 386888.0,
-     "value": 221942964000.0,
+     "volume": 387096.0,
+     "value": 222062574000.0,
      "market_cap": 11154918000000.0,
      "foreign_hold_rate": 5.02,
      "high52": 979000.0,
@@ -2111,8 +2111,8 @@
      "price": 193000.0,
      "change": 6700.0,
      "change_rate": 3.6,
-     "volume": 495981.0,
-     "value": 94688698000.0,
+     "volume": 496526.0,
+     "value": 94793924000.0,
      "market_cap": 13446326000000.0,
      "foreign_hold_rate": 17.22,
      "high52": 552000.0,
@@ -2123,12 +2123,12 @@
      "name": "LG전자",
      "type": "ST",
      "market": "KOSPI",
-     "price": 154300.0,
-     "change": 9500.0,
-     "change_rate": 6.56,
-     "volume": 1277297.0,
-     "value": 195883000000.0,
-     "market_cap": 25133099000000.0,
+     "price": 154100.0,
+     "change": 9300.0,
+     "change_rate": 6.42,
+     "volume": 1277882.0,
+     "value": 195973000000.0,
+     "market_cap": 25100522000000.0,
      "foreign_hold_rate": 29.26,
      "high52": 438000.0,
      "low52": 85100.0
@@ -2138,12 +2138,12 @@
      "name": "키움증권",
      "type": "ST",
      "market": "KOSPI",
-     "price": 256000.0,
-     "change": 23000.0,
-     "change_rate": 9.87,
-     "volume": 435869.0,
-     "value": 111792000000.0,
-     "market_cap": 6714448000000.0,
+     "price": 256500.0,
+     "change": 23500.0,
+     "change_rate": 10.09,
+     "volume": 435970.0,
+     "value": 111818000000.0,
+     "market_cap": 6727563000000.0,
      "foreign_hold_rate": 27.88,
      "high52": 517000.0,
      "low52": 178300.0
@@ -2156,8 +2156,8 @@
      "price": 303500.0,
      "change": 1000.0,
      "change_rate": 0.33,
-     "volume": 477183.0,
-     "value": 145668274000.0,
+     "volume": 478084.0,
+     "value": 145941720000.0,
      "market_cap": 4452656000000.0,
      "foreign_hold_rate": 6.88,
      "high52": 464000.0,
@@ -2171,8 +2171,8 @@
      "price": 75400.0,
      "change": 2500.0,
      "change_rate": 3.43,
-     "volume": 912892.0,
-     "value": 68667144000.0,
+     "volume": 914108.0,
+     "value": 68758824000.0,
      "market_cap": 10237521000000.0,
      "foreign_hold_rate": 17.73,
      "high52": 190000.0,
@@ -2183,12 +2183,12 @@
      "name": "주성엔지니어링",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 166200.0,
-     "change": 9300.0,
-     "change_rate": 5.93,
-     "volume": 1728666.0,
-     "value": 285225605000.0,
-     "market_cap": 7725162000000.0,
+     "price": 166100.0,
+     "change": 9200.0,
+     "change_rate": 5.86,
+     "volume": 1733290.0,
+     "value": 285993594000.0,
+     "market_cap": 7720514000000.0,
      "foreign_hold_rate": 8.76,
      "high52": 284000.0,
      "low52": 26650.0
@@ -2198,12 +2198,12 @@
      "name": "에코프로비엠",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 95300.0,
-     "change": 3300.0,
-     "change_rate": 3.59,
-     "volume": 461935.0,
-     "value": 43778011000.0,
-     "market_cap": 10266804000000.0,
+     "price": 95200.0,
+     "change": 3200.0,
+     "change_rate": 3.48,
+     "volume": 462413.0,
+     "value": 43823525000.0,
+     "market_cap": 10256031000000.0,
      "foreign_hold_rate": 14.11,
      "high52": 260000.0,
      "low52": 75200.0
@@ -2213,12 +2213,12 @@
      "name": "에이비엘바이오",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 50300.0,
-     "change": 3550.0,
-     "change_rate": 7.59,
-     "volume": 804882.0,
-     "value": 39454818000.0,
-     "market_cap": 2816169000000.0,
+     "price": 50200.0,
+     "change": 3450.0,
+     "change_rate": 7.38,
+     "volume": 805264.0,
+     "value": 39474017000.0,
+     "market_cap": 2810570000000.0,
      "foreign_hold_rate": 14.29,
      "high52": 257500.0,
      "low52": 32400.0
@@ -2228,12 +2228,12 @@
      "name": "한미약품",
      "type": "ST",
      "market": "KOSPI",
-     "price": 493500.0,
-     "change": 2500.0,
-     "change_rate": 0.51,
-     "volume": 110128.0,
-     "value": 55246000000.0,
-     "market_cap": 6280120000000.0,
+     "price": 494000.0,
+     "change": 3000.0,
+     "change_rate": 0.61,
+     "volume": 110360.0,
+     "value": 55360000000.0,
+     "market_cap": 6286483000000.0,
      "foreign_hold_rate": 10.16,
      "high52": 647000.0,
      "low52": 302000.0
@@ -2246,8 +2246,8 @@
      "price": 305500.0,
      "change": 6000.0,
      "change_rate": 2.0,
-     "volume": 398663.0,
-     "value": 120692000000.0,
+     "volume": 399106.0,
+     "value": 120827000000.0,
      "market_cap": 11437356000000.0,
      "foreign_hold_rate": 38.66,
      "high52": 475000.0,
@@ -2262,12 +2262,12 @@
      "name": "주성엔지니어링",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 166200.0,
-     "change": 9300.0,
-     "change_rate": 5.93,
-     "volume": 1728666.0,
-     "value": 285225605000.0,
-     "market_cap": 7725162000000.0,
+     "price": 166100.0,
+     "change": 9200.0,
+     "change_rate": 5.86,
+     "volume": 1733290.0,
+     "value": 285993594000.0,
+     "market_cap": 7720514000000.0,
      "foreign_hold_rate": 8.76,
      "high52": 284000.0,
      "low52": 26650.0
@@ -2277,12 +2277,12 @@
      "name": "원익홀딩스",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 33300.0,
-     "change": 4600.0,
-     "change_rate": 16.03,
-     "volume": 7645489.0,
-     "value": 242967600000.0,
-     "market_cap": 2572024000000.0,
+     "price": 33100.0,
+     "change": 4400.0,
+     "change_rate": 15.33,
+     "volume": 7666411.0,
+     "value": 243662770000.0,
+     "market_cap": 2556577000000.0,
      "foreign_hold_rate": 4.37,
      "high52": 50600.0,
      "low52": 13210.0
@@ -2295,8 +2295,8 @@
      "price": 47600.0,
      "change": 6650.0,
      "change_rate": 16.24,
-     "volume": 5145891.0,
-     "value": 238938547000.0,
+     "volume": 5148939.0,
+     "value": 239083570000.0,
      "market_cap": 432188000000.0,
      "foreign_hold_rate": 14.09,
      "high52": 49550.0,
@@ -2310,8 +2310,8 @@
      "price": 575000.0,
      "change": 44000.0,
      "change_rate": 8.29,
-     "volume": 386888.0,
-     "value": 221942964000.0,
+     "volume": 387096.0,
+     "value": 222062574000.0,
      "market_cap": 11154918000000.0,
      "foreign_hold_rate": 5.02,
      "high52": 979000.0,
@@ -2325,8 +2325,8 @@
      "price": 18550.0,
      "change": 4280.0,
      "change_rate": 29.99,
-     "volume": 12298925.0,
-     "value": 214938918000.0,
+     "volume": 12302184.0,
+     "value": 214999373000.0,
      "market_cap": 529481000000.0,
      "foreign_hold_rate": 1.97,
      "high52": 30550.0,
@@ -2337,12 +2337,12 @@
      "name": "유캐스트",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 13600.0,
-     "change": -5400.0,
-     "change_rate": -28.42,
-     "volume": 13040356.0,
-     "value": 201425076000.0,
-     "market_cap": 79762000000.0,
+     "price": 13630.0,
+     "change": -5370.0,
+     "change_rate": -28.26,
+     "volume": 13057357.0,
+     "value": 201656155000.0,
+     "market_cap": 79938000000.0,
      "foreign_hold_rate": 0.0,
      "high52": 17500.0,
      "low52": 13440.0
@@ -2352,12 +2352,12 @@
      "name": "삼현",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 69100.0,
-     "change": 8600.0,
-     "change_rate": 14.21,
-     "volume": 2493614.0,
-     "value": 175779866000.0,
-     "market_cap": 2233919000000.0,
+     "price": 69300.0,
+     "change": 8800.0,
+     "change_rate": 14.55,
+     "volume": 2495349.0,
+     "value": 175900009000.0,
+     "market_cap": 2240384000000.0,
      "foreign_hold_rate": 2.3,
      "high52": 76900.0,
      "low52": 25900.0
@@ -2367,12 +2367,12 @@
      "name": "안랩",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 176200.0,
-     "change": 1700.0,
-     "change_rate": 0.97,
-     "volume": 828425.0,
-     "value": 149924999000.0,
-     "market_cap": 1960490000000.0,
+     "price": 176300.0,
+     "change": 1800.0,
+     "change_rate": 1.03,
+     "volume": 830849.0,
+     "value": 150352265000.0,
+     "market_cap": 1961603000000.0,
      "foreign_hold_rate": 28.25,
      "high52": 188000.0,
      "low52": 50800.0
@@ -2385,8 +2385,8 @@
      "price": 303500.0,
      "change": 1000.0,
      "change_rate": 0.33,
-     "volume": 477183.0,
-     "value": 145668274000.0,
+     "volume": 478084.0,
+     "value": 145941720000.0,
      "market_cap": 4452656000000.0,
      "foreign_hold_rate": 6.88,
      "high52": 464000.0,
@@ -2397,12 +2397,12 @@
      "name": "KH바텍",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 16300.0,
-     "change": 2460.0,
-     "change_rate": 17.77,
-     "volume": 8745139.0,
-     "value": 144244705000.0,
-     "market_cap": 385942000000.0,
+     "price": 16320.0,
+     "change": 2480.0,
+     "change_rate": 17.92,
+     "volume": 8750466.0,
+     "value": 144331640000.0,
+     "market_cap": 386415000000.0,
      "foreign_hold_rate": 8.73,
      "high52": 19960.0,
      "low52": 8250.0
@@ -2412,12 +2412,12 @@
      "name": "심텍",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 112100.0,
-     "change": 5200.0,
-     "change_rate": 4.86,
-     "volume": 942626.0,
-     "value": 103442829000.0,
-     "market_cap": 4459726000000.0,
+     "price": 112300.0,
+     "change": 5400.0,
+     "change_rate": 5.05,
+     "volume": 945130.0,
+     "value": 103723962000.0,
+     "market_cap": 4467683000000.0,
      "foreign_hold_rate": 7.9,
      "high52": 182600.0,
      "low52": 42500.0
@@ -2430,8 +2430,8 @@
      "price": 193000.0,
      "change": 6700.0,
      "change_rate": 3.6,
-     "volume": 495981.0,
-     "value": 94688698000.0,
+     "volume": 496526.0,
+     "value": 94793924000.0,
      "market_cap": 13446326000000.0,
      "foreign_hold_rate": 17.22,
      "high52": 552000.0,
@@ -2442,12 +2442,12 @@
      "name": "라온시큐어",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 21150.0,
-     "change": 2280.0,
-     "change_rate": 12.08,
-     "volume": 4364426.0,
-     "value": 90865574000.0,
-     "market_cap": 234888000000.0,
+     "price": 21000.0,
+     "change": 2130.0,
+     "change_rate": 11.29,
+     "volume": 4378184.0,
+     "value": 91154453000.0,
+     "market_cap": 233222000000.0,
      "foreign_hold_rate": 8.59,
      "high52": 22450.0,
      "low52": 6320.0
@@ -2460,8 +2460,8 @@
      "price": 42550.0,
      "change": 1650.0,
      "change_rate": 4.03,
-     "volume": 2068186.0,
-     "value": 85941636000.0,
+     "volume": 2072997.0,
+     "value": 86146302000.0,
      "market_cap": 3501865000000.0,
      "foreign_hold_rate": 30.32,
      "high52": 92000.0,
@@ -2472,12 +2472,12 @@
      "name": "성호전자",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 25900.0,
-     "change": 1650.0,
-     "change_rate": 6.8,
-     "volume": 2938028.0,
-     "value": 75701528000.0,
-     "market_cap": 1954202000000.0,
+     "price": 25950.0,
+     "change": 1700.0,
+     "change_rate": 7.01,
+     "volume": 2942815.0,
+     "value": 75825812000.0,
+     "market_cap": 1957975000000.0,
      "foreign_hold_rate": 2.64,
      "high52": 59600.0,
      "low52": 2385.0
@@ -2490,8 +2490,8 @@
      "price": 75400.0,
      "change": 2500.0,
      "change_rate": 3.43,
-     "volume": 912892.0,
-     "value": 68667144000.0,
+     "volume": 914108.0,
+     "value": 68758824000.0,
      "market_cap": 10237521000000.0,
      "foreign_hold_rate": 17.73,
      "high52": 190000.0,
@@ -2502,12 +2502,12 @@
      "name": "아톤",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 6520.0,
-     "change": 1310.0,
-     "change_rate": 25.14,
-     "volume": 10597874.0,
-     "value": 67446004000.0,
-     "market_cap": 159623000000.0,
+     "price": 6500.0,
+     "change": 1290.0,
+     "change_rate": 24.76,
+     "volume": 10635215.0,
+     "value": 67688977000.0,
+     "market_cap": 159133000000.0,
      "foreign_hold_rate": 2.58,
      "high52": 11370.0,
      "low52": 3300.0
@@ -2517,45 +2517,45 @@
      "name": "빅웨이브로보틱스",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 22400.0,
-     "change": 1050.0,
-     "change_rate": 4.92,
-     "volume": 2793073.0,
-     "value": 63729030000.0,
-     "market_cap": 230304000000.0,
+     "price": 22450.0,
+     "change": 1100.0,
+     "change_rate": 5.15,
+     "volume": 2799257.0,
+     "value": 63868039000.0,
+     "market_cap": 230818000000.0,
      "foreign_hold_rate": 2.29,
      "high52": 60000.0,
      "low52": 12850.0
-    },
-    {
-     "code": "218410",
-     "name": "RFHIC",
-     "type": "ST",
-     "market": "KOSDAQ",
-     "price": 72000.0,
-     "change": 5800.0,
-     "change_rate": 8.76,
-     "volume": 885267.0,
-     "value": 62816687000.0,
-     "market_cap": 1913586000000.0,
-     "foreign_hold_rate": 13.49,
-     "high52": 126900.0,
-     "low52": 27750.0
     },
     {
      "code": "203650",
      "name": "드림시큐리티",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 2725.0,
-     "change": 475.0,
-     "change_rate": 21.11,
-     "volume": 23810753.0,
-     "value": 62535811000.0,
-     "market_cap": 277144000000.0,
+     "price": 2750.0,
+     "change": 500.0,
+     "change_rate": 22.22,
+     "volume": 23968107.0,
+     "value": 62966626000.0,
+     "market_cap": 279687000000.0,
      "foreign_hold_rate": 2.67,
      "high52": 4810.0,
      "low52": 1400.0
+    },
+    {
+     "code": "218410",
+     "name": "RFHIC",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 71900.0,
+     "change": 5700.0,
+     "change_rate": 8.61,
+     "volume": 885905.0,
+     "value": 62862573000.0,
+     "market_cap": 1910928000000.0,
+     "foreign_hold_rate": 13.49,
+     "high52": 126900.0,
+     "low52": 27750.0
     },
     {
      "code": "058610",
@@ -2565,8 +2565,8 @@
      "price": 98400.0,
      "change": 5300.0,
      "change_rate": 5.69,
-     "volume": 601128.0,
-     "value": 59102154000.0,
+     "volume": 601877.0,
+     "value": 59175878000.0,
      "market_cap": 2182252000000.0,
      "foreign_hold_rate": 4.57,
      "high52": 165700.0,
@@ -2577,12 +2577,12 @@
      "name": "미래에셋벤처투자",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 19700.0,
-     "change": -70.0,
-     "change_rate": -0.35,
-     "volume": 2964985.0,
-     "value": 57010826000.0,
-     "market_cap": 1046475000000.0,
+     "price": 19740.0,
+     "change": -30.0,
+     "change_rate": -0.15,
+     "volume": 2978338.0,
+     "value": 57274322000.0,
+     "market_cap": 1048600000000.0,
      "foreign_hold_rate": 2.01,
      "high52": 70700.0,
      "low52": 9220.0
@@ -2592,12 +2592,12 @@
      "name": "우리기술",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 9290.0,
-     "change": 570.0,
-     "change_rate": 6.54,
-     "volume": 6042466.0,
-     "value": 55651494000.0,
-     "market_cap": 1605169000000.0,
+     "price": 9270.0,
+     "change": 550.0,
+     "change_rate": 6.31,
+     "volume": 6061768.0,
+     "value": 55830784000.0,
+     "market_cap": 1601713000000.0,
      "foreign_hold_rate": 7.01,
      "high52": 30200.0,
      "low52": 3590.0
@@ -2610,8 +2610,8 @@
      "price": 9410.0,
      "change": 970.0,
      "change_rate": 11.49,
-     "volume": 5979187.0,
-     "value": 54637479000.0,
+     "volume": 5996962.0,
+     "value": 54804852000.0,
      "market_cap": 1547571000000.0,
      "foreign_hold_rate": 9.67,
      "high52": 12370.0,
@@ -2625,8 +2625,8 @@
      "price": 55900.0,
      "change": 3800.0,
      "change_rate": 7.29,
-     "volume": 977217.0,
-     "value": 53134621000.0,
+     "volume": 981267.0,
+     "value": 53361287000.0,
      "market_cap": 1925354000000.0,
      "foreign_hold_rate": 0.11,
      "high52": 138000.0,
@@ -2652,12 +2652,12 @@
      "name": "현대무벡스",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 19530.0,
-     "change": 30.0,
-     "change_rate": 0.15,
-     "volume": 2643018.0,
-     "value": 51694376000.0,
-     "market_cap": 2175174000000.0,
+     "price": 19500.0,
+     "change": 0.0,
+     "change_rate": 0.0,
+     "volume": 2649845.0,
+     "value": 51827572000.0,
+     "market_cap": 2171832000000.0,
      "foreign_hold_rate": 3.58,
      "high52": 50400.0,
      "low52": 9440.0
@@ -2667,12 +2667,12 @@
      "name": "대주전자재료",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 104800.0,
-     "change": 11200.0,
-     "change_rate": 11.97,
-     "volume": 482962.0,
-     "value": 49820139000.0,
-     "market_cap": 1645793000000.0,
+     "price": 105000.0,
+     "change": 11400.0,
+     "change_rate": 12.18,
+     "volume": 483420.0,
+     "value": 49868106000.0,
+     "market_cap": 1648934000000.0,
      "foreign_hold_rate": 11.64,
      "high52": 183300.0,
      "low52": 58900.0
@@ -2682,12 +2682,12 @@
      "name": "원익IPS",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 74200.0,
-     "change": 4500.0,
-     "change_rate": 6.46,
-     "volume": 687629.0,
-     "value": 49614630000.0,
-     "market_cap": 3642025000000.0,
+     "price": 74100.0,
+     "change": 4400.0,
+     "change_rate": 6.31,
+     "volume": 689809.0,
+     "value": 49776359000.0,
+     "market_cap": 3637117000000.0,
      "foreign_hold_rate": 15.78,
      "high52": 187800.0,
      "low52": 55400.0
@@ -2700,8 +2700,8 @@
      "price": 25250.0,
      "change": 1000.0,
      "change_rate": 4.12,
-     "volume": 1963487.0,
-     "value": 47613674000.0,
+     "volume": 1970326.0,
+     "value": 47786337000.0,
      "market_cap": 1301671000000.0,
      "foreign_hold_rate": 7.68,
      "high52": 57300.0,
@@ -2732,8 +2732,8 @@
      "price": 18550.0,
      "change": 4280.0,
      "change_rate": 29.99,
-     "volume": 12298925.0,
-     "value": 214938918000.0,
+     "volume": 12302184.0,
+     "value": 214999373000.0,
      "market_cap": 529481000000.0,
      "foreign_hold_rate": 1.97,
      "high52": 30550.0,
@@ -2762,8 +2762,8 @@
      "price": 24150.0,
      "change": 5570.0,
      "change_rate": 29.98,
-     "volume": 416793.0,
-     "value": 9188781000.0,
+     "volume": 416843.0,
+     "value": 9189989000.0,
      "market_cap": 285136000000.0,
      "foreign_hold_rate": 3.36,
      "high52": 46950.0,
@@ -2792,8 +2792,8 @@
      "price": 23200.0,
      "change": 5350.0,
      "change_rate": 29.97,
-     "volume": 1419001.0,
-     "value": 32638891000.0,
+     "volume": 1419294.0,
+     "value": 32645688000.0,
      "market_cap": 340086000000.0,
      "foreign_hold_rate": 1.68,
      "high52": 39950.0,
@@ -2867,8 +2867,8 @@
      "price": 18790.0,
      "change": 4330.0,
      "change_rate": 29.94,
-     "volume": 103932.0,
-     "value": 1952882000.0,
+     "volume": 103937.0,
+     "value": 1952976000.0,
      "market_cap": 295797000000.0,
      "foreign_hold_rate": 8.52,
      "high52": 24950.0,
@@ -2942,8 +2942,8 @@
      "price": 2420.0,
      "change": 556.0,
      "change_rate": 29.83,
-     "volume": 3711405.0,
-     "value": 8649466000.0,
+     "volume": 3711594.0,
+     "value": 8649924000.0,
      "market_cap": 72896000000.0,
      "foreign_hold_rate": 0.02,
      "high52": 5050.0,
@@ -2984,60 +2984,60 @@
      "name": "범한퓨얼셀",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 18890.0,
-     "change": 4190.0,
-     "change_rate": 28.5,
-     "volume": 747657.0,
-     "value": 13645199000.0,
-     "market_cap": 165495000000.0,
+     "price": 18860.0,
+     "change": 4160.0,
+     "change_rate": 28.3,
+     "volume": 752380.0,
+     "value": 13734266000.0,
+     "market_cap": 165232000000.0,
      "foreign_hold_rate": 4.56,
      "high52": 43700.0,
      "low52": 11810.0
-    },
-    {
-     "code": "166480",
-     "name": "코아스템켐온",
-     "type": "ST",
-     "market": "KOSDAQ",
-     "price": 1743.0,
-     "change": 351.0,
-     "change_rate": 25.22,
-     "volume": 387895.0,
-     "value": 591238000.0,
-     "market_cap": 92153000000.0,
-     "foreign_hold_rate": 1.65,
-     "high52": 6100.0,
-     "low52": 1156.0
     },
     {
      "code": "158430",
      "name": "아톤",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 6520.0,
-     "change": 1310.0,
-     "change_rate": 25.14,
-     "volume": 10597874.0,
-     "value": 67446004000.0,
-     "market_cap": 159623000000.0,
+     "price": 6500.0,
+     "change": 1290.0,
+     "change_rate": 24.76,
+     "volume": 10635215.0,
+     "value": 67688977000.0,
+     "market_cap": 159133000000.0,
      "foreign_hold_rate": 2.58,
      "high52": 11370.0,
      "low52": 3300.0
     },
     {
-     "code": "056360",
-     "name": "코위버",
+     "code": "099410",
+     "name": "동방선기",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 6100.0,
-     "change": 1185.0,
-     "change_rate": 24.11,
-     "volume": 496565.0,
-     "value": 2886171000.0,
-     "market_cap": 59760000000.0,
-     "foreign_hold_rate": 2.84,
-     "high52": 14550.0,
-     "low52": 4075.0
+     "price": 2380.0,
+     "change": 455.0,
+     "change_rate": 23.64,
+     "volume": 563007.0,
+     "value": 1291148000.0,
+     "market_cap": 33320000000.0,
+     "foreign_hold_rate": 3.77,
+     "high52": 6780.0,
+     "low52": 1770.0
+    },
+    {
+     "code": "166480",
+     "name": "코아스템켐온",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 1714.0,
+     "change": 322.0,
+     "change_rate": 23.13,
+     "volume": 393927.0,
+     "value": 601593000.0,
+     "market_cap": 90619000000.0,
+     "foreign_hold_rate": 1.65,
+     "high52": 6100.0,
+     "low52": 1156.0
     },
     {
      "code": "056730",
@@ -3070,19 +3070,34 @@
      "low52": 497.0
     },
     {
-     "code": "099410",
-     "name": "동방선기",
+     "code": "203650",
+     "name": "드림시큐리티",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 2340.0,
-     "change": 415.0,
-     "change_rate": 21.56,
-     "volume": 555889.0,
-     "value": 1274267000.0,
-     "market_cap": 32760000000.0,
-     "foreign_hold_rate": 3.77,
-     "high52": 6780.0,
-     "low52": 1770.0
+     "price": 2750.0,
+     "change": 500.0,
+     "change_rate": 22.22,
+     "volume": 23968107.0,
+     "value": 62966626000.0,
+     "market_cap": 279687000000.0,
+     "foreign_hold_rate": 2.67,
+     "high52": 4810.0,
+     "low52": 1400.0
+    },
+    {
+     "code": "056360",
+     "name": "코위버",
+     "type": "ST",
+     "market": "KOSDAQ",
+     "price": 6000.0,
+     "change": 1085.0,
+     "change_rate": 22.08,
+     "volume": 498584.0,
+     "value": 2898374000.0,
+     "market_cap": 58780000000.0,
+     "foreign_hold_rate": 2.84,
+     "high52": 14550.0,
+     "low52": 4075.0
     },
     {
      "code": "177350",
@@ -3100,31 +3115,16 @@
      "low52": 500.0
     },
     {
-     "code": "203650",
-     "name": "드림시큐리티",
-     "type": "ST",
-     "market": "KOSDAQ",
-     "price": 2725.0,
-     "change": 475.0,
-     "change_rate": 21.11,
-     "volume": 23810753.0,
-     "value": 62535811000.0,
-     "market_cap": 277144000000.0,
-     "foreign_hold_rate": 2.67,
-     "high52": 4810.0,
-     "low52": 1400.0
-    },
-    {
      "code": "027040",
      "name": "서울전자통신",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 1893.0,
-     "change": 324.0,
-     "change_rate": 20.65,
-     "volume": 340231.0,
-     "value": 617895000.0,
-     "market_cap": 26346000000.0,
+     "price": 1897.0,
+     "change": 328.0,
+     "change_rate": 20.91,
+     "volume": 342214.0,
+     "value": 621649000.0,
+     "market_cap": 26402000000.0,
      "foreign_hold_rate": 0.81,
      "high52": 3495.0,
      "low52": 184.0
@@ -3152,8 +3152,8 @@
      "price": 61900.0,
      "change": 9500.0,
      "change_rate": 18.13,
-     "volume": 516377.0,
-     "value": 30948748000.0,
+     "volume": 516955.0,
+     "value": 30984557000.0,
      "market_cap": 807844000000.0,
      "foreign_hold_rate": 5.88,
      "high52": 68000.0,
@@ -3166,12 +3166,12 @@
      "name": "삼성전자",
      "type": "ST",
      "market": "KOSPI",
-     "price": 190800.0,
-     "change": 11700.0,
-     "change_rate": 6.53,
-     "volume": 22175273.0,
-     "value": 4170791000000.0,
-     "market_cap": 1115469958000000.0,
+     "price": 190500.0,
+     "change": 11400.0,
+     "change_rate": 6.37,
+     "volume": 22206508.0,
+     "value": 4176745000000.0,
+     "market_cap": 1113716074000000.0,
      "foreign_hold_rate": 45.91,
      "high52": 374500.0,
      "low52": 99900.0
@@ -3184,8 +3184,8 @@
      "price": 1240000.0,
      "change": 130000.0,
      "change_rate": 11.71,
-     "volume": 6158102.0,
-     "value": 7449184000000.0,
+     "volume": 6171779.0,
+     "value": 7466141000000.0,
      "market_cap": 876430875000000.0,
      "foreign_hold_rate": 49.29,
      "high52": 2987000.0,
@@ -3199,8 +3199,8 @@
      "price": 5050.0,
      "change": 125.0,
      "change_rate": 2.54,
-     "volume": 2008557.0,
-     "value": 10095000000.0,
+     "volume": 2018950.0,
+     "value": 10148000000.0,
      "market_cap": 2699576000000.0,
      "foreign_hold_rate": 18.72,
      "high52": 7830.0,
@@ -3214,8 +3214,8 @@
      "price": 6900.0,
      "change": 140.0,
      "change_rate": 2.07,
-     "volume": 2637653.0,
-     "value": 18140000000.0,
+     "volume": 2640157.0,
+     "value": 18157000000.0,
      "market_cap": 3450000000000.0,
      "foreign_hold_rate": 24.74,
      "high52": 17950.0,
@@ -3226,12 +3226,12 @@
      "name": "신한지주",
      "type": "ST",
      "market": "KOSPI",
-     "price": 85300.0,
-     "change": 1400.0,
-     "change_rate": 1.67,
-     "volume": 2145063.0,
-     "value": 182896000000.0,
-     "market_cap": 39486369000000.0,
+     "price": 85500.0,
+     "change": 1600.0,
+     "change_rate": 1.91,
+     "volume": 2148141.0,
+     "value": 183159000000.0,
+     "market_cap": 39578952000000.0,
      "foreign_hold_rate": 61.62,
      "high52": 116500.0,
      "low52": 74600.0
@@ -3241,12 +3241,12 @@
      "name": "SK텔레콤",
      "type": "ST",
      "market": "KOSPI",
-     "price": 67400.0,
-     "change": 2200.0,
-     "change_rate": 3.37,
-     "volume": 1147608.0,
-     "value": 76501000000.0,
-     "market_cap": 14476849000000.0,
+     "price": 67300.0,
+     "change": 2100.0,
+     "change_rate": 3.22,
+     "volume": 1148585.0,
+     "value": 76566000000.0,
+     "market_cap": 14455370000000.0,
      "foreign_hold_rate": 34.91,
      "high52": 139500.0,
      "low52": 52400.0
@@ -3256,12 +3256,12 @@
      "name": "삼성전기",
      "type": "ST",
      "market": "KOSPI",
-     "price": 917000.0,
-     "change": 96000.0,
-     "change_rate": 11.69,
-     "volume": 1189708.0,
-     "value": 1061349000000.0,
-     "market_cap": 68494119000000.0,
+     "price": 916000.0,
+     "change": 95000.0,
+     "change_rate": 11.57,
+     "volume": 1190843.0,
+     "value": 1062389000000.0,
+     "market_cap": 68419425000000.0,
      "foreign_hold_rate": 34.76,
      "high52": 2417000.0,
      "low52": 243500.0
@@ -3274,8 +3274,8 @@
      "price": 31250.0,
      "change": 1100.0,
      "change_rate": 3.65,
-     "volume": 2284347.0,
-     "value": 70824000000.0,
+     "volume": 2286935.0,
+     "value": 70905000000.0,
      "market_cap": 11506894000000.0,
      "foreign_hold_rate": 27.72,
      "high52": 32950.0,
@@ -3286,12 +3286,12 @@
      "name": "삼성E&A",
      "type": "ST",
      "market": "KOSPI",
-     "price": 61300.0,
-     "change": 2700.0,
-     "change_rate": 4.61,
-     "volume": 1349157.0,
-     "value": 81717000000.0,
-     "market_cap": 12014800000000.0,
+     "price": 61200.0,
+     "change": 2600.0,
+     "change_rate": 4.44,
+     "volume": 1350138.0,
+     "value": 81777000000.0,
+     "market_cap": 11995200000000.0,
      "foreign_hold_rate": 40.24,
      "high52": 70300.0,
      "low52": 23150.0
@@ -3301,12 +3301,12 @@
      "name": "케이뱅크",
      "type": "ST",
      "market": "KOSPI",
-     "price": 5330.0,
-     "change": 120.0,
-     "change_rate": 2.3,
-     "volume": 2694372.0,
-     "value": 14428000000.0,
-     "market_cap": 2162355000000.0,
+     "price": 5300.0,
+     "change": 90.0,
+     "change_rate": 1.73,
+     "volume": 2696917.0,
+     "value": 14442000000.0,
+     "market_cap": 2150184000000.0,
      "foreign_hold_rate": 2.46,
      "high52": 9880.0,
      "low52": 5010.0
@@ -3319,8 +3319,8 @@
      "price": 22750.0,
      "change": 350.0,
      "change_rate": 1.56,
-     "volume": 2000998.0,
-     "value": 45454000000.0,
+     "volume": 2002218.0,
+     "value": 45482000000.0,
      "market_cap": 21458663000000.0,
      "foreign_hold_rate": 9.86,
      "high52": 24950.0,
@@ -3331,12 +3331,12 @@
      "name": "제주항공",
      "type": "ST",
      "market": "KOSPI",
-     "price": 8170.0,
-     "change": 190.0,
-     "change_rate": 2.38,
-     "volume": 723565.0,
-     "value": 5904000000.0,
-     "market_cap": 658836000000.0,
+     "price": 8160.0,
+     "change": 180.0,
+     "change_rate": 2.26,
+     "volume": 724899.0,
+     "value": 5915000000.0,
+     "market_cap": 658030000000.0,
      "foreign_hold_rate": 8.87,
      "high52": 9370.0,
      "low52": 3985.0
@@ -3346,12 +3346,12 @@
      "name": "삼성전자우",
      "type": "ST",
      "market": "KOSPI",
-     "price": 154800.0,
-     "change": 9800.0,
-     "change_rate": 6.76,
-     "volume": 5845585.0,
-     "value": 893022000000.0,
-     "market_cap": 124207062000000.0,
+     "price": 154700.0,
+     "change": 9700.0,
+     "change_rate": 6.69,
+     "volume": 5856443.0,
+     "value": 894701000000.0,
+     "market_cap": 124126825000000.0,
      "foreign_hold_rate": 74.61,
      "high52": 243500.0,
      "low52": 75100.0
@@ -3361,12 +3361,12 @@
      "name": "대한해운",
      "type": "ST",
      "market": "KOSPI",
-     "price": 2045.0,
-     "change": 70.0,
-     "change_rate": 3.54,
-     "volume": 1392430.0,
-     "value": 2825000000.0,
-     "market_cap": 660018000000.0,
+     "price": 2035.0,
+     "change": 60.0,
+     "change_rate": 3.04,
+     "volume": 1393911.0,
+     "value": 2828000000.0,
+     "market_cap": 656790000000.0,
      "foreign_hold_rate": 12.57,
      "high52": 3385.0,
      "low52": 1650.0
@@ -3376,12 +3376,12 @@
      "name": "글로벌텍스프리",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 6590.0,
-     "change": 10.0,
-     "change_rate": 0.15,
-     "volume": 1111516.0,
-     "value": 7261157000.0,
-     "market_cap": 463167000000.0,
+     "price": 6600.0,
+     "change": 20.0,
+     "change_rate": 0.3,
+     "volume": 1114044.0,
+     "value": 7277817000.0,
+     "market_cap": 463869000000.0,
      "foreign_hold_rate": 26.96,
      "high52": 6750.0,
      "low52": 3955.0
@@ -3393,12 +3393,12 @@
      "name": "삼성전자",
      "type": "ST",
      "market": "KOSPI",
-     "price": 190800.0,
-     "change": 11700.0,
-     "change_rate": 6.53,
-     "volume": 22175273.0,
-     "value": 4170791000000.0,
-     "market_cap": 1115469958000000.0,
+     "price": 190500.0,
+     "change": 11400.0,
+     "change_rate": 6.37,
+     "volume": 22206508.0,
+     "value": 4176745000000.0,
+     "market_cap": 1113716074000000.0,
      "foreign_hold_rate": 45.91,
      "high52": 374500.0,
      "low52": 99900.0
@@ -3411,8 +3411,8 @@
      "price": 472000.0,
      "change": 19500.0,
      "change_rate": 4.31,
-     "volume": 579207.0,
-     "value": 269113000000.0,
+     "volume": 579855.0,
+     "value": 269419000000.0,
      "market_cap": 38036370000000.0,
      "foreign_hold_rate": 24.48,
      "high52": 723000.0,
@@ -3423,12 +3423,12 @@
      "name": "SK바이오팜",
      "type": "ST",
      "market": "KOSPI",
-     "price": 96800.0,
-     "change": -700.0,
-     "change_rate": -0.72,
-     "volume": 301038.0,
-     "value": 29329000000.0,
-     "market_cap": 7580722000000.0,
+     "price": 96700.0,
+     "change": -800.0,
+     "change_rate": -0.82,
+     "volume": 301289.0,
+     "value": 29354000000.0,
+     "market_cap": 7572891000000.0,
      "foreign_hold_rate": 10.64,
      "high52": 140200.0,
      "low52": 67800.0
@@ -3441,8 +3441,8 @@
      "price": 575000.0,
      "change": 44000.0,
      "change_rate": 8.29,
-     "volume": 386888.0,
-     "value": 221942964000.0,
+     "volume": 387096.0,
+     "value": 222062574000.0,
      "market_cap": 11154918000000.0,
      "foreign_hold_rate": 5.02,
      "high52": 979000.0,
@@ -3456,8 +3456,8 @@
      "price": 193000.0,
      "change": 6700.0,
      "change_rate": 3.6,
-     "volume": 495981.0,
-     "value": 94688698000.0,
+     "volume": 496526.0,
+     "value": 94793924000.0,
      "market_cap": 13446326000000.0,
      "foreign_hold_rate": 17.22,
      "high52": 552000.0,
@@ -3468,12 +3468,12 @@
      "name": "LG전자",
      "type": "ST",
      "market": "KOSPI",
-     "price": 154300.0,
-     "change": 9500.0,
-     "change_rate": 6.56,
-     "volume": 1277297.0,
-     "value": 195883000000.0,
-     "market_cap": 25133099000000.0,
+     "price": 154100.0,
+     "change": 9300.0,
+     "change_rate": 6.42,
+     "volume": 1277882.0,
+     "value": 195973000000.0,
+     "market_cap": 25100522000000.0,
      "foreign_hold_rate": 29.26,
      "high52": 438000.0,
      "low52": 85100.0
@@ -3483,12 +3483,12 @@
      "name": "키움증권",
      "type": "ST",
      "market": "KOSPI",
-     "price": 256000.0,
-     "change": 23000.0,
-     "change_rate": 9.87,
-     "volume": 435869.0,
-     "value": 111792000000.0,
-     "market_cap": 6714448000000.0,
+     "price": 256500.0,
+     "change": 23500.0,
+     "change_rate": 10.09,
+     "volume": 435970.0,
+     "value": 111818000000.0,
+     "market_cap": 6727563000000.0,
      "foreign_hold_rate": 27.88,
      "high52": 517000.0,
      "low52": 178300.0
@@ -3501,8 +3501,8 @@
      "price": 303500.0,
      "change": 1000.0,
      "change_rate": 0.33,
-     "volume": 477183.0,
-     "value": 145668274000.0,
+     "volume": 478084.0,
+     "value": 145941720000.0,
      "market_cap": 4452656000000.0,
      "foreign_hold_rate": 6.88,
      "high52": 464000.0,
@@ -3516,8 +3516,8 @@
      "price": 75400.0,
      "change": 2500.0,
      "change_rate": 3.43,
-     "volume": 912892.0,
-     "value": 68667144000.0,
+     "volume": 914108.0,
+     "value": 68758824000.0,
      "market_cap": 10237521000000.0,
      "foreign_hold_rate": 17.73,
      "high52": 190000.0,
@@ -3528,12 +3528,12 @@
      "name": "주성엔지니어링",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 166200.0,
-     "change": 9300.0,
-     "change_rate": 5.93,
-     "volume": 1728666.0,
-     "value": 285225605000.0,
-     "market_cap": 7725162000000.0,
+     "price": 166100.0,
+     "change": 9200.0,
+     "change_rate": 5.86,
+     "volume": 1733290.0,
+     "value": 285993594000.0,
+     "market_cap": 7720514000000.0,
      "foreign_hold_rate": 8.76,
      "high52": 284000.0,
      "low52": 26650.0
@@ -3543,12 +3543,12 @@
      "name": "에코프로비엠",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 95300.0,
-     "change": 3300.0,
-     "change_rate": 3.59,
-     "volume": 461935.0,
-     "value": 43778011000.0,
-     "market_cap": 10266804000000.0,
+     "price": 95200.0,
+     "change": 3200.0,
+     "change_rate": 3.48,
+     "volume": 462413.0,
+     "value": 43823525000.0,
+     "market_cap": 10256031000000.0,
      "foreign_hold_rate": 14.11,
      "high52": 260000.0,
      "low52": 75200.0
@@ -3558,12 +3558,12 @@
      "name": "에이비엘바이오",
      "type": "ST",
      "market": "KOSDAQ",
-     "price": 50300.0,
-     "change": 3550.0,
-     "change_rate": 7.59,
-     "volume": 804882.0,
-     "value": 39454818000.0,
-     "market_cap": 2816169000000.0,
+     "price": 50200.0,
+     "change": 3450.0,
+     "change_rate": 7.38,
+     "volume": 805264.0,
+     "value": 39474017000.0,
+     "market_cap": 2810570000000.0,
      "foreign_hold_rate": 14.29,
      "high52": 257500.0,
      "low52": 32400.0
@@ -3573,12 +3573,12 @@
      "name": "한미약품",
      "type": "ST",
      "market": "KOSPI",
-     "price": 493500.0,
-     "change": 2500.0,
-     "change_rate": 0.51,
-     "volume": 110128.0,
-     "value": 55246000000.0,
-     "market_cap": 6280120000000.0,
+     "price": 494000.0,
+     "change": 3000.0,
+     "change_rate": 0.61,
+     "volume": 110360.0,
+     "value": 55360000000.0,
+     "market_cap": 6286483000000.0,
      "foreign_hold_rate": 10.16,
      "high52": 647000.0,
      "low52": 302000.0
@@ -3591,8 +3591,8 @@
      "price": 305500.0,
      "change": 6000.0,
      "change_rate": 2.0,
-     "volume": 398663.0,
-     "value": 120692000000.0,
+     "volume": 399106.0,
+     "value": 120827000000.0,
      "market_cap": 11437356000000.0,
      "foreign_hold_rate": 38.66,
      "high52": 475000.0,
@@ -3607,18 +3607,18 @@
     "code": "282",
     "name": "전자장비와기기",
     "rank": 1.0,
-    "change_rate": 10.49,
+    "change_rate": 10.31,
     "rising": 90.0,
     "falling": 11.0,
     "unchanged": 2.0,
-    "market_cap": 106586075000000.0,
-    "value": 1700047619000.0,
-    "volume": 29927604.0,
+    "market_cap": 106424632000000.0,
+    "value": 1703168516000.0,
+    "volume": 30071584.0,
     "top": [
      {
       "code": "027040",
       "name": "서울전자통신",
-      "value": 20.65
+      "value": 20.91
      },
      {
       "code": "364950",
@@ -3628,7 +3628,7 @@
      {
       "code": "011070",
       "name": "LG이노텍",
-      "value": 15.79
+      "value": 15.43
      }
     ]
    },
@@ -3636,28 +3636,28 @@
     "code": "330",
     "name": "생명보험",
     "rank": 2.0,
-    "change_rate": 9.62,
+    "change_rate": 9.41,
     "rising": 3.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 57703457000000.0,
-    "value": 163079000000.0,
-    "volume": 2896751.0,
+    "market_cap": 57586949000000.0,
+    "value": 163097000000.0,
+    "volume": 2899108.0,
     "top": [
      {
       "code": "032830",
       "name": "삼성생명",
-      "value": 10.4
+      "value": 10.19
      },
      {
       "code": "088350",
       "name": "한화생명",
-      "value": 2.88
+      "value": 2.75
      },
      {
       "code": "085620",
       "name": "미래에셋생명",
-      "value": 2.08
+      "value": 1.58
      }
     ]
    },
@@ -3665,18 +3665,18 @@
     "code": "306",
     "name": "전기장비",
     "rank": 3.0,
-    "change_rate": 8.84,
+    "change_rate": 8.77,
     "rising": 31.0,
     "falling": 0.0,
     "unchanged": 3.0,
-    "market_cap": 84590362000000.0,
-    "value": 604628648000.0,
-    "volume": 8921694.0,
+    "market_cap": 84535863000000.0,
+    "value": 605696285000.0,
+    "volume": 8955990.0,
     "top": [
      {
       "code": "000500",
       "name": "가온전선",
-      "value": 16.59
+      "value": 16.35
      },
      {
       "code": "062040",
@@ -3686,7 +3686,7 @@
      {
       "code": "298040",
       "name": "효성중공업",
-      "value": 8.99
+      "value": 8.82
      }
     ]
    },
@@ -3694,13 +3694,13 @@
     "code": "278",
     "name": "반도체와반도체장비",
     "rank": 4.0,
-    "change_rate": 8.76,
+    "change_rate": 8.65,
     "rising": 170.0,
     "falling": 2.0,
     "unchanged": 2.0,
-    "market_cap": 2337308323000000.0,
-    "value": 15030480123000.0,
-    "volume": 98323699.0,
+    "market_cap": 2334797494000000.0,
+    "value": 15059041558000.0,
+    "volume": 98565457.0,
     "top": [
      {
       "code": "413300",
@@ -3710,7 +3710,7 @@
      {
       "code": "025560",
       "name": "미래산업",
-      "value": 21.42
+      "value": 22.84
      },
      {
       "code": "092870",
@@ -3720,16 +3720,45 @@
     ]
    },
    {
+    "code": "305",
+    "name": "항공사",
+    "rank": 5.0,
+    "change_rate": 6.69,
+    "rising": 8.0,
+    "falling": 0.0,
+    "unchanged": 1.0,
+    "market_cap": 33348073000000.0,
+    "value": 201817000000.0,
+    "volume": 4502435.0,
+    "top": [
+     {
+      "code": "180640",
+      "name": "한진칼",
+      "value": 9.11
+     },
+     {
+      "code": "272450",
+      "name": "진에어",
+      "value": 5.9
+     },
+     {
+      "code": "091810",
+      "name": "트리니티항공",
+      "value": 5.22
+     }
+    ]
+   },
+   {
     "code": "287",
     "name": "소프트웨어",
-    "rank": 5.0,
-    "change_rate": 6.62,
-    "rising": 60.0,
-    "falling": 8.0,
-    "unchanged": 3.0,
-    "market_cap": 7486675000000.0,
-    "value": 832665468000.0,
-    "volume": 45065169.0,
+    "rank": 6.0,
+    "change_rate": 6.66,
+    "rising": 61.0,
+    "falling": 6.0,
+    "unchanged": 4.0,
+    "market_cap": 7489829000000.0,
+    "value": 834001965000.0,
+    "volume": 45154370.0,
     "top": [
      {
       "code": "356680",
@@ -3739,41 +3768,12 @@
      {
       "code": "158430",
       "name": "아톤",
-      "value": 25.14
+      "value": 24.76
      },
      {
-      "code": "263860",
-      "name": "지니언스",
-      "value": 16.24
-     }
-    ]
-   },
-   {
-    "code": "305",
-    "name": "항공사",
-    "rank": 6.0,
-    "change_rate": 6.59,
-    "rising": 9.0,
-    "falling": 0.0,
-    "unchanged": 0.0,
-    "market_cap": 33320199000000.0,
-    "value": 201610000000.0,
-    "volume": 4496564.0,
-    "top": [
-     {
-      "code": "180640",
-      "name": "한진칼",
-      "value": 8.91
-     },
-     {
-      "code": "091810",
-      "name": "트리니티항공",
-      "value": 7.17
-     },
-     {
-      "code": "272450",
-      "name": "진에어",
-      "value": 5.9
+      "code": "053350",
+      "name": "이니텍",
+      "value": 17.87
      }
     ]
    },
@@ -3781,13 +3781,13 @@
     "code": "321",
     "name": "증권",
     "rank": 7.0,
-    "change_rate": 6.4,
+    "change_rate": 6.37,
     "rising": 38.0,
     "falling": 1.0,
     "unchanged": 0.0,
-    "market_cap": 82352779000000.0,
-    "value": 493879381000.0,
-    "volume": 14355488.0,
+    "market_cap": 82329577000000.0,
+    "value": 494188381000.0,
+    "volume": 14372254.0,
     "top": [
      {
       "code": "006805",
@@ -3797,55 +3797,26 @@
      {
       "code": "00680K",
       "name": "미래에셋증권2우B",
-      "value": 10.49
+      "value": 10.37
      },
      {
-      "code": "071050",
-      "name": "한국금융지주",
-      "value": 10.14
-     }
-    ]
-   },
-   {
-    "code": "307",
-    "name": "전자제품",
-    "rank": 8.0,
-    "change_rate": 6.36,
-    "rising": 11.0,
-    "falling": 4.0,
-    "unchanged": 0.0,
-    "market_cap": 26675848000000.0,
-    "value": 200807991000.0,
-    "volume": 2105692.0,
-    "top": [
-     {
-      "code": "115160",
-      "name": "휴맥스",
-      "value": 13.42
-     },
-     {
-      "code": "078890",
-      "name": "가온그룹",
-      "value": 6.92
-     },
-     {
-      "code": "066570",
-      "name": "LG전자",
-      "value": 6.56
+      "code": "039490",
+      "name": "키움증권",
+      "value": 10.09
      }
     ]
    },
    {
     "code": "313",
     "name": "석유와가스",
-    "rank": 9.0,
-    "change_rate": 6.13,
-    "rising": 16.0,
-    "falling": 2.0,
+    "rank": 8.0,
+    "change_rate": 6.3,
+    "rising": 17.0,
+    "falling": 1.0,
     "unchanged": 0.0,
-    "market_cap": 75503927000000.0,
-    "value": 265698540000.0,
-    "volume": 2250964.0,
+    "market_cap": 75628400000000.0,
+    "value": 266271400000.0,
+    "volume": 2261649.0,
     "top": [
      {
       "code": "034730",
@@ -3853,57 +3824,57 @@
       "value": 9.64
      },
      {
+      "code": "078930",
+      "name": "GS",
+      "value": 8.29
+     },
+     {
       "code": "03473K",
       "name": "SK우",
       "value": 7.98
-     },
-     {
-      "code": "078930",
-      "name": "GS",
-      "value": 7.0
      }
     ]
    },
    {
-    "code": "293",
-    "name": "컴퓨터와주변기기",
-    "rank": 10.0,
-    "change_rate": 5.93,
-    "rising": 15.0,
-    "falling": 3.0,
+    "code": "307",
+    "name": "전자제품",
+    "rank": 9.0,
+    "change_rate": 6.28,
+    "rising": 10.0,
+    "falling": 5.0,
     "unchanged": 0.0,
-    "market_cap": 1206105000000.0,
-    "value": 24741474000.0,
-    "volume": 4349429.0,
+    "market_cap": 26656886000000.0,
+    "value": 200897551000.0,
+    "volume": 2106804.0,
     "top": [
      {
-      "code": "046970",
-      "name": "우리로",
-      "value": 17.15
+      "code": "115160",
+      "name": "휴맥스",
+      "value": 13.16
      },
      {
-      "code": "094940",
-      "name": "푸른로보틱스",
-      "value": 6.72
+      "code": "066570",
+      "name": "LG전자",
+      "value": 6.49
      },
      {
-      "code": "131180",
-      "name": "딜리",
-      "value": 5.96
+      "code": "092600",
+      "name": "앤씨앤",
+      "value": 5.3
      }
     ]
    },
    {
     "code": "292",
     "name": "핸드셋",
-    "rank": 11.0,
-    "change_rate": 5.92,
-    "rising": 53.0,
-    "falling": 2.0,
-    "unchanged": 1.0,
-    "market_cap": 8043711000000.0,
-    "value": 272071009000.0,
-    "volume": 19677725.0,
+    "rank": 10.0,
+    "change_rate": 5.88,
+    "rising": 50.0,
+    "falling": 4.0,
+    "unchanged": 2.0,
+    "market_cap": 8039865000000.0,
+    "value": 272622756000.0,
+    "volume": 19724805.0,
     "top": [
      {
       "code": "049070",
@@ -3918,50 +3889,50 @@
      {
       "code": "060720",
       "name": "KH바텍",
-      "value": 17.77
+      "value": 17.92
      }
     ]
    },
    {
-    "code": "299",
-    "name": "기계",
-    "rank": 12.0,
-    "change_rate": 5.59,
-    "rising": 91.0,
-    "falling": 10.0,
-    "unchanged": 2.0,
-    "market_cap": 80438822000000.0,
-    "value": 1060547973000.0,
-    "volume": 61041561.0,
+    "code": "293",
+    "name": "컴퓨터와주변기기",
+    "rank": 11.0,
+    "change_rate": 5.75,
+    "rising": 15.0,
+    "falling": 3.0,
+    "unchanged": 0.0,
+    "market_cap": 1204025000000.0,
+    "value": 24796970000.0,
+    "volume": 4359001.0,
     "top": [
      {
-      "code": "475400",
-      "name": "씨메스로보틱스",
-      "value": 29.98
+      "code": "046970",
+      "name": "우리로",
+      "value": 16.98
      },
      {
-      "code": "0053F0",
-      "name": "티앤이코리아",
-      "value": 15.5
+      "code": "131180",
+      "name": "딜리",
+      "value": 5.96
      },
      {
-      "code": "160190",
-      "name": "하이젠알앤엠",
-      "value": 12.39
+      "code": "094940",
+      "name": "푸른로보틱스",
+      "value": 5.73
      }
     ]
    },
    {
     "code": "294",
     "name": "통신장비",
-    "rank": 13.0,
-    "change_rate": 5.56,
-    "rising": 45.0,
-    "falling": 6.0,
-    "unchanged": 1.0,
-    "market_cap": 13099396000000.0,
-    "value": 473264073000.0,
-    "volume": 41031833.0,
+    "rank": 12.0,
+    "change_rate": 5.75,
+    "rising": 47.0,
+    "falling": 5.0,
+    "unchanged": 0.0,
+    "market_cap": 13122343000000.0,
+    "value": 477697022000.0,
+    "volume": 42195352.0,
     "top": [
      {
       "code": "456010",
@@ -3976,7 +3947,36 @@
      {
       "code": "056360",
       "name": "코위버",
-      "value": 24.11
+      "value": 22.08
+     }
+    ]
+   },
+   {
+    "code": "299",
+    "name": "기계",
+    "rank": 13.0,
+    "change_rate": 5.55,
+    "rising": 92.0,
+    "falling": 9.0,
+    "unchanged": 2.0,
+    "market_cap": 80409584000000.0,
+    "value": 1062492878000.0,
+    "volume": 61184867.0,
+    "top": [
+     {
+      "code": "475400",
+      "name": "씨메스로보틱스",
+      "value": 29.98
+     },
+     {
+      "code": "0053F0",
+      "name": "티앤이코리아",
+      "value": 16.12
+     },
+     {
+      "code": "129920",
+      "name": "대성하이텍",
+      "value": 11.95
      }
     ]
    },
@@ -3984,18 +3984,18 @@
     "code": "276",
     "name": "복합기업",
     "rank": 14.0,
-    "change_rate": 5.48,
+    "change_rate": 5.33,
     "rising": 24.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 87274616000000.0,
-    "value": 301396067000.0,
-    "volume": 3162896.0,
+    "market_cap": 87152617000000.0,
+    "value": 302098067000.0,
+    "volume": 3173922.0,
     "top": [
      {
       "code": "000150",
       "name": "두산",
-      "value": 13.23
+      "value": 12.7
      },
      {
       "code": "004800",
@@ -4029,31 +4029,21 @@
     ]
    },
    {
-    "code": "295",
-    "name": "에너지장비및서비스",
+    "code": "337",
+    "name": "카드",
     "rank": 16.0,
-    "change_rate": 4.37,
-    "rising": 31.0,
-    "falling": 2.0,
-    "unchanged": 2.0,
-    "market_cap": 15477597000000.0,
-    "value": 153295007000.0,
-    "volume": 9692069.0,
+    "change_rate": 4.31,
+    "rising": 1.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 5045654000000.0,
+    "value": 7416000000.0,
+    "volume": 170835.0,
     "top": [
      {
-      "code": "060900",
-      "name": "에이전트AI",
-      "value": 29.98
-     },
-     {
-      "code": "101970",
-      "name": "우양에이치씨",
-      "value": 14.39
-     },
-     {
-      "code": "336260",
-      "name": "두산퓨얼셀",
-      "value": 8.13
+      "code": "029780",
+      "name": "삼성카드",
+      "value": 4.31
      }
     ]
    },
@@ -4061,13 +4051,13 @@
     "code": "269",
     "name": "디스플레이장비및부품",
     "rank": 17.0,
-    "change_rate": 4.32,
-    "rising": 57.0,
-    "falling": 10.0,
+    "change_rate": 4.3,
+    "rising": 56.0,
+    "falling": 11.0,
     "unchanged": 2.0,
-    "market_cap": 7177771000000.0,
-    "value": 60298775000.0,
-    "volume": 9958403.0,
+    "market_cap": 7175567000000.0,
+    "value": 61205459000.0,
+    "volume": 10280433.0,
     "top": [
      {
       "code": "250930",
@@ -4087,35 +4077,16 @@
     ]
    },
    {
-    "code": "337",
-    "name": "카드",
-    "rank": 18.0,
-    "change_rate": 4.31,
-    "rising": 1.0,
-    "falling": 0.0,
-    "unchanged": 0.0,
-    "market_cap": 5045654000000.0,
-    "value": 7415000000.0,
-    "volume": 170815.0,
-    "top": [
-     {
-      "code": "029780",
-      "name": "삼성카드",
-      "value": 4.31
-     }
-    ]
-   },
-   {
     "code": "279",
     "name": "건설",
-    "rank": 19.0,
-    "change_rate": 4.25,
-    "rising": 57.0,
-    "falling": 12.0,
+    "rank": 18.0,
+    "change_rate": 4.19,
+    "rising": 56.0,
+    "falling": 13.0,
     "unchanged": 1.0,
-    "market_cap": 40629894000000.0,
-    "value": 273548159000.0,
-    "volume": 13136256.0,
+    "market_cap": 40609185000000.0,
+    "value": 274970308000.0,
+    "volume": 13240110.0,
     "top": [
      {
       "code": "056730",
@@ -4125,147 +4096,60 @@
      {
       "code": "317400",
       "name": "자이에스앤디",
-      "value": 14.2
+      "value": 13.56
      },
      {
       "code": "023350",
       "name": "한국종합기술",
-      "value": 10.01
+      "value": 8.52
      }
     ]
    },
    {
-    "code": "288",
-    "name": "건강관리기술",
-    "rank": 20.0,
-    "change_rate": 3.99,
-    "rising": 12.0,
-    "falling": 1.0,
-    "unchanged": 0.0,
-    "market_cap": 3410562000000.0,
-    "value": 53679405000.0,
-    "volume": 4142131.0,
-    "top": [
-     {
-      "code": "394800",
-      "name": "쓰리빌리언",
-      "value": 8.11
-     },
-     {
-      "code": "458870",
-      "name": "씨어스",
-      "value": 6.57
-     },
-     {
-      "code": "380550",
-      "name": "뉴로핏",
-      "value": 5.25
-     }
-    ]
-   },
-   {
-    "code": "326",
-    "name": "항공화물운송과물류",
-    "rank": 21.0,
-    "change_rate": 3.99,
-    "rising": 11.0,
+    "code": "295",
+    "name": "에너지장비및서비스",
+    "rank": 19.0,
+    "change_rate": 4.14,
+    "rising": 31.0,
     "falling": 2.0,
-    "unchanged": 0.0,
-    "market_cap": 18635512000000.0,
-    "value": 53659046000.0,
-    "volume": 811008.0,
-    "top": [
-     {
-      "code": "223220",
-      "name": "로지스몬",
-      "value": 11.32
-     },
-     {
-      "code": "086280",
-      "name": "현대글로비스",
-      "value": 4.44
-     },
-     {
-      "code": "000120",
-      "name": "CJ대한통운",
-      "value": 2.16
-     }
-    ]
-   },
-   {
-    "code": "273",
-    "name": "자동차",
-    "rank": 22.0,
-    "change_rate": 3.81,
-    "rising": 10.0,
-    "falling": 1.0,
-    "unchanged": 0.0,
-    "market_cap": 105419317000000.0,
-    "value": 423074945000.0,
-    "volume": 3616172.0,
-    "top": [
-     {
-      "code": "005380",
-      "name": "현대차",
-      "value": 4.46
-     },
-     {
-      "code": "067990",
-      "name": "도이치모터스",
-      "value": 3.74
-     },
-     {
-      "code": "000040",
-      "name": "다이나맥",
-      "value": 3.5
-     }
-    ]
-   },
-   {
-    "code": "262",
-    "name": "생명과학도구및서비스",
-    "rank": 23.0,
-    "change_rate": 3.67,
-    "rising": 27.0,
-    "falling": 10.0,
     "unchanged": 2.0,
-    "market_cap": 7787025000000.0,
-    "value": 88098415000.0,
-    "volume": 8735117.0,
+    "market_cap": 15444712000000.0,
+    "value": 153924166000.0,
+    "volume": 9725813.0,
     "top": [
      {
-      "code": "354200",
-      "name": "엔젠바이오",
-      "value": 20.27
+      "code": "060900",
+      "name": "에이전트AI",
+      "value": 29.98
      },
      {
-      "code": "340450",
-      "name": "지씨지놈",
-      "value": 10.51
+      "code": "046120",
+      "name": "오르비텍",
+      "value": 7.59
      },
      {
-      "code": "068330",
-      "name": "일신바이오",
-      "value": 8.92
+      "code": "336260",
+      "name": "두산퓨얼셀",
+      "value": 7.54
      }
     ]
    },
    {
     "code": "314",
     "name": "출판",
-    "rank": 24.0,
-    "change_rate": 3.52,
-    "rising": 6.0,
-    "falling": 1.0,
+    "rank": 20.0,
+    "change_rate": 4.07,
+    "rising": 7.0,
+    "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 463223000000.0,
-    "value": 518722000.0,
-    "volume": 225496.0,
+    "market_cap": 465601000000.0,
+    "value": 523288000.0,
+    "volume": 226115.0,
     "top": [
      {
       "code": "016880",
       "name": "웅진",
-      "value": 5.28
+      "value": 7.07
      },
      {
       "code": "263720",
@@ -4280,16 +4164,132 @@
     ]
    },
    {
+    "code": "288",
+    "name": "건강관리기술",
+    "rank": 21.0,
+    "change_rate": 3.92,
+    "rising": 12.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 3408473000000.0,
+    "value": 53787633000.0,
+    "volume": 4151174.0,
+    "top": [
+     {
+      "code": "394800",
+      "name": "쓰리빌리언",
+      "value": 7.98
+     },
+     {
+      "code": "458870",
+      "name": "씨어스",
+      "value": 6.57
+     },
+     {
+      "code": "380550",
+      "name": "뉴로핏",
+      "value": 5.41
+     }
+    ]
+   },
+   {
+    "code": "262",
+    "name": "생명과학도구및서비스",
+    "rank": 22.0,
+    "change_rate": 3.84,
+    "rising": 28.0,
+    "falling": 9.0,
+    "unchanged": 2.0,
+    "market_cap": 7800539000000.0,
+    "value": 88175531000.0,
+    "volume": 8747859.0,
+    "top": [
+     {
+      "code": "354200",
+      "name": "엔젠바이오",
+      "value": 20.27
+     },
+     {
+      "code": "340450",
+      "name": "지씨지놈",
+      "value": 11.2
+     },
+     {
+      "code": "068330",
+      "name": "일신바이오",
+      "value": 8.92
+     }
+    ]
+   },
+   {
+    "code": "273",
+    "name": "자동차",
+    "rank": 23.0,
+    "change_rate": 3.78,
+    "rising": 10.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 105389852000000.0,
+    "value": 423383968000.0,
+    "volume": 3619855.0,
+    "top": [
+     {
+      "code": "005380",
+      "name": "현대차",
+      "value": 4.28
+     },
+     {
+      "code": "000040",
+      "name": "다이나맥",
+      "value": 3.5
+     },
+     {
+      "code": "000270",
+      "name": "기아",
+      "value": 3.48
+     }
+    ]
+   },
+   {
+    "code": "326",
+    "name": "항공화물운송과물류",
+    "rank": 24.0,
+    "change_rate": 3.58,
+    "rising": 11.0,
+    "falling": 2.0,
+    "unchanged": 0.0,
+    "market_cap": 18562243000000.0,
+    "value": 54032064000.0,
+    "volume": 813206.0,
+    "top": [
+     {
+      "code": "223220",
+      "name": "로지스몬",
+      "value": 11.32
+     },
+     {
+      "code": "086280",
+      "name": "현대글로비스",
+      "value": 3.95
+     },
+     {
+      "code": "033290",
+      "name": "로젠",
+      "value": 2.48
+     }
+    ]
+   },
+   {
     "code": "270",
     "name": "자동차부품",
     "rank": 25.0,
-    "change_rate": 3.5,
-    "rising": 124.0,
-    "falling": 20.0,
+    "change_rate": 3.52,
+    "rising": 127.0,
+    "falling": 17.0,
     "unchanged": 1.0,
-    "market_cap": 70153240000000.0,
-    "value": 541245808000.0,
-    "volume": 38680631.0,
+    "market_cap": 70163758000000.0,
+    "value": 541683010000.0,
+    "volume": 38734689.0,
     "top": [
      {
       "code": "001380",
@@ -4299,12 +4299,12 @@
      {
       "code": "437730",
       "name": "삼현",
-      "value": 14.21
+      "value": 14.55
      },
      {
       "code": "0015S0",
       "name": "페스카로",
-      "value": 12.54
+      "value": 12.04
      }
     ]
    },
@@ -4316,9 +4316,9 @@
     "rising": 10.0,
     "falling": 0.0,
     "unchanged": 2.0,
-    "market_cap": 46715712000000.0,
-    "value": 201580870000.0,
-    "volume": 2571555.0,
+    "market_cap": 46716495000000.0,
+    "value": 201587870000.0,
+    "volume": 2572890.0,
     "top": [
      {
       "code": "000810",
@@ -4341,13 +4341,13 @@
     "code": "308",
     "name": "인터넷과카탈로그소매",
     "rank": 27.0,
-    "change_rate": 3.34,
+    "change_rate": 3.36,
     "rising": 5.0,
     "falling": 1.0,
     "unchanged": 0.0,
-    "market_cap": 2643852000000.0,
-    "value": 24010515000.0,
-    "volume": 985358.0,
+    "market_cap": 2644444000000.0,
+    "value": 24065035000.0,
+    "volume": 987157.0,
     "top": [
      {
       "code": "362320",
@@ -4362,7 +4362,7 @@
      {
       "code": "035080",
       "name": "그래디언트",
-      "value": 2.25
+      "value": 2.67
      }
     ]
    },
@@ -4370,13 +4370,13 @@
     "code": "291",
     "name": "조선",
     "rank": 28.0,
-    "change_rate": 3.28,
+    "change_rate": 3.27,
     "rising": 29.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 98437250000000.0,
-    "value": 332475966000.0,
-    "volume": 10432752.0,
+    "market_cap": 98423554000000.0,
+    "value": 332793865000.0,
+    "volume": 10462075.0,
     "top": [
      {
       "code": "103230",
@@ -4386,12 +4386,12 @@
      {
       "code": "099410",
       "name": "동방선기",
-      "value": 21.56
+      "value": 23.64
      },
      {
       "code": "217590",
       "name": "티엠씨",
-      "value": 8.2
+      "value": 8.08
      }
     ]
    },
@@ -4399,23 +4399,23 @@
     "code": "284",
     "name": "우주항공과국방",
     "rank": 29.0,
-    "change_rate": 3.2,
+    "change_rate": 3.15,
     "rising": 33.0,
     "falling": 4.0,
     "unchanged": 0.0,
-    "market_cap": 80967990000000.0,
-    "value": 500544885000.0,
-    "volume": 22425658.0,
+    "market_cap": 80932845000000.0,
+    "value": 501244726000.0,
+    "volume": 22477462.0,
     "top": [
-     {
-      "code": "474610",
-      "name": "RF시스템즈",
-      "value": 10.17
-     },
      {
       "code": "005870",
       "name": "휴니드",
-      "value": 9.45
+      "value": 10.27
+     },
+     {
+      "code": "474610",
+      "name": "RF시스템즈",
+      "value": 9.75
      },
      {
       "code": "095270",
@@ -4428,28 +4428,28 @@
     "code": "267",
     "name": "IT서비스",
     "rank": 30.0,
-    "change_rate": 2.99,
-    "rising": 100.0,
-    "falling": 15.0,
-    "unchanged": 3.0,
-    "market_cap": 56294107000000.0,
-    "value": 373827039000.0,
-    "volume": 30934249.0,
+    "change_rate": 3.0,
+    "rising": 99.0,
+    "falling": 17.0,
+    "unchanged": 2.0,
+    "market_cap": 56301181000000.0,
+    "value": 376629452000.0,
+    "volume": 31128687.0,
     "top": [
      {
       "code": "115500",
       "name": "케이씨에스",
-      "value": 15.94
+      "value": 16.06
      },
      {
       "code": "488280",
       "name": "에스투더블유",
-      "value": 15.74
+      "value": 15.96
      },
      {
-      "code": "0158S0",
-      "name": "엘리스",
-      "value": 15.36
+      "code": "121060",
+      "name": "유니포인트",
+      "value": 14.69
      }
     ]
    },
@@ -4457,13 +4457,13 @@
     "code": "272",
     "name": "화학",
     "rank": 31.0,
-    "change_rate": 2.81,
+    "change_rate": 2.83,
     "rising": 91.0,
-    "falling": 25.0,
-    "unchanged": 5.0,
-    "market_cap": 83676460000000.0,
-    "value": 389349887000.0,
-    "volume": 16491744.0,
+    "falling": 24.0,
+    "unchanged": 6.0,
+    "market_cap": 83696755000000.0,
+    "value": 389882736000.0,
+    "volume": 16528917.0,
     "top": [
      {
       "code": "196700",
@@ -4486,18 +4486,18 @@
     "code": "283",
     "name": "전기제품",
     "rank": 32.0,
-    "change_rate": 2.78,
+    "change_rate": 2.77,
     "rising": 53.0,
     "falling": 9.0,
     "unchanged": 1.0,
-    "market_cap": 144262011000000.0,
-    "value": 682233754000.0,
-    "volume": 14753323.0,
+    "market_cap": 144251968000000.0,
+    "value": 682957655000.0,
+    "volume": 14784549.0,
     "top": [
      {
       "code": "382900",
       "name": "범한퓨얼셀",
-      "value": 28.57
+      "value": 28.16
      },
      {
       "code": "240600",
@@ -4505,9 +4505,9 @@
       "value": 15.38
      },
      {
-      "code": "014910",
-      "name": "성문전자",
-      "value": 8.09
+      "code": "413390",
+      "name": "엠오티",
+      "value": 7.91
      }
     ]
    },
@@ -4516,12 +4516,12 @@
     "name": "건축자재",
     "rank": 33.0,
     "change_rate": 2.64,
-    "rising": 41.0,
+    "rising": 40.0,
     "falling": 9.0,
-    "unchanged": 0.0,
-    "market_cap": 9731237000000.0,
-    "value": 31504214000.0,
-    "volume": 7269317.0,
+    "unchanged": 1.0,
+    "market_cap": 9731245000000.0,
+    "value": 31599917000.0,
+    "volume": 7295461.0,
     "top": [
      {
       "code": "025750",
@@ -4544,23 +4544,23 @@
     "code": "286",
     "name": "생물공학",
     "rank": 34.0,
-    "change_rate": 2.61,
+    "change_rate": 2.56,
     "rising": 37.0,
-    "falling": 17.0,
-    "unchanged": 3.0,
-    "market_cap": 36250578000000.0,
-    "value": 322004040000.0,
-    "volume": 12938461.0,
+    "falling": 18.0,
+    "unchanged": 2.0,
+    "market_cap": 36232487000000.0,
+    "value": 322449865000.0,
+    "volume": 12965271.0,
     "top": [
      {
       "code": "166480",
       "name": "코아스템켐온",
-      "value": 25.22
+      "value": 23.13
      },
      {
       "code": "199800",
       "name": "툴젠",
-      "value": 16.19
+      "value": 15.71
      },
      {
       "code": "388610",
@@ -4574,9 +4574,9 @@
     "name": "기타",
     "rank": 35.0,
     "change_rate": 2.53,
-    "rising": 1036.0,
-    "falling": 464.0,
-    "unchanged": 52.0,
+    "rising": 1038.0,
+    "falling": 465.0,
+    "unchanged": 49.0,
     "market_cap": 420493926000000.0,
     "value": 14638923000000.0,
     "volume": 8078536736.0,
@@ -4599,31 +4599,21 @@
     ]
    },
    {
-    "code": "322",
-    "name": "비철금속",
+    "code": "339",
+    "name": "다각화된소비자서비스",
     "rank": 36.0,
     "change_rate": 2.38,
-    "rising": 33.0,
-    "falling": 4.0,
-    "unchanged": 1.0,
-    "market_cap": 23709912000000.0,
-    "value": 47098142000.0,
-    "volume": 4223100.0,
+    "rising": 1.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 67566000000.0,
+    "value": 30369000.0,
+    "volume": 4522.0,
     "top": [
      {
-      "code": "054410",
-      "name": "케이피티유",
-      "value": 12.72
-     },
-     {
-      "code": "006110",
-      "name": "삼아알미늄",
-      "value": 9.51
-     },
-     {
-      "code": "900250",
-      "name": "크리스탈신소재",
-      "value": 8.43
+      "code": "080010",
+      "name": "이상네트웍스",
+      "value": 2.38
      }
     ]
    },
@@ -4650,13 +4640,13 @@
     "code": "316",
     "name": "건강관리업체및서비스",
     "rank": 38.0,
-    "change_rate": 2.31,
-    "rising": 25.0,
-    "falling": 5.0,
+    "change_rate": 2.33,
+    "rising": 26.0,
+    "falling": 4.0,
     "unchanged": 1.0,
-    "market_cap": 4693682000000.0,
-    "value": 14136018000.0,
-    "volume": 2959966.0,
+    "market_cap": 4694600000000.0,
+    "value": 14145379000.0,
+    "volume": 2961763.0,
     "top": [
      {
       "code": "353190",
@@ -4671,7 +4661,7 @@
      {
       "code": "246960",
       "name": "SCL사이언스",
-      "value": 7.25
+      "value": 6.76
      }
     ]
    },
@@ -4679,18 +4669,18 @@
     "code": "325",
     "name": "전기유틸리티",
     "rank": 39.0,
-    "change_rate": 2.29,
+    "change_rate": 2.32,
     "rising": 5.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 21704906000000.0,
-    "value": 61754922000.0,
-    "volume": 2115704.0,
+    "market_cap": 21710978000000.0,
+    "value": 61810922000.0,
+    "volume": 2116872.0,
     "top": [
      {
       "code": "052690",
       "name": "한전기술",
-      "value": 5.18
+      "value": 5.34
      },
      {
       "code": "130660",
@@ -4705,31 +4695,31 @@
     ]
    },
    {
-    "code": "302",
-    "name": "식품과기본식료품소매",
+    "code": "322",
+    "name": "비철금속",
     "rank": 40.0,
-    "change_rate": 2.1,
-    "rising": 7.0,
-    "falling": 0.0,
-    "unchanged": 0.0,
-    "market_cap": 573273000000.0,
-    "value": 356612000.0,
-    "volume": 74529.0,
+    "change_rate": 2.22,
+    "rising": 34.0,
+    "falling": 3.0,
+    "unchanged": 1.0,
+    "market_cap": 23671605000000.0,
+    "value": 47247810000.0,
+    "volume": 4233131.0,
     "top": [
      {
-      "code": "289170",
-      "name": "바이오텐",
-      "value": 12.2
+      "code": "054410",
+      "name": "케이피티유",
+      "value": 12.72
      },
      {
-      "code": "250000",
-      "name": "보라티알",
-      "value": 5.79
+      "code": "006110",
+      "name": "삼아알미늄",
+      "value": 9.63
      },
      {
-      "code": "223310",
-      "name": "한국첨단솔루션",
-      "value": 3.45
+      "code": "900250",
+      "name": "크리스탈신소재",
+      "value": 8.43
      }
     ]
    }
@@ -4739,13 +4729,13 @@
     "code": "566",
     "name": "딥페이크(deepfake)",
     "rank": 1.0,
-    "change_rate": 12.4,
+    "change_rate": 12.28,
     "rising": 12.0,
-    "falling": 2.0,
-    "unchanged": 0.0,
-    "market_cap": 1292695000000.0,
-    "value": 175723582000.0,
-    "volume": 22791122.0,
+    "falling": 1.0,
+    "unchanged": 1.0,
+    "market_cap": 1291589000000.0,
+    "value": 176246427000.0,
+    "volume": 22929963.0,
     "top": [
      {
       "code": "456010",
@@ -4753,14 +4743,14 @@
       "value": 29.97
      },
      {
-      "code": "355390",
-      "name": "크라우드웍스",
-      "value": 12.11
-     },
-     {
       "code": "042510",
       "name": "라온시큐어",
-      "value": 12.08
+      "value": 11.29
+     },
+     {
+      "code": "355390",
+      "name": "크라우드웍스",
+      "value": 10.0
      }
     ]
    },
@@ -4768,23 +4758,23 @@
     "code": "41",
     "name": "카메라모듈/부품",
     "rank": 2.0,
-    "change_rate": 11.86,
-    "rising": 27.0,
-    "falling": 0.0,
+    "change_rate": 11.62,
+    "rising": 25.0,
+    "falling": 2.0,
     "unchanged": 0.0,
-    "market_cap": 78690169000000.0,
-    "value": 1254957289000.0,
-    "volume": 6490755.0,
+    "market_cap": 78515740000000.0,
+    "value": 1256366552000.0,
+    "volume": 6520070.0,
     "top": [
-     {
-      "code": "011070",
-      "name": "LG이노텍",
-      "value": 15.79
-     },
      {
       "code": "033240",
       "name": "자화전자",
       "value": 15.71
+     },
+     {
+      "code": "011070",
+      "name": "LG이노텍",
+      "value": 15.43
      },
      {
       "code": "087600",
@@ -4797,28 +4787,28 @@
     "code": "405",
     "name": "MLCC(적층세라믹콘덴서)",
     "rank": 3.0,
-    "change_rate": 11.51,
+    "change_rate": 11.28,
     "rising": 10.0,
     "falling": 1.0,
     "unchanged": 0.0,
-    "market_cap": 72928954000000.0,
-    "value": 1144940296000.0,
-    "volume": 2907308.0,
+    "market_cap": 72771946000000.0,
+    "value": 1146183755000.0,
+    "volume": 2915699.0,
     "top": [
      {
       "code": "078600",
       "name": "대주전자재료",
-      "value": 11.97
+      "value": 12.18
      },
      {
       "code": "009150",
       "name": "삼성전기",
-      "value": 11.69
+      "value": 11.45
      },
      {
       "code": "005070",
       "name": "코스모신소재",
-      "value": 7.82
+      "value": 7.22
      }
     ]
    },
@@ -4826,28 +4816,28 @@
     "code": "608",
     "name": "반도체 기판(FC-BGA/PCB/MLB 등)",
     "rank": 4.0,
-    "change_rate": 11.24,
+    "change_rate": 11.05,
     "rising": 14.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 97229058000000.0,
-    "value": 1617986628000.0,
-    "volume": 9367182.0,
+    "market_cap": 97065687000000.0,
+    "value": 1620275301000.0,
+    "volume": 9387364.0,
     "top": [
      {
       "code": "011070",
       "name": "LG이노텍",
-      "value": 15.79
+      "value": 15.43
      },
      {
       "code": "064290",
       "name": "인텍플러스",
-      "value": 12.31
+      "value": 12.86
      },
      {
       "code": "009150",
       "name": "삼성전기",
-      "value": 11.69
+      "value": 11.45
      }
     ]
    },
@@ -4855,28 +4845,28 @@
     "code": "557",
     "name": "유리 기판",
     "rank": 5.0,
-    "change_rate": 10.95,
+    "change_rate": 10.73,
     "rising": 21.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 78072405000000.0,
-    "value": 1112237564000.0,
-    "volume": 3538971.0,
+    "market_cap": 77919492000000.0,
+    "value": 1113404774000.0,
+    "volume": 3551160.0,
     "top": [
      {
       "code": "009150",
       "name": "삼성전기",
-      "value": 11.69
+      "value": 11.45
      },
      {
       "code": "420770",
       "name": "기가비스",
-      "value": 9.67
+      "value": 9.8
      },
      {
-      "code": "469750",
-      "name": "아이비젼웍스",
-      "value": 7.05
+      "code": "452450",
+      "name": "피아이이",
+      "value": 7.26
      }
     ]
    },
@@ -4884,27 +4874,27 @@
     "code": "178",
     "name": "전선",
     "rank": 6.0,
-    "change_rate": 10.51,
+    "change_rate": 10.42,
     "rising": 8.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 22717019000000.0,
-    "value": 130270800000.0,
-    "volume": 4237001.0,
+    "market_cap": 22698612000000.0,
+    "value": 130596847000.0,
+    "volume": 4253389.0,
     "top": [
      {
       "code": "000500",
       "name": "가온전선",
-      "value": 16.59
+      "value": 16.35
      },
      {
       "code": "006260",
       "name": "LS",
-      "value": 8.72
+      "value": 8.78
      },
      {
-      "code": "103590",
-      "name": "일진전기",
+      "code": "229640",
+      "name": "LS에코에너지",
       "value": 8.38
      }
     ]
@@ -4913,18 +4903,18 @@
     "code": "287",
     "name": "PCB(FPCB 등)",
     "rank": 7.0,
-    "change_rate": 10.51,
+    "change_rate": 10.33,
     "rising": 28.0,
     "falling": 1.0,
     "unchanged": 1.0,
-    "market_cap": 93612744000000.0,
-    "value": 1479289985000.0,
-    "volume": 11052199.0,
+    "market_cap": 93463607000000.0,
+    "value": 1481471706000.0,
+    "volume": 11072656.0,
     "top": [
      {
       "code": "009150",
       "name": "삼성전기",
-      "value": 11.69
+      "value": 11.45
      },
      {
       "code": "007660",
@@ -4942,13 +4932,13 @@
     "code": "400",
     "name": "조림사업",
     "rank": 8.0,
-    "change_rate": 9.58,
+    "change_rate": 9.57,
     "rising": 11.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 38416453000000.0,
-    "value": 140456492000.0,
-    "volume": 1579553.0,
+    "market_cap": 38412610000000.0,
+    "value": 140464346000.0,
+    "volume": 1580486.0,
     "top": [
      {
       "code": "025750",
@@ -4956,14 +4946,14 @@
       "value": 15.8
      },
      {
-      "code": "008250",
-      "name": "이건산업",
-      "value": 9.73
-     },
-     {
       "code": "034730",
       "name": "SK",
       "value": 9.64
+     },
+     {
+      "code": "002820",
+      "name": "SUN&L",
+      "value": 9.31
      }
     ]
    },
@@ -4971,28 +4961,28 @@
     "code": "283",
     "name": "생명보험",
     "rank": 9.0,
-    "change_rate": 9.3,
+    "change_rate": 9.09,
     "rising": 4.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 59797601000000.0,
-    "value": 166802000000.0,
-    "volume": 3211105.0,
+    "market_cap": 59681093000000.0,
+    "value": 166815000000.0,
+    "volume": 3213443.0,
     "top": [
      {
       "code": "032830",
       "name": "삼성생명",
-      "value": 10.4
+      "value": 10.19
      },
      {
       "code": "088350",
       "name": "한화생명",
-      "value": 2.88
+      "value": 2.75
      },
      {
       "code": "085620",
       "name": "미래에셋생명",
-      "value": 2.08
+      "value": 1.58
      }
     ]
    },
@@ -5000,13 +4990,13 @@
     "code": "614",
     "name": "S7(삼성전자/SK하이닉스 등)",
     "rank": 10.0,
-    "change_rate": 8.93,
+    "change_rate": 8.81,
     "rising": 7.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 2383124508000000.0,
-    "value": 14454613000000.0,
-    "volume": 37188147.0,
+    "market_cap": 2380375287000000.0,
+    "value": 14479438000000.0,
+    "volume": 37243670.0,
     "top": [
      {
       "code": "402340",
@@ -5021,7 +5011,7 @@
      {
       "code": "009150",
       "name": "삼성전기",
-      "value": 11.69
+      "value": 11.45
      }
     ]
    },
@@ -5029,13 +5019,13 @@
     "code": "545",
     "name": "온디바이스 AI",
     "rank": 11.0,
-    "change_rate": 8.87,
+    "change_rate": 8.75,
     "rising": 24.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 2083146855000000.0,
-    "value": 13065649767000.0,
-    "volume": 37244005.0,
+    "market_cap": 2080669708000000.0,
+    "value": 13089643280000.0,
+    "volume": 37313779.0,
     "top": [
      {
       "code": "000660",
@@ -5045,7 +5035,7 @@
      {
       "code": "009150",
       "name": "삼성전기",
-      "value": 11.69
+      "value": 11.45
      },
      {
       "code": "353200",
@@ -5058,13 +5048,13 @@
     "code": "547",
     "name": "CXL(컴퓨트익스프레스링크)",
     "rank": 12.0,
-    "change_rate": 8.82,
+    "change_rate": 8.7,
     "rising": 12.0,
     "falling": 1.0,
     "unchanged": 0.0,
-    "market_cap": 1998823418000000.0,
-    "value": 11810330419000.0,
-    "volume": 33732407.0,
+    "market_cap": 1996475551000000.0,
+    "value": 11832564174000.0,
+    "volume": 33785490.0,
     "top": [
      {
       "code": "092870",
@@ -5074,7 +5064,7 @@
      {
       "code": "440110",
       "name": "파두",
-      "value": 17.44
+      "value": 17.27
      },
      {
       "code": "000660",
@@ -5087,13 +5077,13 @@
     "code": "155",
     "name": "반도체 대표주(생산)",
     "rank": 13.0,
-    "change_rate": 8.81,
+    "change_rate": 8.68,
     "rising": 3.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 1995168027000000.0,
-    "value": 11642889000000.0,
-    "volume": 28643880.0,
+    "market_cap": 1992820814000000.0,
+    "value": 11664729000000.0,
+    "volume": 28687940.0,
     "top": [
      {
       "code": "000660",
@@ -5103,12 +5093,12 @@
      {
       "code": "005930",
       "name": "삼성전자",
-      "value": 6.53
+      "value": 6.31
      },
      {
       "code": "000990",
       "name": "DB하이텍",
-      "value": 6.37
+      "value": 6.09
      }
     ]
    },
@@ -5116,18 +5106,18 @@
     "code": "533",
     "name": "전력반도체",
     "rank": 14.0,
-    "change_rate": 8.8,
+    "change_rate": 8.68,
     "rising": 18.0,
     "falling": 1.0,
     "unchanged": 0.0,
-    "market_cap": 1998456652000000.0,
-    "value": 11677236395000.0,
-    "volume": 30782230.0,
+    "market_cap": 1996110469000000.0,
+    "value": 11699123436000.0,
+    "volume": 30830614.0,
     "top": [
      {
       "code": "039440",
       "name": "에스티아이",
-      "value": 13.45
+      "value": 13.19
      },
      {
       "code": "000660",
@@ -5145,13 +5135,13 @@
     "code": "599",
     "name": "소캠(SOCAMM)",
     "rank": 15.0,
-    "change_rate": 8.8,
+    "change_rate": 8.68,
     "rising": 11.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 2007463790000000.0,
-    "value": 11934087822000.0,
-    "volume": 32781224.0,
+    "market_cap": 2005116753000000.0,
+    "value": 11956764776000.0,
+    "volume": 32836423.0,
     "top": [
      {
       "code": "000660",
@@ -5159,14 +5149,14 @@
       "value": 11.71
      },
      {
-      "code": "425420",
-      "name": "티에프이",
-      "value": 10.17
-     },
-     {
       "code": "353200",
       "name": "대덕전자",
       "value": 10.15
+     },
+     {
+      "code": "425420",
+      "name": "티에프이",
+      "value": 9.98
      }
     ]
    },
@@ -5174,23 +5164,23 @@
     "code": "388",
     "name": "아이폰",
     "rank": 16.0,
-    "change_rate": 8.77,
-    "rising": 20.0,
-    "falling": 0.0,
+    "change_rate": 8.65,
+    "rising": 19.0,
+    "falling": 1.0,
     "unchanged": 0.0,
-    "market_cap": 2128979558000000.0,
-    "value": 13177976364000.0,
-    "volume": 34897341.0,
+    "market_cap": 2126501202000000.0,
+    "value": 13201072753000.0,
+    "volume": 34950409.0,
     "top": [
      {
       "code": "011070",
       "name": "LG이노텍",
-      "value": 15.79
+      "value": 15.43
      },
      {
       "code": "192440",
       "name": "슈피겐코리아",
-      "value": 14.65
+      "value": 14.17
      },
      {
       "code": "000660",
@@ -5203,27 +5193,27 @@
     "code": "536",
     "name": "HBM(고대역폭메모리)",
     "rank": 17.0,
-    "change_rate": 8.76,
+    "change_rate": 8.64,
     "rising": 35.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 2030839219000000.0,
-    "value": 11981870500000.0,
-    "volume": 36840732.0,
+    "market_cap": 2028455549000000.0,
+    "value": 12004583147000.0,
+    "volume": 36908150.0,
     "top": [
      {
-      "code": "039440",
-      "name": "에스티아이",
-      "value": 13.45
+      "code": "412350",
+      "name": "레이저쎌",
+      "value": 13.89
      },
      {
       "code": "086390",
       "name": "유니테스트",
-      "value": 13.37
+      "value": 13.68
      },
      {
-      "code": "412350",
-      "name": "레이저쎌",
+      "code": "039440",
+      "name": "에스티아이",
       "value": 13.19
      }
     ]
@@ -5232,13 +5222,13 @@
     "code": "307",
     "name": "시스템반도체",
     "rank": 18.0,
-    "change_rate": 8.75,
+    "change_rate": 8.63,
     "rising": 58.0,
     "falling": 1.0,
     "unchanged": 0.0,
-    "market_cap": 2035596413000000.0,
-    "value": 12135180150000.0,
-    "volume": 49435995.0,
+    "market_cap": 2033213661000000.0,
+    "value": 12158214659000.0,
+    "volume": 49529311.0,
     "top": [
      {
       "code": "456010",
@@ -5248,7 +5238,7 @@
      {
       "code": "440110",
       "name": "파두",
-      "value": 17.44
+      "value": 17.27
      },
      {
       "code": "131970",
@@ -5261,13 +5251,13 @@
     "code": "173",
     "name": "IT 대표주",
     "rank": 19.0,
-    "change_rate": 8.64,
+    "change_rate": 8.52,
     "rising": 6.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 2074460128000000.0,
-    "value": 12183238000000.0,
-    "volume": 33216567.0,
+    "market_cap": 2072105328000000.0,
+    "value": 12205190000000.0,
+    "volume": 33263129.0,
     "top": [
      {
       "code": "000660",
@@ -5277,12 +5267,12 @@
      {
       "code": "066570",
       "name": "LG전자",
-      "value": 6.56
+      "value": 6.49
      },
      {
       "code": "005930",
       "name": "삼성전자",
-      "value": 6.53
+      "value": 6.31
      }
     ]
    },
@@ -5290,23 +5280,23 @@
     "code": "362",
     "name": "자율주행차",
     "rank": 20.0,
-    "change_rate": 8.42,
-    "rising": 54.0,
-    "falling": 4.0,
+    "change_rate": 8.31,
+    "rising": 52.0,
+    "falling": 6.0,
     "unchanged": 1.0,
-    "market_cap": 2293165397000000.0,
-    "value": 14108879523000.0,
-    "volume": 48237221.0,
+    "market_cap": 2290595949000000.0,
+    "value": 14132890716000.0,
+    "volume": 48307414.0,
     "top": [
      {
       "code": "011070",
       "name": "LG이노텍",
-      "value": 15.79
+      "value": 15.43
      },
      {
       "code": "437730",
       "name": "삼현",
-      "value": 14.21
+      "value": 14.55
      },
      {
       "code": "000660",
@@ -5320,18 +5310,13 @@
     "name": "모바일콘텐츠(스마트폰/태블릿PC)",
     "rank": 21.0,
     "change_rate": 8.27,
-    "rising": 28.0,
+    "rising": 27.0,
     "falling": 4.0,
-    "unchanged": 0.0,
-    "market_cap": 156073331000000.0,
-    "value": 896110225000.0,
-    "volume": 7946832.0,
+    "unchanged": 1.0,
+    "market_cap": 156057822000000.0,
+    "value": 896891754000.0,
+    "volume": 7962033.0,
     "top": [
-     {
-      "code": "104200",
-      "name": "NHN벅스",
-      "value": 15.92
-     },
      {
       "code": "417180",
       "name": "핑거스토리",
@@ -5341,6 +5326,11 @@
       "code": "402340",
       "name": "SK스퀘어",
       "value": 12.37
+     },
+     {
+      "code": "057680",
+      "name": "티사이언티픽",
+      "value": 9.44
      }
     ]
    },
@@ -5348,18 +5338,18 @@
     "code": "567",
     "name": "밸류업(24년 기업가치 제고계획 발표)",
     "rank": 22.0,
-    "change_rate": 7.68,
+    "change_rate": 7.67,
     "rising": 72.0,
-    "falling": 19.0,
-    "unchanged": 0.0,
-    "market_cap": 1822386084000000.0,
-    "value": 11738932760000.0,
-    "volume": 56016233.0,
+    "falling": 18.0,
+    "unchanged": 1.0,
+    "market_cap": 1822358800000000.0,
+    "value": 11757920814000.0,
+    "volume": 56076527.0,
     "top": [
      {
       "code": "011070",
       "name": "LG이노텍",
-      "value": 15.79
+      "value": 15.43
      },
      {
       "code": "402340",
@@ -5377,110 +5367,52 @@
     "code": "123",
     "name": "전력설비",
     "rank": 23.0,
-    "change_rate": 7.57,
+    "change_rate": 7.48,
     "rising": 33.0,
     "falling": 0.0,
     "unchanged": 1.0,
-    "market_cap": 131668921000000.0,
-    "value": 756063338000.0,
-    "volume": 13403177.0,
+    "market_cap": 131560896000000.0,
+    "value": 757563184000.0,
+    "volume": 13448763.0,
     "top": [
      {
       "code": "000500",
       "name": "가온전선",
-      "value": 16.59
+      "value": 16.35
      },
      {
       "code": "062040",
       "name": "산일전기",
-      "value": 10.72
+      "value": 10.82
      },
      {
-      "code": "054220",
-      "name": "비츠로시스",
-      "value": 9.15
-     }
-    ]
-   },
-   {
-    "code": "213",
-    "name": "해저터널(지하화/지하도로 등)",
-    "rank": 24.0,
-    "change_rate": 7.46,
-    "rising": 8.0,
-    "falling": 1.0,
-    "unchanged": 0.0,
-    "market_cap": 7637426000000.0,
-    "value": 28323006000.0,
-    "volume": 861237.0,
-    "top": [
-     {
-      "code": "011390",
-      "name": "부산산업",
-      "value": 11.43
-     },
-     {
-      "code": "006260",
-      "name": "LS",
-      "value": 8.72
-     },
-     {
-      "code": "017510",
-      "name": "세명전기",
-      "value": 4.87
-     }
-    ]
-   },
-   {
-    "code": "151",
-    "name": "증권",
-    "rank": 25.0,
-    "change_rate": 7.45,
-    "rising": 21.0,
-    "falling": 0.0,
-    "unchanged": 0.0,
-    "market_cap": 54849474000000.0,
-    "value": 430835465000.0,
-    "volume": 13023647.0,
-    "top": [
-     {
-      "code": "071050",
-      "name": "한국금융지주",
-      "value": 10.14
-     },
-     {
-      "code": "039490",
-      "name": "키움증권",
-      "value": 9.87
-     },
-     {
-      "code": "016360",
-      "name": "삼성증권",
-      "value": 9.5
+      "code": "298040",
+      "name": "효성중공업",
+      "value": 8.82
      }
     ]
    },
    {
     "code": "537",
     "name": "초전도체",
-    "rank": 26.0,
-    "change_rate": 7.41,
+    "rank": 24.0,
+    "change_rate": 7.47,
     "rising": 13.0,
     "falling": 2.0,
     "unchanged": 0.0,
-    "market_cap": 22461703000000.0,
-    "value": 129526825000.0,
-    "volume": 2547719.0,
+    "market_cap": 22474383000000.0,
+    "value": 129717690000.0,
+    "volume": 2556700.0,
     "top": [
      {
       "code": "010120",
       "name": "LS ELECTRIC",
-      "value": 8.05
+      "value": 8.13
      },
      {
       "code": "052710",
       "name": "아모텍",
-      "value": 6.65
+      "value": 6.81
      },
      {
       "code": "037330",
@@ -5490,21 +5422,137 @@
     ]
    },
    {
+    "code": "213",
+    "name": "해저터널(지하화/지하도로 등)",
+    "rank": 25.0,
+    "change_rate": 7.45,
+    "rising": 8.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 7636471000000.0,
+    "value": 28358378000.0,
+    "volume": 864203.0,
+    "top": [
+     {
+      "code": "011390",
+      "name": "부산산업",
+      "value": 14.0
+     },
+     {
+      "code": "006260",
+      "name": "LS",
+      "value": 8.78
+     },
+     {
+      "code": "017510",
+      "name": "세명전기",
+      "value": 4.68
+     }
+    ]
+   },
+   {
+    "code": "151",
+    "name": "증권",
+    "rank": 26.0,
+    "change_rate": 7.43,
+    "rising": 21.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 54837707000000.0,
+    "value": 431116465000.0,
+    "volume": 13039515.0,
+    "top": [
+     {
+      "code": "039490",
+      "name": "키움증권",
+      "value": 10.09
+     },
+     {
+      "code": "016360",
+      "name": "삼성증권",
+      "value": 9.64
+     },
+     {
+      "code": "071050",
+      "name": "한국금융지주",
+      "value": 9.58
+     }
+    ]
+   },
+   {
+    "code": "586",
+    "name": "광통신(광케이블/광섬유 등)",
+    "rank": 27.0,
+    "change_rate": 7.36,
+    "rising": 15.0,
+    "falling": 0.0,
+    "unchanged": 0.0,
+    "market_cap": 14169699000000.0,
+    "value": 300819048000.0,
+    "volume": 22415114.0,
+    "top": [
+     {
+      "code": "062970",
+      "name": "한국첨단소재",
+      "value": 29.83
+     },
+     {
+      "code": "069540",
+      "name": "빛과전자",
+      "value": 12.38
+     },
+     {
+      "code": "115440",
+      "name": "우리넷",
+      "value": 10.3
+     }
+    ]
+   },
+   {
+    "code": "229",
+    "name": "스마트그리드(지능형전력망)",
+    "rank": 28.0,
+    "change_rate": 7.21,
+    "rising": 18.0,
+    "falling": 0.0,
+    "unchanged": 1.0,
+    "market_cap": 29271578000000.0,
+    "value": 165971585000.0,
+    "volume": 3478129.0,
+    "top": [
+     {
+      "code": "065770",
+      "name": "CS",
+      "value": 14.71
+     },
+     {
+      "code": "054220",
+      "name": "비츠로시스",
+      "value": 8.74
+     },
+     {
+      "code": "103590",
+      "name": "일진전기",
+      "value": 8.19
+     }
+    ]
+   },
+   {
     "code": "568",
     "name": "코리아 밸류업 지수(Korea Value-up Index)",
-    "rank": 27.0,
-    "change_rate": 7.27,
-    "rising": 82.0,
-    "falling": 17.0,
-    "unchanged": 0.0,
-    "market_cap": 2791636253000000.0,
-    "value": 16060660314000.0,
-    "volume": 74345595.0,
+    "rank": 29.0,
+    "change_rate": 7.18,
+    "rising": 80.0,
+    "falling": 18.0,
+    "unchanged": 1.0,
+    "market_cap": 2789071148000000.0,
+    "value": 16086768978000.0,
+    "volume": 74434458.0,
     "top": [
      {
       "code": "011070",
       "name": "LG이노텍",
-      "value": 15.79
+      "value": 15.43
      },
      {
       "code": "000660",
@@ -5514,31 +5562,31 @@
      {
       "code": "031980",
       "name": "피에스케이홀딩스",
-      "value": 10.6
+      "value": 10.68
      }
     ]
    },
    {
     "code": "14",
     "name": "반도체 재료/부품",
-    "rank": 28.0,
-    "change_rate": 7.24,
+    "rank": 30.0,
+    "change_rate": 7.12,
     "rising": 71.0,
     "falling": 2.0,
     "unchanged": 0.0,
-    "market_cap": 45744359000000.0,
-    "value": 480451666000.0,
-    "volume": 22440225.0,
+    "market_cap": 45696441000000.0,
+    "value": 482127347000.0,
+    "volume": 22561243.0,
     "top": [
-     {
-      "code": "345290",
-      "name": "영광와이케이엠씨",
-      "value": 17.45
-     },
      {
       "code": "170920",
       "name": "엘티씨",
-      "value": 16.3
+      "value": 15.99
+     },
+     {
+      "code": "345290",
+      "name": "영광와이케이엠씨",
+      "value": 15.02
      },
      {
       "code": "0162D0",
@@ -5550,101 +5598,43 @@
    {
     "code": "187",
     "name": "핵융합에너지",
-    "rank": 29.0,
-    "change_rate": 7.22,
+    "rank": 31.0,
+    "change_rate": 6.99,
     "rising": 8.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 33126673000000.0,
-    "value": 185407363000.0,
-    "volume": 4212182.0,
+    "market_cap": 33054365000000.0,
+    "value": 186081141000.0,
+    "volume": 4228074.0,
     "top": [
-     {
-      "code": "001820",
-      "name": "삼화콘덴서",
-      "value": 7.44
-     },
      {
       "code": "034020",
       "name": "두산에너빌리티",
-      "value": 7.4
+      "value": 7.18
+     },
+     {
+      "code": "001820",
+      "name": "삼화콘덴서",
+      "value": 6.92
      },
      {
       "code": "056190",
       "name": "SFA",
-      "value": 6.64
+      "value": 6.27
      }
     ]
    },
    {
-    "code": "229",
-    "name": "스마트그리드(지능형전력망)",
-    "rank": 30.0,
-    "change_rate": 7.19,
-    "rising": 17.0,
-    "falling": 1.0,
-    "unchanged": 1.0,
-    "market_cap": 29265761000000.0,
-    "value": 165686396000.0,
-    "volume": 3471081.0,
-    "top": [
-     {
-      "code": "065770",
-      "name": "CS",
-      "value": 14.71
-     },
-     {
-      "code": "054220",
-      "name": "비츠로시스",
-      "value": 9.15
-     },
-     {
-      "code": "103590",
-      "name": "일진전기",
-      "value": 8.38
-     }
-    ]
-   },
-   {
-    "code": "586",
-    "name": "광통신(광케이블/광섬유 등)",
-    "rank": 31.0,
-    "change_rate": 7.16,
-    "rising": 15.0,
-    "falling": 0.0,
-    "unchanged": 0.0,
-    "market_cap": 14144567000000.0,
-    "value": 296486475000.0,
-    "volume": 21270882.0,
-    "top": [
-     {
-      "code": "062970",
-      "name": "한국첨단소재",
-      "value": 29.83
-     },
-     {
-      "code": "115440",
-      "name": "우리넷",
-      "value": 10.04
-     },
-     {
-      "code": "218410",
-      "name": "RFHIC",
-      "value": 8.76
-     }
-    ]
-   },
-   {
-    "code": "393",
-    "name": "갤럭시 부품주",
+    "code": "505",
+    "name": "로봇(산업용/협동로봇 등)",
     "rank": 32.0,
-    "change_rate": 6.83,
-    "rising": 36.0,
-    "falling": 2.0,
+    "change_rate": 6.74,
+    "rising": 76.0,
+    "falling": 5.0,
     "unchanged": 1.0,
-    "market_cap": 1193855296000000.0,
-    "value": 5526333143000.0,
-    "volume": 41499475.0,
+    "market_cap": 66228494000000.0,
+    "value": 1883411891000.0,
+    "volume": 100823866.0,
     "top": [
      {
       "code": "049070",
@@ -5654,7 +5644,94 @@
      {
       "code": "060720",
       "name": "KH바텍",
-      "value": 17.77
+      "value": 17.92
+     },
+     {
+      "code": "030530",
+      "name": "원익홀딩스",
+      "value": 15.33
+     }
+    ]
+   },
+   {
+    "code": "166",
+    "name": "항공/저가 항공사(LCC)",
+    "rank": 33.0,
+    "change_rate": 6.68,
+    "rising": 8.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 33390011000000.0,
+    "value": 161119000000.0,
+    "volume": 4162178.0,
+    "top": [
+     {
+      "code": "004870",
+      "name": "티웨이홀딩스",
+      "value": 14.0
+     },
+     {
+      "code": "180640",
+      "name": "한진칼",
+      "value": 9.11
+     },
+     {
+      "code": "272450",
+      "name": "진에어",
+      "value": 5.9
+     }
+    ]
+   },
+   {
+    "code": "332",
+    "name": "스마트카(SMART CAR)",
+    "rank": 34.0,
+    "change_rate": 6.63,
+    "rising": 11.0,
+    "falling": 1.0,
+    "unchanged": 0.0,
+    "market_cap": 45132365000000.0,
+    "value": 324111886000.0,
+    "volume": 2233344.0,
+    "top": [
+     {
+      "code": "011070",
+      "name": "LG이노텍",
+      "value": 15.43
+     },
+     {
+      "code": "000990",
+      "name": "DB하이텍",
+      "value": 6.09
+     },
+     {
+      "code": "204320",
+      "name": "HL만도",
+      "value": 5.87
+     }
+    ]
+   },
+   {
+    "code": "393",
+    "name": "갤럭시 부품주",
+    "rank": 35.0,
+    "change_rate": 6.61,
+    "rising": 36.0,
+    "falling": 2.0,
+    "unchanged": 1.0,
+    "market_cap": 1191359539000000.0,
+    "value": 5533891419000.0,
+    "volume": 41566013.0,
+    "top": [
+     {
+      "code": "049070",
+      "name": "인탑스",
+      "value": 29.94
+     },
+     {
+      "code": "060720",
+      "name": "KH바텍",
+      "value": 17.92
      },
      {
       "code": "033240",
@@ -5664,45 +5741,16 @@
     ]
    },
    {
-    "code": "505",
-    "name": "로봇(산업용/협동로봇 등)",
-    "rank": 33.0,
-    "change_rate": 6.81,
-    "rising": 76.0,
-    "falling": 6.0,
-    "unchanged": 0.0,
-    "market_cap": 66266871000000.0,
-    "value": 1880085071000.0,
-    "volume": 100622217.0,
-    "top": [
-     {
-      "code": "049070",
-      "name": "인탑스",
-      "value": 29.94
-     },
-     {
-      "code": "060720",
-      "name": "KH바텍",
-      "value": 17.77
-     },
-     {
-      "code": "030530",
-      "name": "원익홀딩스",
-      "value": 16.03
-     }
-    ]
-   },
-   {
     "code": "404",
     "name": "폴더블폰",
-    "rank": 34.0,
-    "change_rate": 6.73,
-    "rising": 25.0,
+    "rank": 36.0,
+    "change_rate": 6.52,
+    "rising": 24.0,
     "falling": 0.0,
-    "unchanged": 0.0,
-    "market_cap": 1212091001000000.0,
-    "value": 5510280042000.0,
-    "volume": 39296338.0,
+    "unchanged": 1.0,
+    "market_cap": 1209638754000000.0,
+    "value": 5517387984000.0,
+    "volume": 39344923.0,
     "top": [
      {
       "code": "131760",
@@ -5712,7 +5760,7 @@
      {
       "code": "060720",
       "name": "KH바텍",
-      "value": 17.77
+      "value": 17.92
      },
      {
       "code": "179900",
@@ -5722,45 +5770,45 @@
     ]
    },
    {
-    "code": "332",
-    "name": "스마트카(SMART CAR)",
-    "rank": 35.0,
-    "change_rate": 6.71,
-    "rising": 11.0,
-    "falling": 1.0,
+    "code": "106",
+    "name": "바이오인식(생체인식)",
+    "rank": 37.0,
+    "change_rate": 6.47,
+    "rising": 19.0,
+    "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 45163692000000.0,
-    "value": 323838643000.0,
-    "volume": 2228174.0,
+    "market_cap": 3529031000000.0,
+    "value": 171101946000.0,
+    "volume": 30713208.0,
     "top": [
      {
-      "code": "011070",
-      "name": "LG이노텍",
-      "value": 15.79
+      "code": "203650",
+      "name": "드림시큐리티",
+      "value": 22.0
      },
      {
-      "code": "000990",
-      "name": "DB하이텍",
-      "value": 6.37
+      "code": "042510",
+      "name": "라온시큐어",
+      "value": 11.29
      },
      {
-      "code": "086960",
-      "name": "MDS테크",
-      "value": 6.23
+      "code": "232830",
+      "name": "아이티센피엔에스",
+      "value": 10.61
      }
     ]
    },
    {
     "code": "401",
     "name": "원자력발전소 해체",
-    "rank": 36.0,
-    "change_rate": 6.66,
+    "rank": 38.0,
+    "change_rate": 6.46,
     "rising": 15.0,
     "falling": 0.0,
     "unchanged": 0.0,
-    "market_cap": 46728472000000.0,
-    "value": 288375525000.0,
-    "volume": 11699381.0,
+    "market_cap": 46636469000000.0,
+    "value": 289267966000.0,
+    "volume": 11735544.0,
     "top": [
      {
       "code": "103230",
@@ -5775,123 +5823,65 @@
      {
       "code": "034020",
       "name": "두산에너빌리티",
-      "value": 7.4
+      "value": 7.18
+     }
+    ]
+   },
+   {
+    "code": "12",
+    "name": "반도체 장비",
+    "rank": 39.0,
+    "change_rate": 6.4,
+    "rising": 97.0,
+    "falling": 0.0,
+    "unchanged": 1.0,
+    "market_cap": 89311654000000.0,
+    "value": 1486368338000.0,
+    "volume": 43344663.0,
+    "top": [
+     {
+      "code": "025560",
+      "name": "미래산업",
+      "value": 22.84
+     },
+     {
+      "code": "092870",
+      "name": "엑시콘",
+      "value": 18.13
+     },
+     {
+      "code": "030530",
+      "name": "원익홀딩스",
+      "value": 15.33
      }
     ]
    },
    {
     "code": "321",
     "name": "무선충전기술",
-    "rank": 37.0,
-    "change_rate": 6.6,
+    "rank": 40.0,
+    "change_rate": 6.38,
     "rising": 10.0,
     "falling": 1.0,
     "unchanged": 1.0,
-    "market_cap": 1155383247000000.0,
-    "value": 4541942310000.0,
-    "volume": 25332233.0,
+    "market_cap": 1153008558000000.0,
+    "value": 4548020028000.0,
+    "volume": 25365994.0,
     "top": [
      {
       "code": "011070",
       "name": "LG이노텍",
-      "value": 15.79
+      "value": 15.43
      },
      {
       "code": "006260",
       "name": "LS",
-      "value": 8.72
+      "value": 8.78
      },
      {
       "code": "054210",
       "name": "이랜텍",
-      "value": 7.75
-     }
-    ]
-   },
-   {
-    "code": "166",
-    "name": "항공/저가 항공사(LCC)",
-    "rank": 38.0,
-    "change_rate": 6.59,
-    "rising": 8.0,
-    "falling": 1.0,
-    "unchanged": 0.0,
-    "market_cap": 33362031000000.0,
-    "value": 160964000000.0,
-    "volume": 4156827.0,
-    "top": [
-     {
-      "code": "004870",
-      "name": "티웨이홀딩스",
-      "value": 14.0
-     },
-     {
-      "code": "180640",
-      "name": "한진칼",
-      "value": 8.91
-     },
-     {
-      "code": "091810",
-      "name": "트리니티항공",
-      "value": 7.17
-     }
-    ]
-   },
-   {
-    "code": "556",
-    "name": "뉴로모픽 반도체",
-    "rank": 39.0,
-    "change_rate": 6.53,
-    "rising": 7.0,
-    "falling": 0.0,
-    "unchanged": 0.0,
-    "market_cap": 1116547321000000.0,
-    "value": 4176744924000.0,
-    "volume": 22697056.0,
-    "top": [
-     {
-      "code": "330860",
-      "name": "네패스아크",
-      "value": 8.71
-     },
-     {
-      "code": "445090",
-      "name": "에이직랜드",
-      "value": 7.33
-     },
-     {
-      "code": "033640",
-      "name": "네패스",
-      "value": 7.13
-     }
-    ]
-   },
-   {
-    "code": "33",
-    "name": "LED",
-    "rank": 40.0,
-    "change_rate": 6.52,
-    "rising": 29.0,
-    "falling": 5.0,
-    "unchanged": 2.0,
-    "market_cap": 1149466341000000.0,
-    "value": 4538875186000.0,
-    "volume": 35694285.0,
-    "top": [
-     {
-      "code": "096870",
-      "name": "엘디티",
-      "value": 29.97
-     },
-     {
-      "code": "121600",
-      "name": "나노신소재",
-      "value": 8.27
-     },
-     {
-      "code": "072950",
-      "name": "빛샘전자",
-      "value": 7.69
+      "value": 7.16
      }
     ]
    }
@@ -5906,9 +5896,9 @@
       "code": "042510",
       "name": "라온시큐어",
       "market": "KOSDAQ",
-      "price": 21150.0,
-      "change_rate": 12.08,
-      "value": 90865574000.0,
+      "price": 21000.0,
+      "change_rate": 11.29,
+      "value": 91154453000.0,
       "direction": "rising"
      },
      {
@@ -5917,62 +5907,62 @@
       "market": "KOSDAQ",
       "price": 23200.0,
       "change_rate": 29.97,
-      "value": 32638891000.0,
+      "value": 32645688000.0,
       "direction": "upperLimit"
      },
      {
       "code": "150900",
       "name": "파수AI",
       "market": "KOSDAQ",
-      "price": 8050.0,
-      "change_rate": 3.74,
-      "value": 16471024000.0,
+      "price": 8060.0,
+      "change_rate": 3.87,
+      "value": 16501217000.0,
       "direction": "rising"
      },
      {
       "code": "411080",
       "name": "샌즈랩",
       "market": "KOSDAQ",
-      "price": 6720.0,
-      "change_rate": 8.91,
-      "value": 12553965000.0,
+      "price": 6730.0,
+      "change_rate": 9.08,
+      "value": 12604684000.0,
       "direction": "rising"
      },
      {
       "code": "443670",
       "name": "에스피소프트",
       "market": "KOSDAQ",
-      "price": 5250.0,
-      "change_rate": 7.69,
-      "value": 11700553000.0,
+      "price": 5230.0,
+      "change_rate": 7.28,
+      "value": 11751117000.0,
       "direction": "rising"
      },
      {
       "code": "355390",
       "name": "크라우드웍스",
       "market": "KOSDAQ",
-      "price": 852.0,
-      "change_rate": 12.11,
-      "value": 8880957000.0,
+      "price": 838.0,
+      "change_rate": 10.26,
+      "value": 8972314000.0,
       "direction": "rising"
      },
      {
       "code": "340810",
       "name": "시선AI",
       "market": "KOSDAQ",
-      "price": 2580.0,
-      "change_rate": 1.98,
-      "value": 1191358000.0,
+      "price": 2585.0,
+      "change_rate": 2.17,
+      "value": 1191866000.0,
       "direction": "rising"
      },
      {
       "code": "047560",
       "name": "이스트소프트",
       "market": "KOSDAQ",
-      "price": 7090.0,
-      "change_rate": -0.28,
-      "value": 770569000.0,
-      "direction": "falling"
+      "price": 7110.0,
+      "change_rate": 0.0,
+      "value": 770640000.0,
+      "direction": "unchanged"
      },
      {
       "code": "476080",
@@ -5980,7 +5970,7 @@
       "market": "KOSDAQ",
       "price": 5320.0,
       "change_rate": 1.33,
-      "value": 305384000.0,
+      "value": 306305000.0,
       "direction": "rising"
      },
      {
@@ -5996,18 +5986,18 @@
       "code": "347860",
       "name": "알체라",
       "market": "KOSDAQ",
-      "price": 1180.0,
-      "change_rate": 4.42,
-      "value": 113522000.0,
+      "price": 1175.0,
+      "change_rate": 3.98,
+      "value": 113648000.0,
       "direction": "rising"
      },
      {
       "code": "197140",
       "name": "디지캡",
       "market": "KOSDAQ",
-      "price": 2520.0,
-      "change_rate": -4.55,
-      "value": 66790000.0,
+      "price": 2590.0,
+      "change_rate": -1.89,
+      "value": 67880000.0,
       "direction": "falling"
      }
     ]
@@ -6023,34 +6013,34 @@
       "market": "KOSPI",
       "price": 916000.0,
       "change_rate": 11.57,
-      "value": 1061401000000.0,
+      "value": 1062389000000.0,
       "direction": "rising"
      },
      {
       "code": "011070",
       "name": "LG이노텍",
       "market": "KOSPI",
-      "price": 319000.0,
-      "change_rate": 15.79,
-      "value": 138901000000.0,
+      "price": 318000.0,
+      "change_rate": 15.43,
+      "value": 139022000000.0,
       "direction": "rising"
      },
      {
       "code": "190510",
       "name": "나무가",
       "market": "KOSDAQ",
-      "price": 19330.0,
-      "change_rate": 6.62,
-      "value": 34632481000.0,
+      "price": 19340.0,
+      "change_rate": 6.67,
+      "value": 34856377000.0,
       "direction": "rising"
      },
      {
       "code": "290740",
       "name": "액트로",
       "market": "KOSDAQ",
-      "price": 9900.0,
-      "change_rate": 3.45,
-      "value": 4339442000.0,
+      "price": 9920.0,
+      "change_rate": 3.66,
+      "value": 4339958000.0,
       "direction": "rising"
      },
      {
@@ -6068,7 +6058,7 @@
       "market": "KOSDAQ",
       "price": 4670.0,
       "change_rate": 0.43,
-      "value": 2946749000.0,
+      "value": 2955778000.0,
       "direction": "rising"
      },
      {
@@ -6077,34 +6067,34 @@
       "market": "KOSDAQ",
       "price": 20950.0,
       "change_rate": 0.48,
-      "value": 2846612000.0,
+      "value": 2853405000.0,
       "direction": "rising"
      },
      {
       "code": "049630",
       "name": "재영솔루텍",
       "market": "KOSDAQ",
-      "price": 5640.0,
-      "change_rate": 5.42,
-      "value": 1015825000.0,
+      "price": 5650.0,
+      "change_rate": 5.61,
+      "value": 1016125000.0,
       "direction": "rising"
      },
      {
       "code": "0011A0",
       "name": "액스비스",
       "market": "KOSDAQ",
-      "price": 8520.0,
-      "change_rate": 4.28,
-      "value": 1008476000.0,
+      "price": 8530.0,
+      "change_rate": 4.41,
+      "value": 1008774000.0,
       "direction": "rising"
      },
      {
       "code": "097520",
       "name": "엠씨넥스",
       "market": "KOSPI",
-      "price": 16200.0,
-      "change_rate": 4.05,
-      "value": 952000000.0,
+      "price": 16180.0,
+      "change_rate": 3.92,
+      "value": 956000000.0,
       "direction": "rising"
      },
      {
@@ -6113,17 +6103,17 @@
       "market": "KOSDAQ",
       "price": 7160.0,
       "change_rate": 6.07,
-      "value": 553667000.0,
+      "value": 553939000.0,
       "direction": "rising"
      },
      {
       "code": "126700",
       "name": "하이비젼시스템",
       "market": "KOSDAQ",
-      "price": 7870.0,
-      "change_rate": 0.25,
-      "value": 415436000.0,
-      "direction": "rising"
+      "price": 7760.0,
+      "change_rate": -1.15,
+      "value": 416087000.0,
+      "direction": "falling"
      }
     ]
    },
@@ -6138,43 +6128,43 @@
       "market": "KOSPI",
       "price": 916000.0,
       "change_rate": 11.57,
-      "value": 1061401000000.0,
+      "value": 1062389000000.0,
       "direction": "rising"
      },
      {
       "code": "078600",
       "name": "대주전자재료",
       "market": "KOSDAQ",
-      "price": 104800.0,
-      "change_rate": 11.97,
-      "value": 49820139000.0,
+      "price": 105000.0,
+      "change_rate": 12.18,
+      "value": 49868106000.0,
       "direction": "rising"
      },
      {
       "code": "001820",
       "name": "삼화콘덴서",
       "market": "KOSPI",
-      "price": 82300.0,
-      "change_rate": 7.44,
-      "value": 22123000000.0,
+      "price": 81900.0,
+      "change_rate": 6.92,
+      "value": 22227000000.0,
       "direction": "rising"
      },
      {
       "code": "052710",
       "name": "아모텍",
       "market": "KOSDAQ",
-      "price": 13790.0,
-      "change_rate": 6.65,
-      "value": 6328492000.0,
+      "price": 13810.0,
+      "change_rate": 6.81,
+      "value": 6384230000.0,
       "direction": "rising"
      },
      {
       "code": "005070",
       "name": "코스모신소재",
       "market": "KOSPI",
-      "price": 35900.0,
-      "change_rate": 7.97,
-      "value": 2418000000.0,
+      "price": 35650.0,
+      "change_rate": 7.22,
+      "value": 2426000000.0,
       "direction": "rising"
      },
      {
@@ -6183,7 +6173,7 @@
       "market": "KOSDAQ",
       "price": 6570.0,
       "change_rate": 5.12,
-      "value": 1125374000.0,
+      "value": 1125636000.0,
       "direction": "rising"
      },
      {
@@ -6192,7 +6182,7 @@
       "market": "KOSDAQ",
       "price": 16590.0,
       "change_rate": 5.8,
-      "value": 807712000.0,
+      "value": 808974000.0,
       "direction": "rising"
      },
      {
@@ -6201,7 +6191,7 @@
       "market": "KOSDAQ",
       "price": 9400.0,
       "change_rate": 2.51,
-      "value": 426707000.0,
+      "value": 427553000.0,
       "direction": "rising"
      },
      {
@@ -6210,16 +6200,16 @@
       "market": "KOSDAQ",
       "price": 5140.0,
       "change_rate": 3.73,
-      "value": 408414000.0,
+      "value": 411040000.0,
       "direction": "rising"
      },
      {
       "code": "306620",
       "name": "지아이에스",
       "market": "KOSDAQ",
-      "price": 1378.0,
-      "change_rate": 6.0,
-      "value": 83212000.0,
+      "price": 1377.0,
+      "change_rate": 5.92,
+      "value": 84179000.0,
       "direction": "rising"
      },
      {
@@ -6244,25 +6234,25 @@
       "market": "KOSPI",
       "price": 916000.0,
       "change_rate": 11.57,
-      "value": 1061401000000.0,
+      "value": 1062389000000.0,
       "direction": "rising"
      },
      {
       "code": "011070",
       "name": "LG이노텍",
       "market": "KOSPI",
-      "price": 319000.0,
-      "change_rate": 15.79,
-      "value": 138901000000.0,
+      "price": 318000.0,
+      "change_rate": 15.43,
+      "value": 139022000000.0,
       "direction": "rising"
      },
      {
       "code": "222800",
       "name": "심텍",
       "market": "KOSDAQ",
-      "price": 112100.0,
-      "change_rate": 4.86,
-      "value": 103442829000.0,
+      "price": 112300.0,
+      "change_rate": 5.05,
+      "value": 103723962000.0,
       "direction": "rising"
      },
      {
@@ -6271,43 +6261,43 @@
       "market": "KOSPI",
       "price": 75800.0,
       "change_rate": 10.82,
-      "value": 84344000000.0,
+      "value": 84538000000.0,
       "direction": "rising"
      },
      {
       "code": "353200",
       "name": "대덕전자",
       "market": "KOSPI",
-      "price": 80400.0,
-      "change_rate": 10.29,
-      "value": 78383000000.0,
+      "price": 80200.0,
+      "change_rate": 10.01,
+      "value": 78652000000.0,
       "direction": "rising"
      },
      {
       "code": "007810",
       "name": "코리아써키트",
       "market": "KOSPI",
-      "price": 82200.0,
-      "change_rate": 8.3,
-      "value": 61475000000.0,
+      "price": 81900.0,
+      "change_rate": 7.91,
+      "value": 61706000000.0,
       "direction": "rising"
      },
      {
       "code": "356860",
       "name": "티엘비",
       "market": "KOSDAQ",
-      "price": 42250.0,
-      "change_rate": 5.63,
-      "value": 28558296000.0,
+      "price": 42200.0,
+      "change_rate": 5.5,
+      "value": 28606680000.0,
       "direction": "rising"
      },
      {
       "code": "064290",
       "name": "인텍플러스",
       "market": "KOSDAQ",
-      "price": 41050.0,
-      "change_rate": 12.31,
-      "value": 17896595000.0,
+      "price": 41200.0,
+      "change_rate": 12.72,
+      "value": 17911205000.0,
       "direction": "rising"
      },
      {
@@ -6316,34 +6306,34 @@
       "market": "KOSDAQ",
       "price": 53900.0,
       "change_rate": 4.26,
-      "value": 13928537000.0,
+      "value": 13962166000.0,
       "direction": "rising"
      },
      {
       "code": "420770",
       "name": "기가비스",
       "market": "KOSDAQ",
-      "price": 82800.0,
-      "change_rate": 9.67,
-      "value": 10908877000.0,
+      "price": 82900.0,
+      "change_rate": 9.8,
+      "value": 10943316000.0,
       "direction": "rising"
      },
      {
       "code": "036710",
       "name": "심텍홀딩스",
       "market": "KOSDAQ",
-      "price": 6860.0,
-      "change_rate": 0.73,
-      "value": 9260651000.0,
+      "price": 6900.0,
+      "change_rate": 1.32,
+      "value": 9272566000.0,
       "direction": "rising"
      },
      {
       "code": "085910",
       "name": "네오티스",
       "market": "KOSDAQ",
-      "price": 10620.0,
-      "change_rate": 5.78,
-      "value": 3542087000.0,
+      "price": 10640.0,
+      "change_rate": 5.98,
+      "value": 3550300000.0,
       "direction": "rising"
      }
     ]
@@ -6359,7 +6349,7 @@
       "market": "KOSPI",
       "price": 916000.0,
       "change_rate": 11.57,
-      "value": 1061401000000.0,
+      "value": 1062389000000.0,
       "direction": "rising"
      },
      {
@@ -6368,52 +6358,52 @@
       "market": "KOSDAQ",
       "price": 53900.0,
       "change_rate": 4.26,
-      "value": 13928537000.0,
+      "value": 13962166000.0,
       "direction": "rising"
      },
      {
       "code": "011790",
       "name": "SKC",
       "market": "KOSPI",
-      "price": 72200.0,
-      "change_rate": 5.4,
-      "value": 11043000000.0,
+      "price": 72100.0,
+      "change_rate": 5.26,
+      "value": 11051000000.0,
       "direction": "rising"
      },
      {
       "code": "420770",
       "name": "기가비스",
       "market": "KOSDAQ",
-      "price": 82800.0,
-      "change_rate": 9.67,
-      "value": 10908877000.0,
+      "price": 82900.0,
+      "change_rate": 9.8,
+      "value": 10943316000.0,
       "direction": "rising"
      },
      {
       "code": "204270",
       "name": "제이앤티씨",
       "market": "KOSDAQ",
-      "price": 17170.0,
-      "change_rate": 5.73,
-      "value": 6638999000.0,
+      "price": 17160.0,
+      "change_rate": 5.67,
+      "value": 6650539000.0,
       "direction": "rising"
      },
      {
       "code": "161580",
       "name": "필옵틱스",
       "market": "KOSDAQ",
-      "price": 26300.0,
-      "change_rate": 5.84,
-      "value": 2294553000.0,
+      "price": 26350.0,
+      "change_rate": 6.04,
+      "value": 2295974000.0,
       "direction": "rising"
      },
      {
       "code": "089010",
       "name": "켐트로닉스",
       "market": "KOSDAQ",
-      "price": 19240.0,
-      "change_rate": 6.59,
-      "value": 1461474000.0,
+      "price": 19230.0,
+      "change_rate": 6.54,
+      "value": 1464301000.0,
       "direction": "rising"
      },
      {
@@ -6422,25 +6412,25 @@
       "market": "KOSDAQ",
       "price": 4110.0,
       "change_rate": 5.25,
-      "value": 915466000.0,
+      "value": 915902000.0,
       "direction": "rising"
      },
      {
       "code": "078150",
       "name": "HB테크놀러지",
       "market": "KOSDAQ",
-      "price": 1831.0,
-      "change_rate": 3.1,
-      "value": 878717000.0,
+      "price": 1823.0,
+      "change_rate": 2.65,
+      "value": 882450000.0,
       "direction": "rising"
      },
      {
       "code": "083500",
       "name": "에프엔에스테크",
       "market": "KOSDAQ",
-      "price": 12920.0,
-      "change_rate": 5.13,
-      "value": 640444000.0,
+      "price": 12880.0,
+      "change_rate": 4.8,
+      "value": 640457000.0,
       "direction": "rising"
      },
      {
@@ -6456,9 +6446,9 @@
       "code": "267320",
       "name": "나인테크",
       "market": "KOSDAQ",
-      "price": 2030.0,
-      "change_rate": 3.31,
-      "value": 419601000.0,
+      "price": 2035.0,
+      "change_rate": 3.56,
+      "value": 423306000.0,
       "direction": "rising"
      }
     ]
@@ -6472,18 +6462,18 @@
       "code": "000500",
       "name": "가온전선",
       "market": "KOSPI",
-      "price": 242500.0,
-      "change_rate": 16.59,
-      "value": 48961000000.0,
+      "price": 242000.0,
+      "change_rate": 16.35,
+      "value": 49059000000.0,
       "direction": "rising"
      },
      {
       "code": "001440",
       "name": "대한전선",
       "market": "KOSPI",
-      "price": 18990.0,
-      "change_rate": 6.63,
-      "value": 26427000000.0,
+      "price": 19000.0,
+      "change_rate": 6.68,
+      "value": 26517000000.0,
       "direction": "rising"
      },
      {
@@ -6492,25 +6482,25 @@
       "market": "KOSPI",
       "price": 182100.0,
       "change_rate": 8.72,
-      "value": 23153000000.0,
+      "value": 23166000000.0,
       "direction": "rising"
      },
      {
       "code": "103590",
       "name": "일진전기",
       "market": "KOSPI",
-      "price": 58200.0,
-      "change_rate": 8.38,
-      "value": 12645000000.0,
+      "price": 58100.0,
+      "change_rate": 8.19,
+      "value": 12709000000.0,
       "direction": "rising"
      },
      {
       "code": "006340",
       "name": "대원전선",
       "market": "KOSPI",
-      "price": 8320.0,
-      "change_rate": 7.77,
-      "value": 8621000000.0,
+      "price": 8310.0,
+      "change_rate": 7.64,
+      "value": 8642000000.0,
       "direction": "rising"
      },
      {
@@ -6519,25 +6509,25 @@
       "market": "KOSPI",
       "price": 38150.0,
       "change_rate": 8.38,
-      "value": 4261000000.0,
+      "value": 4269000000.0,
       "direction": "rising"
      },
      {
       "code": "024840",
       "name": "KBI메탈",
       "market": "KOSDAQ",
-      "price": 3810.0,
-      "change_rate": 5.69,
-      "value": 3691389000.0,
+      "price": 3815.0,
+      "change_rate": 5.83,
+      "value": 3718911000.0,
       "direction": "rising"
      },
      {
       "code": "060370",
       "name": "LS마린솔루션",
       "market": "KOSDAQ",
-      "price": 25500.0,
-      "change_rate": 4.51,
-      "value": 2530421000.0,
+      "price": 25400.0,
+      "change_rate": 4.1,
+      "value": 2532936000.0,
       "direction": "rising"
      }
     ]
