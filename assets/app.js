@@ -127,19 +127,18 @@
   }
 
   /* ---------------- 테마(라이트/다크) ---------------- */
-  function applyTheme(theme) {
+  function applyTheme(theme, persist = true) {
     document.documentElement.setAttribute('data-theme', theme);
     $('#themeBtn').textContent = theme === 'dark' ? '🌙' : '☀️';
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute('content', theme === 'dark' ? '#0a0e13' : '#f2f5f9');
-    localStorage.setItem(THEME_KEY, theme);
+    if (persist) localStorage.setItem(THEME_KEY, theme);
   }
 
   function initTheme() {
+    // 다크 모드가 기본. 사용자가 바꾼 경우에만 그 설정을 따른다.
     const saved = localStorage.getItem(THEME_KEY);
-    if (saved) return applyTheme(saved);
-    const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
-    applyTheme(prefersLight ? 'light' : 'dark');
+    applyTheme(saved === 'light' ? 'light' : 'dark', false);
   }
 
   /* ---------------- 데이터 로드 ---------------- */
