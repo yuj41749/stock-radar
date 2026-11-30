@@ -1056,3 +1056,13 @@ html[data-theme="light"] .drawer-overlay { background: rgba(20, 30, 45, 0.35); }
 .overnight-row:not(.is-20h) .on-move { opacity: .5; }
 .overnight-row.is-20h .on-move b { text-shadow: 0 0 18px rgba(78, 224, 168, 0.25); }
 .cal-note { margin-top: 10px; font-size: 10.5px; color: var(--text-3); }
+
+/* 아주 좁은 화면: 검색을 둘째 줄로 내리고 상태 배지는 숨긴다 */
+@media (max-width: 620px) {
+  .topbar-inner { flex-wrap: wrap; row-gap: 8px; }
+  .brand { order: 1; }
+  .topbar-actions { order: 2; }
+  .search { order: 3; flex-basis: 100%; max-width: none; }
+  .status-pill { display: none; }
+  .brand-text strong { font-size: 14.5px; }
+}
