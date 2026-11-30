@@ -660,7 +660,7 @@
       },
         el('div', { class: 'on-name' },
           el('b', { text: it.label }),
-          el('span', {}, `${it.session_label || '—'}${it.unit ? ` · ${it.unit}` : ''}${kstTime(it.as_of) ? ` · ${kstTime(it.as_of)}` : ''}`)
+          el('span', {}, `${it.session_label || '—'}${kstTime(it.as_of) ? ` · ${kstTime(it.as_of)}` : ''}`)
         ),
         el('div', { class: 'on-price', text: fmtPrice(it.price, it.digits) }),
         el('div', { class: 'on-move' },
